@@ -1,0 +1,39 @@
+name: Collect public keyword signals
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'collect.py'
+      - 'inspect_data.py'
+      - 'tests/**'
+      - '.github/workflows/collect.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '17 21 * * *'
+    - cron: '17 5 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: keyword-collector
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        run: python3 -m unittest discover -s tests -v
+      - name: Collect public signals
+        run: python3 collect.py
+      - name: Save actual observations and status
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh keyword signals'
+            git push
+          fi
+      - name: Verify fresh keyword observations
+        run: python3 inspect_data.py --file data/last-attempt.json
