@@ -1,0 +1,16 @@
+{
+  "name": "blog-visual-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test.mjs",
+    "render": "node render.mjs samples.json output",
+    "verify": "node verify.mjs output"
+  },
+  "dependencies": {
+    "@antv/infographic": "0.2.19",
+    "echarts": "6.0.0",
+    "playwright": "1.59.1"
+  }
+}
