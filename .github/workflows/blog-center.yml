@@ -1,0 +1,39 @@
+name: Collect blog intelligence
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'blog_center.py'
+      - 'tests/test_blog_center.py'
+      - '.github/workflows/blog-center.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '37 21 * * *'
+    - cron: '37 5 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: keyword-collector
+  cancel-in-progress: false
+jobs:
+  blog-center:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Test
+        run: python3 -m unittest discover -s tests -v
+      - name: Collect blog intelligence
+        run: python3 blog_center.py
+      - name: Publish observed data and per-module status
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/blog/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh blog intelligence'
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Show module status
+        run: cat data/blog/manifest.json
