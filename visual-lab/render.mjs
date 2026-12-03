@@ -16,8 +16,18 @@ for(const raw of specs){
   if(!svg.includes('<svg'))throw Error('chart SVG missing');
  }
  svg=svg.replace(/^\s*<\?xml[^>]*\?>/,'');
- if(svg){if(/<script\b|<foreignObject\b|\bon\w+\s*=/i.test(svg))throw Error('unsafe SVG');await fs.writeFile(path.join(out,s.id+'.svg'),svg)}
- const html='<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(s.title)+'</title><style>'+style+'</style></head><body>'+markup(s,svg)+'</body></html>';
- await fs.writeFile(path.join(out,s.id+'.html'),html);records.push({id:s.id,type:s.type,engine,html:s.id+'.html',svg:svg?s.id+'.svg':null,note:s.note,labels:s.items.map(i=>i.label),values:s.items.map(i=>i.value??null),title:s.title});
+ let visual=svg,svgFile=null;
+ if(svg){
+   if(/<script\b|(?:^|[\s<])on[a-z]+\s*=|javascript\s*:/i.test(svg))throw Error('active SVG content: '+s.id);
+   // AntV uses foreignObject for labels. Embed as an inert SVG image, not live HTML.
+   if(s.type==='flow'){
+     visual='<img class="antv-image" alt="'+esc(s.items.map(i=>i.label).join(' → '))+'" src="data:image/svg+xml;base64,'+Buffer.from(svg,'utf8').toString('base64')+'">';
+   }else{
+     if(/<foreignObject\b/i.test(svg))throw Error('unexpected foreignObject in chart');
+     svgFile=s.id+'.svg';await fs.writeFile(path.join(out,svgFile),svg);
+   }
+ }
+ const html='<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src &apos;none&apos;; img-src data:; style-src &apos;unsafe-inline&apos;"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(s.title)+'</title><style>'+style+'</style></head><body>'+markup(s,visual)+'</body></html>';
+ await fs.writeFile(path.join(out,s.id+'.html'),html);records.push({id:s.id,type:s.type,engine,html:s.id+'.html',svg:svgFile,note:s.note,labels:s.items.map(i=>i.label),values:s.items.map(i=>i.value??null),title:s.title});
 }
 await fs.writeFile(path.join(out,'render-manifest.json'),JSON.stringify({schema:1,version:'0.1.0',samples:records},null,2));
