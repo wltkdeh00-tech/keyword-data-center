@@ -1,0 +1,47 @@
+name: Rank topic opportunities
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topic_engine.py'
+      - 'topic_tests/**'
+      - '.github/workflows/topic-engine.yml'
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Collect blog intelligence']
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: topic-intelligence
+  cancel-in-progress: false
+jobs:
+  rank:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Install optional Korean analyzer
+        run: python3 -m pip install --disable-pip-version-check kiwipiepy==0.24.0
+        continue-on-error: true
+      - name: Test scoring and data gates
+        run: python3 -m unittest discover -s topic_tests -v
+      - name: Rank actual observed topic candidates
+        run: python3 topic_engine.py
+      - name: Save real ranking or failure record
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/blog/topic-opportunities*.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh topic opportunities'
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Verify actual shortlist
+        run: |
+          python3 -c "import json; from topic_engine import verify; verify(json.load(open('data/blog/topic-opportunities-attempt.json')))"
