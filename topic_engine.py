@@ -5,8 +5,8 @@ from pathlib import Path
 from urllib.parse import unquote,urlsplit
 ROOT=Path(__file__).resolve().parent
 KST=dt.timezone(dt.timedelta(hours=9))
-VERSION='1.2.0'
-BAD=re.compile(r'디시|나무위키|갤러리|추천인|쿠폰|무료\s*다운|다운로드|국채보상운동|국책과제|국책은행|로그인|채용|영어로|위키|pdf\s*무료',re.I)
+VERSION='1.2.1'
+BAD=re.compile(r'디시|나무위키|갤러리|추천인|쿠폰|무료\s*다운|다운로드|국채보상운동|국책과제|국책은행|로그인|채용|영어로|위키|pdf\s*무료|로봇\s*청소기|로봇\s*장난감|반도체\s*채용|조선업\s*취업',re.I)
 HEALTH='건강'
 INTENTS=[
  ('tax',r'세금|과세|세액|소득공제|원천징수|절세|비과세|신고'),
@@ -28,8 +28,11 @@ def norm(s):
     return re.sub(r'\s+',' ',s).strip()
 def compact(s):return re.sub(r'[^가-힣a-z0-9]','',norm(s))
 def intent(s):
-    for n,p in INTENTS:
-        if p.search(s):return n
+    s=norm(s)
+    # The task verb beats the subject noun (e.g. ETF tax calculation is a calculation).
+    for n in ('calculate','risk','timing','method','compare','eligibility','outlook','definition','tax'):
+        p=dict(INTENTS)[n]
+        if p.search(s) or (n=='timing' and '시기' in s):return n
     return 'overview'
 def parse_date(s):
     if not s:return None
@@ -142,7 +145,7 @@ def title_candidates(q,i,model,posts):
     suffix=LABEL[i]
     q=q.replace('etf','ETF').replace('isa','ISA').replace('cpi','CPI').replace('gdp','GDP')
     # Drafts deliberately do not assert price, return, dates or investment outcomes.
-    raw=[(q,'keyword_exact'),(q+' · '+suffix,'descriptive'),(q+', 무엇을 확인해야 할까?','question')]
+    raw=[(q,'keyword_exact'),(q+', '+suffix,'descriptive'),(q+', 무엇을 확인해야 할까?','question')]
     out=[]
     for t,kind in raw:
         nearest=matches(model,t,posts,.3,1)
@@ -183,14 +186,15 @@ def rank(root,now=None,use_kiwi=True,limit=20):
         if d and now<=d<=now+dt.timedelta(days=30):cd.append({'text':r['title'],'url':r['url'],'date':r['date'],'source':r['source']})
     a=Analyzer(use_kiwi);model=TFIDF(a,[r['keyword'] for r in rows]+[d['text'] for d in pd+od+nd+cd])
     groups=make_groups(rows,model);candidates=[];review=[]
-    coverage=len(pd)/max(1,posts.get('known_count',0)) if posts else 0
+    actual_coverage=sum(d['kind']=='actual_title' for d in pd)/max(1,posts.get('known_count',0)) if posts else 0
+    coverage=sum(1 if d['kind']=='actual_title' else .55 for d in pd)/max(1,posts.get('known_count',0)) if posts else 0
     for g in groups:
         # Select actual query, never manufacture a keyword; prefer specific useful search intent.
         q=sorted(g['keywords'],key=lambda q:(intent(q)=='overview',-len(q.split()),-min(len(q),35),q))[0]
         near=matches(model,q,pd,.24,3);official=matches(model,q,od,.30,2);news=matches(model,q,nd,.30,2);calendar=matches(model,q,cd,.30,2)
         i=g['intent'];best=near[0]['similarity'] if near else 0
-        actual=any(x['kind']=='actual_title' and (compact(q)==compact(x['text']) or (x['similarity']>=.85 and intent(x['text'])==i)) for x in near)
-        risk='likely_duplicate' if actual else 'manual_overlap_review' if best>=.62 else 'no_close_match_in_available_data' if pd else 'unknown'
+        actual=any(x['kind']=='actual_title' and (compact(q)==compact(x['text']) or (x['similarity']>=.80 and intent(x['text'])==i and compact(q) in compact(x['text'])) or (x['similarity']>=.90 and intent(x['text'])==i)) for x in near)
+        risk='likely_duplicate' if actual else 'manual_overlap_review' if best>=.46 else 'no_close_match_in_available_data' if pd else 'unknown'
         if actual:
             review.append({'keyword':q,'reason':'likely duplicate; editorial review/update rather than new post','matches':near});continue
         observed_sources=sorted({x['source'] for x in g['evidence']})
@@ -204,7 +208,10 @@ def rank(root,now=None,use_kiwi=True,limit=20):
             'evidence_quality':10 if official else 5,
             'reader_utility':10 if i in ('calculate','tax','eligibility','method','compare','risk') else 6}
         score['site_content_gap']=min(25,score['site_content_gap'])
-        c={'candidate_id':hashlib.sha256((q+'|'+i).encode()).hexdigest()[:16],'primary_keyword':q,'related_keywords':g['keywords'],'category':g['category'],'intent':i,'preliminary_score':round(sum(score.values()),1),'components':score,'duplicate_risk':risk,'existing_post_matches':near,'official_matches':official,'news_matches':news,'calendar_matches':calendar,'observed_evidence':g['evidence'][:8],'observed_days':days,'title_drafts':title_candidates(q,i,model,pd),'competition':'unverified_live_serp_required','search_volume':None,'cpc':None}
+        # Broad rankings need current comparable figures and are likely hard to differentiate.
+        if re.search(r'추천|순위|높은\s*(은행|주식)|전망',q):score['reader_utility']=min(score['reader_utility'],5)
+        if risk=='manual_overlap_review':score['site_content_gap']=min(score['site_content_gap'],10)
+        c={'candidate_id':hashlib.sha256((q+'|'+i).encode()).hexdigest()[:16],'primary_keyword':q,'related_keywords':g['keywords'],'category':g['category'],'intent':i,'preliminary_score':round(sum(score.values()),1),'components':score,'duplicate_risk':risk,'existing_post_matches':near,'official_matches':official,'news_matches':news,'calendar_matches':calendar,'observed_evidence':sorted(g['evidence'],key=lambda e:compact(e['keyword'])!=compact(q))[:8],'observed_days':days,'title_drafts':title_candidates(q,i,model,pd),'competition':'unverified_live_serp_required','search_volume':None,'cpc':None}
         candidates.append(c)
     # Official releases and dates create independent editorial leads, not observed search queries.
     event_leads=[]
@@ -220,7 +227,7 @@ def rank(root,now=None,use_kiwi=True,limit=20):
         c=max(pool,key=lambda x:(utility(x),x['preliminary_score'],x['primary_keyword']))
         c['selection_utility']=round(utility(c),2);c['rank']=len(chosen)+1
         chosen.append(c);counts[c['category']]+=1;ordered.remove(c)
-    return {'schema':1,'version':VERSION,'generated_at':now.isoformat(),'status':'observed' if chosen else 'unavailable','analysis_engine':a.engine,'kiwi_version':a.version,'fallback':a.fallback,'source_status':status,'input_evidence_count':len(rows),'filtered_counts':rejected,'groups_count':len(groups),'eligible_count':len(candidates),'shortlist_count':len(chosen),'post_coverage':{'known_urls':posts.get('known_count',0),'actual_titles':sum(d['kind']=='actual_title' for d in pd),'url_slug_only':sum(d['kind']=='url_slug_only' for d in pd),'coverage_fraction':round(coverage,3),'private_and_scheduled':'not_available'},'candidates':chosen,'duplicate_review':review[:40],'official_calendar_leads':event_leads,'limitations':['preliminary editorial heuristic, not search rank/volume/CPC/CTR','title drafts require human-language and live SERP review','no semantic identity guarantee; URL slugs are not verified titles','no automatically published article','score not calibrated against traffic yet']}
+    return {'schema':1,'version':VERSION,'generated_at':now.isoformat(),'status':'observed' if chosen else 'unavailable','analysis_engine':a.engine,'kiwi_version':a.version,'fallback':a.fallback,'source_status':status,'input_evidence_count':len(rows),'filtered_counts':rejected,'groups_count':len(groups),'eligible_count':len(candidates),'shortlist_count':len(chosen),'post_coverage':{'known_urls':posts.get('known_count',0),'actual_titles':sum(d['kind']=='actual_title' for d in pd),'url_slug_only':sum(d['kind']=='url_slug_only' for d in pd),'coverage_fraction':round(coverage,3),'verified_title_fraction':round(actual_coverage,3),'private_and_scheduled':'not_available'},'candidates':chosen,'duplicate_review':review[:40],'official_calendar_leads':event_leads,'limitations':['preliminary editorial heuristic, not search rank/volume/CPC/CTR','title drafts require human-language and live SERP review','no semantic identity guarantee; URL slugs are not verified titles','no automatically published article','score not calibrated against traffic yet']}
 def verify(d):
     if d['status']!='observed' or not d['candidates']:raise ValueError('no eligible candidates')
     ids=set()
