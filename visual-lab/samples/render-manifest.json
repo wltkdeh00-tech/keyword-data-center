@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "version": "0.1.0",
+  "samples": [
+    {
+      "id": "rights-flow",
+      "type": "flow",
+      "engine": "antv_infographic",
+      "html": "rights-flow.html",
+      "svg": null,
+      "note": "일반적인 설명용 절차 · 실제 권리 및 조건은 기업별로 다름",
+      "labels": [
+        "공시 확인",
+        "권리 확인",
+        "선택 결정",
+        "일정 관리"
+      ],
+      "values": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "title": "유상증자 참여 전 확인 순서"
+    },
+    {
+      "id": "share-comparison",
+      "type": "compare",
+      "engine": "custom_html",
+      "html": "share-comparison.html",
+      "svg": null,
+      "note": "개념 설명용 · 구체적인 법적·회계적 효과는 상황에 따라 다름",
+      "labels": [
+        "자사주 매입",
+        "자사주 소각"
+      ],
+      "values": [
+        null,
+        null
+      ],
+      "title": "자사주 매입과 소각의 차이"
+    },
+    {
+      "id": "interest-example",
+      "type": "bar",
+      "engine": "echarts_ssr",
+      "html": "interest-example.html",
+      "svg": "interest-example.svg",
+      "note": "가정값으로 계산한 예시 · 세금 및 상품 조건 미반영",
+      "labels": [
+        "연 2.5%",
+        "연 3.0%",
+        "연 3.5%"
+      ],
+      "values": [
+        25,
+        30,
+        35
+      ],
+      "title": "같은 원금, 다른 예금 이자"
+    },
+    {
+      "id": "allocation-example",
+      "type": "donut",
+      "engine": "echarts_ssr",
+      "html": "allocation-example.html",
+      "svg": "allocation-example.svg",
+      "note": "설명용 가정값 · 투자 추천이나 실제 수익률 아님",
+      "labels": [
+        "주식형",
+        "채권형",
+        "현금성",
+        "기타"
+      ],
+      "values": [
+        40,
+        30,
+        20,
+        10
+      ],
+      "title": "가상의 투자 자산 구성"
+    }
+  ]
+}

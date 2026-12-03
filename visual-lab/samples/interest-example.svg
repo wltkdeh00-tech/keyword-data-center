@@ -1,0 +1,44 @@
+<svg width="720" height="330" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 720 330">
+<rect width="720" height="330" x="0" y="0" fill="#ffffff"></rect>
+<path d="M92 282.5L678 282.5" fill="none" pointer-events="visible" stroke="#e6edf1" class="zr0-cls-0"></path>
+<path d="M92 220.5L678 220.5" fill="none" pointer-events="visible" stroke="#e6edf1" class="zr0-cls-0"></path>
+<path d="M92 158.5L678 158.5" fill="none" pointer-events="visible" stroke="#e6edf1" class="zr0-cls-0"></path>
+<path d="M92 96.5L678 96.5" fill="none" pointer-events="visible" stroke="#e6edf1" class="zr0-cls-0"></path>
+<path d="M92 34.5L678 34.5" fill="none" pointer-events="visible" stroke="#e6edf1" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:15px;font-family:Noto Sans CJK KR, sans-serif;" y="-7.5" transform="translate(92 19)" fill="#183344">만원</text>
+<path d="M92 282.5L678 282.5" fill="none" pointer-events="visible" stroke="#b7c6ce" stroke-linecap="round" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:15px;font-family:Noto Sans CJK KR, sans-serif;" transform="translate(84 282)" fill="#54555a">0</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:15px;font-family:Noto Sans CJK KR, sans-serif;" transform="translate(84 220)" fill="#54555a">10</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:15px;font-family:Noto Sans CJK KR, sans-serif;" transform="translate(84 158)" fill="#54555a">20</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:15px;font-family:Noto Sans CJK KR, sans-serif;" transform="translate(84 96)" fill="#54555a">30</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:15px;font-family:Noto Sans CJK KR, sans-serif;" transform="translate(84 34)" fill="#54555a">40</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:17px;font-family:Noto Sans CJK KR, sans-serif;" xml:space="preserve" y="8.5" transform="translate(189.6667 290)" fill="#536a76">연 2.5%</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:17px;font-family:Noto Sans CJK KR, sans-serif;" xml:space="preserve" y="8.5" transform="translate(385 290)" fill="#536a76">연 3.0%</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:17px;font-family:Noto Sans CJK KR, sans-serif;" xml:space="preserve" y="8.5" transform="translate(580.3333 290)" fill="#536a76">연 3.5%</text>
+<path d="M145.7 127L233.7 127A6 6 0 0 1 239.7 133L239.7 282L139.7 282L139.7 133A6 6 0 0 1 145.7 127" fill="#174b68" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr0-cls-1"></path>
+<path d="M341 96L429 96A6 6 0 0 1 435 102L435 282L335 282L335 102A6 6 0 0 1 341 96" fill="#21847f" ecmeta_series_index="0" ecmeta_data_index="1" ecmeta_ssr_type="chart" class="zr0-cls-2"></path>
+<path d="M536.3 65L624.3 65A6 6 0 0 1 630.3 71L630.3 282L530.3 282L530.3 71A6 6 0 0 1 536.3 65" fill="#c28b37" ecmeta_series_index="0" ecmeta_data_index="2" ecmeta_ssr_type="chart" class="zr0-cls-3"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:22px;font-family:Noto Sans CJK KR, sans-serif;font-weight:bold;" xml:space="preserve" y="-11" transform="translate(189.6667 122)" fill="#333" stroke="rgb(255,255,255)" stroke-width="2" paint-order="stroke" stroke-miterlimit="2">25 만원</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:22px;font-family:Noto Sans CJK KR, sans-serif;font-weight:bold;" xml:space="preserve" y="-11" transform="translate(385 91)" fill="#333" stroke="rgb(255,255,255)" stroke-width="2" paint-order="stroke" stroke-miterlimit="2">30 만원</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:22px;font-family:Noto Sans CJK KR, sans-serif;font-weight:bold;" xml:space="preserve" y="-11" transform="translate(580.3333 60)" fill="#333" stroke="rgb(255,255,255)" stroke-width="2" paint-order="stroke" stroke-miterlimit="2">35 만원</text>
+<style ><![CDATA[
+.zr0-cls-0:hover {
+pointer-events:none;
+}
+.zr0-cls-1:hover {
+cursor:pointer;
+fill:rgba(25,82,114,1);
+}
+.zr0-cls-2:hover {
+cursor:pointer;
+fill:rgba(36,145,139,1);
+}
+.zr0-cls-3:hover {
+cursor:pointer;
+fill:rgba(213,152,60,1);
+}
+
+]]>
+
+</style>
+</svg>
