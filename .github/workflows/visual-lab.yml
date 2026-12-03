@@ -50,7 +50,7 @@ jobs:
       - name: Publish verified public sample SVG HTML and audit
         run: |
           mkdir -p samples
-          cp output/*.html output/*.svg output/*manifest.json output/*audit.json samples/
+          cp output/*.html output/*.svg output/*.png output/*manifest.json output/*audit.json samples/
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add samples/
