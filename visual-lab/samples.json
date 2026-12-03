@@ -1,0 +1,115 @@
+[
+  {
+    "id": "rights-flow",
+    "type": "flow",
+    "tag": "FINANCE EXPLAINER",
+    "title": "유상증자 참여 전 확인 순서",
+    "subtitle": "기업별 실제 일정은 공시에서 확인",
+    "note": "일반적인 설명용 절차 · 실제 권리 및 조건은 기업별로 다름",
+    "items": [
+      {
+        "label": "공시 확인",
+        "desc": "발행 조건과 대상 확인"
+      },
+      {
+        "label": "권리 확인",
+        "desc": "신주인수권 및 배정 여부"
+      },
+      {
+        "label": "선택 결정",
+        "desc": "청약·매도 가능 여부 확인"
+      },
+      {
+        "label": "일정 관리",
+        "desc": "납입·상장 일정 확인"
+      }
+    ]
+  },
+  {
+    "id": "share-comparison",
+    "type": "compare",
+    "tag": "MARKET MECHANISM",
+    "title": "자사주 매입과 소각의 차이",
+    "subtitle": "발행 주식과 회사 보유 주식 관점에서 비교",
+    "note": "개념 설명용 · 구체적인 법적·회계적 효과는 상황에 따라 다름",
+    "items": [
+      {
+        "label": "자사주 매입",
+        "desc": "회사가 자기 주식을 취득",
+        "details": [
+          "발행 주식 수 자체는 그대로",
+          "회사 보유 자기주식 증가",
+          "매입만으로 소각 확정은 아님"
+        ]
+      },
+      {
+        "label": "자사주 소각",
+        "desc": "자기 주식을 소멸시키는 절차",
+        "details": [
+          "소각 대상 주식이 없어짐",
+          "발행 주식 수 감소",
+          "구체적 절차와 공시 확인"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "interest-example",
+    "type": "bar",
+    "tag": "NUMBERS IN CONTEXT",
+    "title": "같은 원금, 다른 예금 이자",
+    "subtitle": "1,000만원을 1년간 단리로 예치한 세전 이자",
+    "unit": "만원",
+    "note": "가정값으로 계산한 예시 · 세금 및 상품 조건 미반영",
+    "items": [
+      {
+        "label": "연 2.5%",
+        "value": 25
+      },
+      {
+        "label": "연 3.0%",
+        "value": 30
+      },
+      {
+        "label": "연 3.5%",
+        "value": 35
+      }
+    ],
+    "calculation": {
+      "principal": 10000000,
+      "years": 1,
+      "rates": [
+        2.5,
+        3,
+        3.5
+      ]
+    }
+  },
+  {
+    "id": "allocation-example",
+    "type": "donut",
+    "tag": "PORTFOLIO STRUCTURE",
+    "title": "가상의 투자 자산 구성",
+    "subtitle": "총 1,000만원의 자산 배분 설명 예시",
+    "unit": "%",
+    "note": "설명용 가정값 · 투자 추천이나 실제 수익률 아님",
+    "items": [
+      {
+        "label": "주식형",
+        "value": 40
+      },
+      {
+        "label": "채권형",
+        "value": 30
+      },
+      {
+        "label": "현금성",
+        "value": 20
+      },
+      {
+        "label": "기타",
+        "value": 10
+      }
+    ]
+  }
+]
