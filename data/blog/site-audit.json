@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-03T14:20:58.158229+09:00",
+  "status": "observed",
+  "count": 12,
+  "observed_checks": 12,
+  "sites": [
+    {
+      "site": "https://gossinesan.tistory.com",
+      "generated_at": "2026-12-03T14:20:58.158229+09:00",
+      "checks": [
+        {
+          "url": "https://gossinesan.tistory.com/robots.txt",
+          "final_url": "https://gossinesan.tistory.com/robots.txt",
+          "http": 200,
+          "status": "observed",
+          "bytes": 185,
+          "robots_rules_present": true
+        },
+        {
+          "url": "https://gossinesan.tistory.com/sitemap.xml",
+          "final_url": "https://gossinesan.tistory.com/sitemap.xml",
+          "http": 200,
+          "status": "observed",
+          "bytes": 43619,
+          "sitemap_type": "urlset",
+          "entries": 152
+        },
+        {
+          "url": "https://gossinesan.tistory.com/ads.txt",
+          "final_url": "https://gossinesan.tistory.com/ads.txt",
+          "http": 404,
+          "status": "observed",
+          "bytes": 0
+        },
+        {
+          "url": "https://gossinesan.tistory.com/",
+          "final_url": "https://gossinesan.tistory.com/",
+          "http": 200,
+          "status": "observed",
+          "bytes": 93083,
+          "title": "부자의 로드맵",
+          "description_present": true,
+          "canonical": "https://gossinesan.tistory.com",
+          "robots": null,
+          "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ftistory1.daumcdn.net%2Ftistory%2F6433045%2Fattach%2Fdb8b519296ce4fb482a1787e99485b13",
+          "internal_links": 37,
+          "sample_internal_links": [
+            {
+              "url": "https://gossinesan.tistory.com/category",
+              "http": 200
+            },
+            {
+              "url": "https://gossinesan.tistory.com/category/%EA%B1%B4%EA%B0%95%EC%9D%98%20%EB%AA%A8%EB%93%A0%EA%B2%83",
+              "http": 200
+            },
+            {
+              "url": "https://gossinesan.tistory.com/category/%EA%B2%BD%EC%A0%9C%EC%9D%98%20%EB%AA%A8%EB%93%A0%EA%B2%83",
+              "http": 200
+            },
+            {
+              "url": "https://gossinesan.tistory.com/category/%EA%B2%BD%EC%A0%9C%EC%9D%98%20%EB%AA%A8%EB%93%A0%EA%B2%83/%EA%B2%BD%EC%A0%9C%20%EC%9D%B4%EC%8A%88%20%EB%B8%8C%EB%A6%AC%ED%95%91",
+              "http": 200
+            },
+            {
+              "url": "https://gossinesan.tistory.com/category/%EA%B2%BD%EC%A0%9C%EC%9D%98%20%EB%AA%A8%EB%93%A0%EA%B2%83/%EB%B6%80%EB%8F%99%EC%82%B0%20%EB%B0%8F%20%EC%9B%90%EC%9E%90%EC%9E%AC",
+              "http": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "https://numberlife.pages.dev",
+      "generated_at": "2026-12-03T14:20:58.158229+09:00",
+      "checks": [
+        {
+          "url": "https://numberlife.pages.dev/robots.txt",
+          "final_url": "https://numberlife.pages.dev/robots.txt",
+          "http": 200,
+          "status": "observed",
+          "bytes": 73,
+          "robots_rules_present": true
+        },
+        {
+          "url": "https://numberlife.pages.dev/sitemap.xml",
+          "final_url": "https://numberlife.pages.dev/sitemap.xml",
+          "http": 200,
+          "status": "observed",
+          "bytes": 57985,
+          "sitemap_type": "urlset",
+          "entries": 148
+        },
+        {
+          "url": "https://numberlife.pages.dev/ads.txt",
+          "final_url": "https://numberlife.pages.dev/ads.txt",
+          "http": 200,
+          "status": "observed",
+          "bytes": 59,
+          "google_publisher_present": true
+        },
+        {
+          "url": "https://numberlife.pages.dev/",
+          "final_url": "https://numberlife.pages.dev/",
+          "http": 200,
+          "status": "observed",
+          "bytes": 44642,
+          "title": "생활 종합 계산기 · 60가지 무료 계산 도구 | 숫자생활",
+          "description_present": true,
+          "canonical": "https://numberlife.pages.dev/",
+          "robots": "index,follow",
+          "image": null,
+          "internal_links": 76,
+          "sample_internal_links": [
+            {
+              "url": "https://numberlife.pages.dev/about",
+              "http": 200
+            },
+            {
+              "url": "https://numberlife.pages.dev/all",
+              "http": 200
+            },
+            {
+              "url": "https://numberlife.pages.dev/car",
+              "http": 200
+            },
+            {
+              "url": "https://numberlife.pages.dev/car/commute",
+              "http": 200
+            },
+            {
+              "url": "https://numberlife.pages.dev/car/ev-compare",
+              "http": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "https://filelife.pages.dev",
+      "generated_at": "2026-12-03T14:20:58.158229+09:00",
+      "checks": [
+        {
+          "url": "https://filelife.pages.dev/robots.txt",
+          "final_url": "https://filelife.pages.dev/robots.txt",
+          "http": 200,
+          "status": "observed",
+          "bytes": 144,
+          "robots_rules_present": true
+        },
+        {
+          "url": "https://filelife.pages.dev/sitemap.xml",
+          "final_url": "https://filelife.pages.dev/sitemap.xml",
+          "http": 200,
+          "status": "observed",
+          "bytes": 38728,
+          "sitemap_type": "urlset",
+          "entries": 100
+        },
+        {
+          "url": "https://filelife.pages.dev/ads.txt",
+          "final_url": "https://filelife.pages.dev/ads.txt",
+          "http": 200,
+          "status": "observed",
+          "bytes": 60,
+          "google_publisher_present": true
+        },
+        {
+          "url": "https://filelife.pages.dev/",
+          "final_url": "https://filelife.pages.dev/",
+          "http": 200,
+          "status": "observed",
+          "bytes": 42761,
+          "title": "무료 PDF 합치기·용량 줄이기·이미지 변환 | 파일생활",
+          "description_present": true,
+          "canonical": "https://filelife.pages.dev/",
+          "robots": null,
+          "image": null,
+          "internal_links": 54,
+          "sample_internal_links": [
+            {
+              "url": "https://filelife.pages.dev/about",
+              "http": 200
+            },
+            {
+              "url": "https://filelife.pages.dev/contact",
+              "http": 200
+            },
+            {
+              "url": "https://filelife.pages.dev/en",
+              "http": 200
+            },
+            {
+              "url": "https://filelife.pages.dev/image/adjust",
+              "http": 200
+            },
+            {
+              "url": "https://filelife.pages.dev/image/border",
+              "http": 200
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "HTTP/metadata samples; not search-engine indexing, approval or ranking"
+}

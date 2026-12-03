@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-03T14:20:58.158229+09:00",
+  "status": "observed",
+  "count": 8,
+  "rows": [
+    {
+      "title": "U.S. International Trade in Goods and Services, October 2026",
+      "date": "2026-12-08T22:30:00+09:00",
+      "precision": "KST",
+      "source": "bea",
+      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+    },
+    {
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "date": "2026-12-10T22:30:00+09:00",
+      "precision": "KST",
+      "source": "bea",
+      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+    },
+    {
+      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "date": "2026-12-18T22:30:00+09:00",
+      "precision": "KST",
+      "source": "bea",
+      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+    },
+    {
+      "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+      "date": "2026-12-23T22:30:00+09:00",
+      "precision": "KST",
+      "source": "bea",
+      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+    },
+    {
+      "title": "Personal Income and Outlays, November 2026",
+      "date": "2026-12-23T22:30:00+09:00",
+      "precision": "KST",
+      "source": "bea",
+      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+    },
+    {
+      "title": "U.S. International Trade in Goods and Services, November 2026",
+      "date": "2027-01-07T22:30:00+09:00",
+      "precision": "KST",
+      "source": "bea",
+      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+    },
+    {
+      "title": "GDP (Advance Estimate), 4th Quarter and Year 2026",
+      "date": "2027-01-28T22:30:00+09:00",
+      "precision": "KST",
+      "source": "bea",
+      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+    },
+    {
+      "title": "Personal Income and Outlays, December 2026",
+      "date": "2027-01-28T22:30:00+09:00",
+      "precision": "KST",
+      "source": "bea",
+      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+    }
+  ],
+  "sources": [
+    {
+      "source": "bls",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "status": "unavailable",
+      "reason": "HTTP 403"
+    },
+    {
+      "source": "bea",
+      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+      "status": "observed",
+      "count": 8
+    }
+  ]
+}
