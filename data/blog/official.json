@@ -1,9 +1,27 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T14:20:58.158229+09:00",
+  "generated_at": "2026-12-04T15:20:02.013267+09:00",
   "status": "observed",
   "count": 215,
   "rows": [
+    {
+      "title": "[보도참고자료] 단기 기후변화 스트레스 테스트 결과",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067462&menuNo=200690",
+      "published_at": "Fri, 04 Dec 2026 14:00:00 +0900",
+      "source": "bok_press"
+    },
+    {
+      "title": "[보도자료] 한은-금감원-기상청 공동 기후금융 컨퍼런스 개최",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067461&menuNo=200690",
+      "published_at": "Fri, 04 Dec 2026 14:00:00 +0900",
+      "source": "bok_press"
+    },
+    {
+      "title": "2026년 3/4분기 예금취급기관 산업별 대출금",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067436&menuNo=200690",
+      "published_at": "Fri, 04 Dec 2026 12:00:00 +0900",
+      "source": "bok_press"
+    },
     {
       "title": "[보도자료] 2026년 가계금융복지조사 결과",
       "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067396&menuNo=200690",
@@ -455,14 +473,14 @@
       "source": "bok_press"
     },
     {
-      "title": "[보도자료] 2026년 상반기중 전자지급서비스 이용현황",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064870&menuNo=200690",
+      "title": "2025년 공공부문계정(잠정)",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064862&menuNo=200690",
       "published_at": "Fri, 18 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "2025년 공공부문계정(잠정)",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064862&menuNo=200690",
+      "title": "[보도자료] 2026년 상반기중 전자지급서비스 이용현황",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064870&menuNo=200690",
       "published_at": "Fri, 18 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -473,14 +491,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2026년 상반기 지식서비스 무역통계(잠정)",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064821&menuNo=200690",
+      "title": "2026년 8월 이후 국제금융&middot;외환시장 동향",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064829&menuNo=200690",
       "published_at": "Thu, 17 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "2026년 8월 이후 국제금융&middot;외환시장 동향",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064829&menuNo=200690",
+      "title": "2026년 상반기 지식서비스 무역통계(잠정)",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064821&menuNo=200690",
       "published_at": "Thu, 17 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -587,22 +605,10 @@
       "source": "bok_press"
     },
     {
-      "title": "[보도자료] 2026년 2/4분기중 주요 기관투자가의 외화증권투자 동향",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064319&menuNo=200690",
-      "published_at": "Tue, 01 Sep 2026 12:00:00 +0900",
-      "source": "bok_press"
-    },
-    {
-      "title": "[보도참고자료] 新뉴스심리지수 공표",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064326&menuNo=200690",
-      "published_at": "Tue, 01 Sep 2026 12:00:00 +0900",
-      "source": "bok_press"
-    },
-    {
-      "title": "[보도자료] 2026년 7월중 거주자외화예금 동향",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064253&menuNo=200690",
-      "published_at": "Fri, 28 Aug 2026 12:00:00 +0900",
-      "source": "bok_press"
+      "title": "주간보도계획(26.12.7~26.12.14)",
+      "url": "https://www.bok.or.kr/portal/bbs/P0001726/view.do?nttId=11067447&menuNo=200039",
+      "published_at": "Fri, 04 Dec 2026 10:00:00 +0900",
+      "source": "bok_weekly"
     },
     {
       "title": "주간보도계획(26.11.30~26.12.7)",
@@ -1196,12 +1202,6 @@
       "title": "주간보도계획(2024.12.16~2024.12.23)",
       "url": "https://www.bok.or.kr/portal/bbs/P0001726/view.do?nttId=10088590&menuNo=200039",
       "published_at": "Fri, 13 Dec 2024 10:00:00 +0900",
-      "source": "bok_weekly"
-    },
-    {
-      "title": "주간보도계획(2024.12.9~2024.12.16)",
-      "url": "https://www.bok.or.kr/portal/bbs/P0001726/view.do?nttId=10088460&menuNo=200039",
-      "published_at": "Fri, 06 Dec 2024 10:00:00 +0900",
       "source": "bok_weekly"
     },
     {
