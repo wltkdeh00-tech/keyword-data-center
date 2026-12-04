@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T15:20:02.013267+09:00",
+  "generated_at": "2026-12-04T19:48:13.560865+09:00",
   "status": "observed",
   "count": 215,
   "rows": [
@@ -473,14 +473,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2025년 공공부문계정(잠정)",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064862&menuNo=200690",
+      "title": "[보도자료] 2026년 상반기중 전자지급서비스 이용현황",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064870&menuNo=200690",
       "published_at": "Fri, 18 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "[보도자료] 2026년 상반기중 전자지급서비스 이용현황",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064870&menuNo=200690",
+      "title": "2025년 공공부문계정(잠정)",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064862&menuNo=200690",
       "published_at": "Fri, 18 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
