@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T19:48:13.560865+09:00",
+  "generated_at": "2026-12-05T12:02:01.448338+09:00",
   "status": "observed",
   "count": 12,
   "observed_checks": 11,
   "sites": [
     {
       "site": "https://gossinesan.tistory.com",
-      "generated_at": "2026-12-04T19:48:13.560865+09:00",
+      "generated_at": "2026-12-05T12:02:01.448338+09:00",
       "checks": [
         {
           "url": "https://gossinesan.tistory.com/robots.txt",
@@ -22,9 +22,9 @@
           "final_url": "https://gossinesan.tistory.com/sitemap.xml",
           "http": 200,
           "status": "observed",
-          "bytes": 45024,
+          "bytes": 45348,
           "sitemap_type": "urlset",
-          "entries": 156
+          "entries": 157
         },
         {
           "url": "https://gossinesan.tistory.com/ads.txt",
@@ -38,7 +38,7 @@
           "final_url": "https://gossinesan.tistory.com/",
           "http": 200,
           "status": "observed",
-          "bytes": 95182,
+          "bytes": 95363,
           "title": "부자의 로드맵",
           "description_present": true,
           "canonical": "https://gossinesan.tistory.com",
@@ -72,7 +72,7 @@
     },
     {
       "site": "https://numberlife.pages.dev",
-      "generated_at": "2026-12-04T19:48:13.560865+09:00",
+      "generated_at": "2026-12-05T12:02:01.448338+09:00",
       "checks": [
         {
           "url": "https://numberlife.pages.dev/robots.txt",
@@ -108,7 +108,7 @@
     },
     {
       "site": "https://filelife.pages.dev",
-      "generated_at": "2026-12-04T19:48:13.560865+09:00",
+      "generated_at": "2026-12-05T12:02:01.448338+09:00",
       "checks": [
         {
           "url": "https://filelife.pages.dev/robots.txt",
