@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T11:41:39.897715+09:00",
+  "generated_at": "2026-12-06T23:41:09.932985+09:00",
   "status": "observed",
-  "count": 8,
+  "count": 9,
   "rows": [
     {
       "title": "U.S. International Trade in Goods and Services, October 2026",
@@ -59,6 +59,13 @@
       "precision": "KST",
       "source": "bea",
       "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+    },
+    {
+      "title": "U.S. International Trade in Goods and Services, December and Annual 2026",
+      "date": "2027-02-04T22:30:00+09:00",
+      "precision": "KST",
+      "source": "bea",
+      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
     }
   ],
   "sources": [
@@ -72,7 +79,7 @@
       "source": "bea",
       "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
       "status": "observed",
-      "count": 8
+      "count": 9
     }
   ]
 }

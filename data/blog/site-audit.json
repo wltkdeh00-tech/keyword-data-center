@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T11:41:39.897715+09:00",
+  "generated_at": "2026-12-06T23:41:09.932985+09:00",
   "status": "observed",
   "count": 12,
   "observed_checks": 11,
   "sites": [
     {
       "site": "https://gossinesan.tistory.com",
-      "generated_at": "2026-12-06T11:41:39.897715+09:00",
+      "generated_at": "2026-12-06T23:41:09.932985+09:00",
       "checks": [
         {
           "url": "https://gossinesan.tistory.com/robots.txt",
@@ -72,7 +72,7 @@
     },
     {
       "site": "https://numberlife.pages.dev",
-      "generated_at": "2026-12-06T11:41:39.897715+09:00",
+      "generated_at": "2026-12-06T23:41:09.932985+09:00",
       "checks": [
         {
           "url": "https://numberlife.pages.dev/robots.txt",
@@ -108,7 +108,7 @@
     },
     {
       "site": "https://filelife.pages.dev",
-      "generated_at": "2026-12-06T11:41:39.897715+09:00",
+      "generated_at": "2026-12-06T23:41:09.932985+09:00",
       "checks": [
         {
           "url": "https://filelife.pages.dev/robots.txt",
