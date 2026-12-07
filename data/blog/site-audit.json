@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T11:51:35.373501+09:00",
+  "generated_at": "2026-12-08T02:30:21.383096+09:00",
   "status": "observed",
   "count": 12,
   "observed_checks": 11,
   "sites": [
     {
       "site": "https://gossinesan.tistory.com",
-      "generated_at": "2026-12-07T11:51:35.373501+09:00",
+      "generated_at": "2026-12-08T02:30:21.383096+09:00",
       "checks": [
         {
           "url": "https://gossinesan.tistory.com/robots.txt",
@@ -22,9 +22,9 @@
           "final_url": "https://gossinesan.tistory.com/sitemap.xml",
           "http": 200,
           "status": "observed",
-          "bytes": 45715,
+          "bytes": 46747,
           "sitemap_type": "urlset",
-          "entries": 158
+          "entries": 161
         },
         {
           "url": "https://gossinesan.tistory.com/ads.txt",
@@ -38,13 +38,13 @@
           "final_url": "https://gossinesan.tistory.com/",
           "http": 200,
           "status": "observed",
-          "bytes": 96090,
+          "bytes": 96144,
           "title": "부자의 로드맵",
           "description_present": true,
           "canonical": "https://gossinesan.tistory.com",
           "robots": null,
           "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ftistory1.daumcdn.net%2Ftistory%2F6433045%2Fattach%2Fdb8b519296ce4fb482a1787e99485b13",
-          "internal_links": 35,
+          "internal_links": 36,
           "sample_internal_links": [
             {
               "url": "https://gossinesan.tistory.com/category",
@@ -72,7 +72,7 @@
     },
     {
       "site": "https://numberlife.pages.dev",
-      "generated_at": "2026-12-07T11:51:35.373501+09:00",
+      "generated_at": "2026-12-08T02:30:21.383096+09:00",
       "checks": [
         {
           "url": "https://numberlife.pages.dev/robots.txt",
@@ -108,7 +108,7 @@
     },
     {
       "site": "https://filelife.pages.dev",
-      "generated_at": "2026-12-07T11:51:35.373501+09:00",
+      "generated_at": "2026-12-08T02:30:21.383096+09:00",
       "checks": [
         {
           "url": "https://filelife.pages.dev/robots.txt",
