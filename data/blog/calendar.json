@@ -1,16 +1,9 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T16:16:33.043849+09:00",
+  "generated_at": "2026-12-09T02:09:10.090815+09:00",
   "status": "observed",
-  "count": 9,
+  "count": 8,
   "rows": [
-    {
-      "title": "U.S. International Trade in Goods and Services, October 2026",
-      "date": "2026-12-08T22:30:00+09:00",
-      "precision": "KST",
-      "source": "bea",
-      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
-    },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
       "date": "2026-12-10T22:30:00+09:00",
@@ -79,7 +72,7 @@
       "source": "bea",
       "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
       "status": "observed",
-      "count": 9
+      "count": 8
     }
   ]
 }
