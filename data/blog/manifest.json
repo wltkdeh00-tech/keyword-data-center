@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "version": "1.1.0",
-  "generated_at": "2026-12-09T15:06:36.686958+09:00",
+  "generated_at": "2026-12-10T04:24:58.768679+09:00",
   "modules": {
     "posts": {
       "status": "observed",
-      "count": 154,
+      "count": 156,
       "path": "data/blog/posts-attempt.json",
       "latest_path": "data/blog/posts.json"
     },
     "expanded-keywords": {
       "status": "observed",
-      "count": 74,
+      "count": 66,
       "path": "data/blog/expanded-keywords-attempt.json",
       "latest_path": "data/blog/expanded-keywords.json"
     },
@@ -29,7 +29,7 @@
     },
     "news-groups": {
       "status": "observed",
-      "count": 303,
+      "count": 299,
       "path": "data/blog/news-groups-attempt.json",
       "latest_path": "data/blog/news-groups.json"
     },

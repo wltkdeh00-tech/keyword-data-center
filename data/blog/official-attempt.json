@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T15:06:36.686958+09:00",
+  "generated_at": "2026-12-10T04:24:58.768679+09:00",
   "status": "observed",
   "count": 215,
   "rows": [
@@ -17,14 +17,14 @@
       "source": "bok_press"
     },
     {
-      "title": "[보도자료] 한은-금감원-기상청 공동 기후금융 컨퍼런스 개최",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067461&menuNo=200690",
+      "title": "[보도참고자료] 단기 기후변화 스트레스 테스트 결과",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067462&menuNo=200690",
       "published_at": "Fri, 04 Dec 2026 14:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "[보도참고자료] 단기 기후변화 스트레스 테스트 결과",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067462&menuNo=200690",
+      "title": "[보도자료] 한은-금감원-기상청 공동 기후금융 컨퍼런스 개최",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067461&menuNo=200690",
       "published_at": "Fri, 04 Dec 2026 14:00:00 +0900",
       "source": "bok_press"
     },
@@ -347,14 +347,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2026년 8월 통화 및 유동성",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065575&menuNo=200690",
+      "title": "2026년 9월 금융시장 동향",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065586&menuNo=200690",
       "published_at": "Thu, 15 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "2026년 9월 금융시장 동향",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065586&menuNo=200690",
+      "title": "2026년 8월 통화 및 유동성",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065575&menuNo=200690",
       "published_at": "Thu, 15 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -389,14 +389,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2026년 2/4분기중 자금순환(잠정)",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065338&menuNo=200690",
+      "title": "한국은행 부총재보 인사",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065380&menuNo=200690",
       "published_at": "Wed, 07 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "한국은행 부총재보 인사",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065380&menuNo=200690",
+      "title": "2026년 2/4분기중 자금순환(잠정)",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065338&menuNo=200690",
       "published_at": "Wed, 07 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -485,14 +485,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2025년 공공부문계정(잠정)",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064862&menuNo=200690",
+      "title": "[보도자료] 2026년 상반기중 전자지급서비스 이용현황",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064870&menuNo=200690",
       "published_at": "Fri, 18 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "[보도자료] 2026년 상반기중 전자지급서비스 이용현황",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064870&menuNo=200690",
+      "title": "2025년 공공부문계정(잠정)",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064862&menuNo=200690",
       "published_at": "Fri, 18 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -1205,6 +1205,18 @@
       "source": "bok_weekly"
     },
     {
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
+      "source": "fed_monetary"
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
+      "source": "fed_monetary"
+    },
+    {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "published_at": "Tue, 24 Nov 2026 19:00:00 GMT",
@@ -1280,18 +1292,6 @@
       "title": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
       "published_at": "Thu, 9 Jul 2026 19:00:00 GMT",
-      "source": "fed_monetary"
-    },
-    {
-      "title": "Minutes of the Federal Open Market Committee, June 16-17, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260708a.htm",
-      "published_at": "Wed, 8 Jul 2026 18:00:00 GMT",
-      "source": "fed_monetary"
-    },
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
-      "published_at": "Wed, 17 Jun 2026 18:00:00 GMT",
       "source": "fed_monetary"
     }
   ],
