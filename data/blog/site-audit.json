@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T06:19:44.357827+09:00",
+  "generated_at": "2026-12-11T20:07:28.574596+09:00",
   "status": "observed",
   "count": 12,
   "observed_checks": 11,
   "sites": [
     {
       "site": "https://gossinesan.tistory.com",
-      "generated_at": "2026-12-11T06:19:44.357827+09:00",
+      "generated_at": "2026-12-11T20:07:28.574596+09:00",
       "checks": [
         {
           "url": "https://gossinesan.tistory.com/robots.txt",
@@ -22,9 +22,9 @@
           "final_url": "https://gossinesan.tistory.com/sitemap.xml",
           "http": 200,
           "status": "observed",
-          "bytes": 50974,
+          "bytes": 52467,
           "sitemap_type": "urlset",
-          "entries": 173
+          "entries": 177
         },
         {
           "url": "https://gossinesan.tistory.com/ads.txt",
@@ -38,7 +38,7 @@
           "final_url": "https://gossinesan.tistory.com/",
           "http": 200,
           "status": "observed",
-          "bytes": 96624,
+          "bytes": 97163,
           "title": "부자의 로드맵",
           "description_present": true,
           "canonical": "https://gossinesan.tistory.com",
@@ -72,7 +72,7 @@
     },
     {
       "site": "https://numberlife.pages.dev",
-      "generated_at": "2026-12-11T06:19:44.357827+09:00",
+      "generated_at": "2026-12-11T20:07:28.574596+09:00",
       "checks": [
         {
           "url": "https://numberlife.pages.dev/robots.txt",
@@ -108,7 +108,7 @@
     },
     {
       "site": "https://filelife.pages.dev",
-      "generated_at": "2026-12-11T06:19:44.357827+09:00",
+      "generated_at": "2026-12-11T20:07:28.574596+09:00",
       "checks": [
         {
           "url": "https://filelife.pages.dev/robots.txt",
@@ -123,9 +123,9 @@
           "final_url": "https://filelife.pages.dev/sitemap.xml",
           "http": 200,
           "status": "observed",
-          "bytes": 38728,
+          "bytes": 42313,
           "sitemap_type": "urlset",
-          "entries": 100
+          "entries": 108
         },
         {
           "url": "https://filelife.pages.dev/ads.txt",
@@ -140,13 +140,13 @@
           "final_url": "https://filelife.pages.dev/",
           "http": 200,
           "status": "observed",
-          "bytes": 42887,
+          "bytes": 43676,
           "title": "무료 PDF 합치기·용량 줄이기·이미지 변환 | 파일생활",
           "description_present": true,
           "canonical": "https://filelife.pages.dev/",
           "robots": null,
           "image": null,
-          "internal_links": 54,
+          "internal_links": 58,
           "sample_internal_links": [
             {
               "url": "https://filelife.pages.dev/about",
@@ -161,11 +161,11 @@
               "http": 200
             },
             {
-              "url": "https://filelife.pages.dev/image/adjust",
+              "url": "https://filelife.pages.dev/guides",
               "http": 200
             },
             {
-              "url": "https://filelife.pages.dev/image/border",
+              "url": "https://filelife.pages.dev/guides/image-upload-limits",
               "http": 200
             }
           ]
