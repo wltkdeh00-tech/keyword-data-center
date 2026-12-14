@@ -1,9 +1,15 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-14T18:40:50.528840+09:00",
+  "generated_at": "2026-12-15T08:22:31.478717+09:00",
   "status": "observed",
   "count": 215,
   "rows": [
+    {
+      "title": "2026년 11월 수출입물가지수 및 무역지수(잠정)",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067771&menuNo=200690",
+      "published_at": "Tue, 15 Dec 2026 06:00:00 +0900",
+      "source": "bok_press"
+    },
     {
       "title": "[보도자료] 국내 생산 금 거래 실시",
       "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067792&menuNo=200690",
@@ -563,14 +569,14 @@
       "source": "bok_press"
     },
     {
-      "title": "「2027년 한국은행 신진작가 공모」실시",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064761&menuNo=200690",
+      "title": "2026년 7월 통화 및 유동성",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064733&menuNo=200690",
       "published_at": "Tue, 15 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "2026년 7월 통화 및 유동성",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064733&menuNo=200690",
+      "title": "「2027년 한국은행 신진작가 공모」실시",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064761&menuNo=200690",
       "published_at": "Tue, 15 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -590,12 +596,6 @@
       "title": "「통화신용정책보고서」(2026년 9월)",
       "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11064612&menuNo=200690",
       "published_at": "Thu, 10 Sep 2026 12:00:00 +0900",
-      "source": "bok_press"
-    },
-    {
-      "title": "2026년 2/4분기 기업경영분석",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064577&menuNo=200690",
-      "published_at": "Wed, 09 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
