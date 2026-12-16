@@ -1,689 +1,657 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T18:37:20.952993+09:00",
+  "generated_at": "2026-12-17T01:18:04.831718+09:00",
   "status": "observed",
   "rows": [
     {
-      "keyword": "자사주 소각 의무화 시행일",
-      "seed": "자사주 소각 의무화",
+      "keyword": "자사주 소각 효과 디시",
+      "seed": "자사주 소각 효과",
       "category": "주식",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%EC%9D%98%EB%AC%B4%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%ED%9A%A8%EA%B3%BC",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "자사주 소각 의무화 이유",
-      "seed": "자사주 소각 의무화",
+      "keyword": "자사주 매입 소각 효과",
+      "seed": "자사주 소각 효과",
       "category": "주식",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%EC%9D%98%EB%AC%B4%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%ED%9A%A8%EA%B3%BC",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "자사주 소각 의무화 법안",
-      "seed": "자사주 소각 의무화",
+      "keyword": "자사주 소각 의무화 효과",
+      "seed": "자사주 소각 효과",
       "category": "주식",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%EC%9D%98%EB%AC%B4%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%ED%9A%A8%EA%B3%BC",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "자사주 소각 의무화 법안 통과",
-      "seed": "자사주 소각 의무화",
+      "keyword": "sk 자사주 소각 효과",
+      "seed": "자사주 소각 효과",
       "category": "주식",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%EC%9D%98%EB%AC%B4%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%ED%9A%A8%EA%B3%BC",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "자사주 소각 의무화란",
-      "seed": "자사주 소각 의무화",
+      "keyword": "하이닉스 자사주 소각 효과",
+      "seed": "자사주 소각 효과",
       "category": "주식",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%EC%9D%98%EB%AC%B4%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%ED%9A%A8%EA%B3%BC",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "자사주 소각 의무화 뜻",
-      "seed": "자사주 소각 의무화",
+      "keyword": "삼성 전자 자사주 소각 효과",
+      "seed": "자사주 소각 효과",
       "category": "주식",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%EC%9D%98%EB%AC%B4%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%ED%9A%A8%EA%B3%BC",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "자사주 소각 의무화 수혜주",
-      "seed": "자사주 소각 의무화",
+      "keyword": "삼성 전기 자사주 소각 효과",
+      "seed": "자사주 소각 효과",
       "category": "주식",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%EC%9D%98%EB%AC%B4%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%ED%9A%A8%EA%B3%BC",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "자사주 소각 의무화 디시",
-      "seed": "자사주 소각 의무화",
+      "keyword": "삼전 자사주 소각 효과",
+      "seed": "자사주 소각 효과",
       "category": "주식",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%EC%9D%98%EB%AC%B4%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%ED%9A%A8%EA%B3%BC",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "자사주 소각 의무화 상법 개정",
-      "seed": "자사주 소각 의무화",
-      "category": "주식",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%EC%9D%98%EB%AC%B4%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "월배당 etf 추천 디시",
-      "seed": "월배당 etf 추천",
+      "keyword": "커버드콜 etf 단점",
+      "seed": "커버드콜 etf",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%94%EB%B0%B0%EB%8B%B9+etf+%EC%B6%94%EC%B2%9C",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+etf",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "미국 월배당 etf 추천",
-      "seed": "월배당 etf 추천",
+      "keyword": "커버드콜 etf 추천",
+      "seed": "커버드콜 etf",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%94%EB%B0%B0%EB%8B%B9+etf+%EC%B6%94%EC%B2%9C",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+etf",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "미국 월배당 etf 추천 디시",
-      "seed": "월배당 etf 추천",
+      "keyword": "커버드콜 etf 뜻",
+      "seed": "커버드콜 etf",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%94%EB%B0%B0%EB%8B%B9+etf+%EC%B6%94%EC%B2%9C",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+etf",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "국내 월배당 etf 추천",
-      "seed": "월배당 etf 추천",
+      "keyword": "커버드콜 etf 장단점",
+      "seed": "커버드콜 etf",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%94%EB%B0%B0%EB%8B%B9+etf+%EC%B6%94%EC%B2%9C",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+etf",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "국내 월배당 etf 추천 디시",
-      "seed": "월배당 etf 추천",
+      "keyword": "커버드콜 etf 세금",
+      "seed": "커버드콜 etf",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%94%EB%B0%B0%EB%8B%B9+etf+%EC%B6%94%EC%B2%9C",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+etf",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "국내상장 미국 월배당 etf 추천",
-      "seed": "월배당 etf 추천",
+      "keyword": "커버드콜 etf 분배금 세금",
+      "seed": "커버드콜 etf",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%94%EB%B0%B0%EB%8B%B9+etf+%EC%B6%94%EC%B2%9C",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+etf",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "isa 월배당 etf 추천",
-      "seed": "월배당 etf 추천",
+      "keyword": "커버드콜 etf 순위",
+      "seed": "커버드콜 etf",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%94%EB%B0%B0%EB%8B%B9+etf+%EC%B6%94%EC%B2%9C",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+etf",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "irp 월배당 etf 추천",
-      "seed": "월배당 etf 추천",
+      "keyword": "커버드콜 etf 디시",
+      "seed": "커버드콜 etf",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%94%EB%B0%B0%EB%8B%B9+etf+%EC%B6%94%EC%B2%9C",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+etf",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "연금저축 월배당 etf 추천",
-      "seed": "월배당 etf 추천",
+      "keyword": "커버드콜 etf란",
+      "seed": "커버드콜 etf",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%94%EB%B0%B0%EB%8B%B9+etf+%EC%B6%94%EC%B2%9C",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+etf",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "금리 인하 요구권",
-      "seed": "금리 인하",
+      "keyword": "금리 전망 2027",
+      "seed": "금리 전망",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%9D%B8%ED%95%98",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%A0%84%EB%A7%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "금리 인하 가능성",
-      "seed": "금리 인하",
+      "keyword": "금리 전망 2026",
+      "seed": "금리 전망",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%9D%B8%ED%95%98",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%A0%84%EB%A7%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "금리 인하 확률 사이트",
-      "seed": "금리 인하",
+      "keyword": "금리 전망 보고서",
+      "seed": "금리 전망",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%9D%B8%ED%95%98",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%A0%84%EB%A7%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "금리 인하 효과",
-      "seed": "금리 인하",
+      "keyword": "금리 전망 디시",
+      "seed": "금리 전망",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%9D%B8%ED%95%98",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%A0%84%EB%A7%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "금리 인하 뜻",
-      "seed": "금리 인하",
+      "keyword": "금리 전망 2025",
+      "seed": "금리 전망",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%9D%B8%ED%95%98",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%A0%84%EB%A7%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "금리 인하 시기",
-      "seed": "금리 인하",
+      "keyword": "금리 전망 pdf",
+      "seed": "금리 전망",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%9D%B8%ED%95%98",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%A0%84%EB%A7%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "금리 인하 확률",
-      "seed": "금리 인하",
+      "keyword": "금리 전망 리포트",
+      "seed": "금리 전망",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%9D%B8%ED%95%98",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%A0%84%EB%A7%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "금리 인하 영향",
-      "seed": "금리 인하",
+      "keyword": "금리 전망 한국",
+      "seed": "금리 전망",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%9D%B8%ED%95%98",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%A0%84%EB%A7%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "금리 인하 수혜주",
-      "seed": "금리 인하",
+      "keyword": "금리 전망 미국",
+      "seed": "금리 전망",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%9D%B8%ED%95%98",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%A0%84%EB%A7%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "isaac sim tutorial",
-      "seed": "isaac sim",
+      "keyword": "적금 추천 디시",
+      "seed": "적금 추천",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isaac+sim",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%81%EA%B8%88+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "isaac sim download",
-      "seed": "isaac sim",
+      "keyword": "적금 추천 2026 디시",
+      "seed": "적금 추천",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isaac+sim",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%81%EA%B8%88+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "isaac sim 설치",
-      "seed": "isaac sim",
+      "keyword": "적금 추천 2026",
+      "seed": "적금 추천",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isaac+sim",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%81%EA%B8%88+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "isaac sim documentation",
-      "seed": "isaac sim",
+      "keyword": "적금 추천 디시 2026",
+      "seed": "적금 추천",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isaac+sim",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%81%EA%B8%88+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "isaac sim 교육",
-      "seed": "isaac sim",
+      "keyword": "적금 추천 더쿠",
+      "seed": "적금 추천",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isaac+sim",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%81%EA%B8%88+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "isaac sim webrtc streaming client",
-      "seed": "isaac sim",
+      "keyword": "적금 추천 청년",
+      "seed": "적금 추천",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isaac+sim",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%81%EA%B8%88+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "isaac sim이란",
-      "seed": "isaac sim",
+      "keyword": "적금 추천해줘",
+      "seed": "적금 추천",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isaac+sim",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%81%EA%B8%88+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "isaac sim 가격",
-      "seed": "isaac sim",
+      "keyword": "적금 추천 은행",
+      "seed": "적금 추천",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isaac+sim",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%81%EA%B8%88+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "isaac sim 최소 사양",
-      "seed": "isaac sim",
+      "keyword": "적금 추천 2025",
+      "seed": "적금 추천",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isaac+sim",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%81%EA%B8%88+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "전세계 인구 실시간",
-      "seed": "전세계 인구",
+      "keyword": "전세연 아나운서 다리",
+      "seed": "전세연 아나운서",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EC%97%B0+%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "전세계 인구 순위",
-      "seed": "전세계 인구",
+      "keyword": "전세연 아나운서 움짤",
+      "seed": "전세연 아나운서",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EC%97%B0+%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "전세계 인구수 2026",
-      "seed": "전세계 인구",
+      "keyword": "전세연 아나운서 키",
+      "seed": "전세연 아나운서",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EC%97%B0+%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "전세계 인구 밀도 순위",
-      "seed": "전세계 인구",
+      "keyword": "전세연 아나운서 인스타",
+      "seed": "전세연 아나운서",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EC%97%B0+%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "전세계 인구 그래프",
-      "seed": "전세계 인구",
+      "keyword": "전세연 아나운서 남친",
+      "seed": "전세연 아나운서",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EC%97%B0+%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "전세계 인구 증가율",
-      "seed": "전세계 인구",
+      "keyword": "전세연 아나운서 프로필",
+      "seed": "전세연 아나운서",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EC%97%B0+%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "전세계 인구 추이",
-      "seed": "전세계 인구",
+      "keyword": "전세연 아나운서 디시",
+      "seed": "전세연 아나운서",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "전세계 인구 밀도 도시 순위",
-      "seed": "전세계 인구",
-      "category": "부동산",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "전세계 인구 변화",
-      "seed": "전세계 인구",
-      "category": "부동산",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "연말정산 간소화 서비스",
-      "seed": "연말정산 간소화",
-      "category": "세금",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "연말정산 간소화 자료 조회",
-      "seed": "연말정산 간소화",
-      "category": "세금",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EC%97%B0+%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
       "keyword": "연말정산 간소화 서비스 기간",
-      "seed": "연말정산 간소화",
+      "seed": "연말정산 간소화 서비스",
       "category": "세금",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "연말정산 간소화 자료 일괄제공 서비스",
-      "seed": "연말정산 간소화",
-      "category": "세금",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "연말정산 간소화 자료",
-      "seed": "연말정산 간소화",
-      "category": "세금",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94+%EC%84%9C%EB%B9%84%EC%8A%A4",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
       "keyword": "연말정산 간소화 서비스 언제부터",
-      "seed": "연말정산 간소화",
+      "seed": "연말정산 간소화 서비스",
       "category": "세금",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "연말정산 간소화 자료 조회 방법",
-      "seed": "연말정산 간소화",
-      "category": "세금",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "연말정산 간소화 기간",
-      "seed": "연말정산 간소화",
-      "category": "세금",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94+%EC%84%9C%EB%B9%84%EC%8A%A4",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
       "keyword": "연말정산 간소화 서비스 2026",
-      "seed": "연말정산 간소화",
+      "seed": "연말정산 간소화 서비스",
       "category": "세금",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94+%EC%84%9C%EB%B9%84%EC%8A%A4",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "전력기기 대장주는",
-      "seed": "전력기기 대장주",
+      "keyword": "연말정산 간소화 서비스 시간",
+      "seed": "연말정산 간소화 서비스",
+      "category": "세금",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94+%EC%84%9C%EB%B9%84%EC%8A%A4",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "연말정산 간소화 서비스 이용 방법",
+      "seed": "연말정산 간소화 서비스",
+      "category": "세금",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94+%EC%84%9C%EB%B9%84%EC%8A%A4",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "연말정산 간소화 서비스 홈페이지",
+      "seed": "연말정산 간소화 서비스",
+      "category": "세금",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94+%EC%84%9C%EB%B9%84%EC%8A%A4",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "연말정산 간소화 서비스 2025",
+      "seed": "연말정산 간소화 서비스",
+      "category": "세금",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94+%EC%84%9C%EB%B9%84%EC%8A%A4",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "연말정산 간소화 서비스 오픈",
+      "seed": "연말정산 간소화 서비스",
+      "category": "세금",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94+%EC%84%9C%EB%B9%84%EC%8A%A4",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "연말정산 간소화 서비스 자료",
+      "seed": "연말정산 간소화 서비스",
+      "category": "세금",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94+%EC%84%9C%EB%B9%84%EC%8A%A4",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "로봇청소기 추천 디시",
+      "seed": "로봇청소기 추천",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%EB%8C%80%EC%9E%A5%EC%A3%BC",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "전력기기 관련 대장주",
-      "seed": "전력기기 대장주",
+      "keyword": "로봇청소기 추천 디시 2026",
+      "seed": "로봇청소기 추천",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%EB%8C%80%EC%9E%A5%EC%A3%BC",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "금 은 투자 전망",
-      "seed": "은 투자 전망",
+      "keyword": "로봇청소기 추천 2026",
+      "seed": "로봇청소기 추천",
+      "category": "산업",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "로봇청소기 추천 클리앙",
+      "seed": "로봇청소기 추천",
+      "category": "산업",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "로봇청소기 추천 클리앙 2026",
+      "seed": "로봇청소기 추천",
+      "category": "산업",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "로봇청소기 추천해줘",
+      "seed": "로봇청소기 추천",
+      "category": "산업",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "로봇청소기 추천 뽐뿌",
+      "seed": "로봇청소기 추천",
+      "category": "산업",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "로봇청소기 추천 더쿠",
+      "seed": "로봇청소기 추천",
+      "category": "산업",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "로봇청소기 추천 귀곰",
+      "seed": "로봇청소기 추천",
+      "category": "산업",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0+%EC%B6%94%EC%B2%9C",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "은 주식 투자 방법",
+      "seed": "은 투자 주식",
       "category": "원자재",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9D%80+%ED%88%AC%EC%9E%90+%EC%A0%84%EB%A7%9D",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9D%80+%ED%88%AC%EC%9E%90+%EC%A3%BC%EC%8B%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "2026 년 은 투자 전망",
-      "seed": "은 투자 전망",
+      "keyword": "10 월 은 주식 투자 에",
+      "seed": "은 투자 주식",
       "category": "원자재",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9D%80+%ED%88%AC%EC%9E%90+%EC%A0%84%EB%A7%9D",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9D%80+%ED%88%AC%EC%9E%90+%EC%A3%BC%EC%8B%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "자동차세 계산기",
-      "seed": "자동차세 계산",
+      "keyword": "주식 은 장기 투자",
+      "seed": "은 투자 주식",
+      "category": "원자재",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9D%80+%ED%88%AC%EC%9E%90+%EC%A3%BC%EC%8B%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "주식투자의 책임은",
+      "seed": "은 투자 주식",
+      "category": "원자재",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9D%80+%ED%88%AC%EC%9E%90+%EC%A3%BC%EC%8B%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "주식은 투자인가",
+      "seed": "은 투자 주식",
+      "category": "원자재",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9D%80+%ED%88%AC%EC%9E%90+%EC%A3%BC%EC%8B%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "주식 은 투자 부동산 은 투기",
+      "seed": "은 투자 주식",
+      "category": "원자재",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9D%80+%ED%88%AC%EC%9E%90+%EC%A3%BC%EC%8B%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "미국 주식 은 투자",
+      "seed": "은 투자 주식",
+      "category": "원자재",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9D%80+%ED%88%AC%EC%9E%90+%EC%A3%BC%EC%8B%9D",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
+    },
+    {
+      "keyword": "자동차세 연납 계산기",
+      "seed": "자동차세 계산기",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0%EA%B8%B0",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "자동차세 계산법",
-      "seed": "자동차세 계산",
+      "keyword": "자동차세 세금 계산기",
+      "seed": "자동차세 계산기",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0%EA%B8%B0",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "자동차세 계산시",
-      "seed": "자동차세 계산",
+      "keyword": "2000cc 자동차세 계산기",
+      "seed": "자동차세 계산기",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0%EA%B8%B0",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "자동차세 계산 기준",
-      "seed": "자동차세 계산",
+      "keyword": "전기차 자동차세 계산기",
+      "seed": "자동차세 계산기",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0%EA%B8%B0",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     },
     {
-      "keyword": "자동차세 계산방식",
-      "seed": "자동차세 계산",
+      "keyword": "카눈 자동차세 계산기",
+      "seed": "자동차세 계산기",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "중고차 자동차세 계산",
-      "seed": "자동차세 계산",
-      "category": "생활경제",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "하이브리드 자동차세 계산",
-      "seed": "자동차세 계산",
-      "category": "생활경제",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "전기차 자동차세 계산",
-      "seed": "자동차세 계산",
-      "category": "생활경제",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "경차 자동차세 계산",
-      "seed": "자동차세 계산",
-      "category": "생활경제",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "건강검진 예약 방법",
-      "seed": "건강검진 예약",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84+%EC%98%88%EC%95%BD",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "건강검진 예약 없이",
-      "seed": "건강검진 예약",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84+%EC%98%88%EC%95%BD",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "건강검진 예약하는법",
-      "seed": "건강검진 예약",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84+%EC%98%88%EC%95%BD",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "건강검진 예약 사이트",
-      "seed": "건강검진 예약",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84+%EC%98%88%EC%95%BD",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "건강검진 예약 없이 디시",
-      "seed": "건강검진 예약",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84+%EC%98%88%EC%95%BD",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "건강검진 예약 디시",
-      "seed": "건강검진 예약",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84+%EC%98%88%EC%95%BD",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "건강검진 예약 어플",
-      "seed": "건강검진 예약",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84+%EC%98%88%EC%95%BD",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "건강검진 예약시간 늦으면",
-      "seed": "건강검진 예약",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84+%EC%98%88%EC%95%BD",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
-    },
-    {
-      "keyword": "건강검진 예약 확인",
-      "seed": "건강검진 예약",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84+%EC%98%88%EC%95%BD",
-      "observed_at": "2026-12-16T18:37:20.952993+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0%EA%B8%B0",
+      "observed_at": "2026-12-17T01:18:04.831718+09:00"
     }
   ],
   "sources": [
     {
-      "seed": "자사주 소각 의무화",
+      "seed": "자사주 소각 효과",
       "category": "주식",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%EC%9D%98%EB%AC%B4%ED%99%94",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC+%EC%86%8C%EA%B0%81+%ED%9A%A8%EA%B3%BC",
       "status": "observed",
-      "count": 10
+      "count": 9
     },
     {
-      "seed": "월배당 etf 추천",
+      "seed": "커버드콜 etf",
       "category": "ETF",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%94%EB%B0%B0%EB%8B%B9+etf+%EC%B6%94%EC%B2%9C",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+etf",
       "status": "observed",
       "count": 10
     },
     {
-      "seed": "금리 인하",
+      "seed": "금리 전망",
       "category": "경제",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%9D%B8%ED%95%98",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC+%EC%A0%84%EB%A7%9D",
       "status": "observed",
       "count": 10
     },
     {
-      "seed": "isaac sim",
+      "seed": "적금 추천",
       "category": "재테크",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isaac+sim",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%81%EA%B8%88+%EC%B6%94%EC%B2%9C",
       "status": "observed",
       "count": 10
     },
     {
-      "seed": "전세계 인구",
+      "seed": "전세연 아나운서",
       "category": "부동산",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EC%97%B0+%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C",
       "status": "observed",
-      "count": 10
+      "count": 8
     },
     {
-      "seed": "연말정산 간소화",
+      "seed": "연말정산 간소화 서비스",
       "category": "세금",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EA%B0%84%EC%86%8C%ED%99%94+%EC%84%9C%EB%B9%84%EC%8A%A4",
       "status": "observed",
       "count": 10
     },
     {
-      "seed": "전력기기 대장주",
+      "seed": "로봇청소기 추천",
       "category": "산업",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%EB%8C%80%EC%9E%A5%EC%A3%BC",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0+%EC%B6%94%EC%B2%9C",
       "status": "observed",
-      "count": 3
+      "count": 10
     },
     {
-      "seed": "은 투자 전망",
+      "seed": "은 투자 주식",
       "category": "원자재",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9D%80+%ED%88%AC%EC%9E%90+%EC%A0%84%EB%A7%9D",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9D%80+%ED%88%AC%EC%9E%90+%EC%A3%BC%EC%8B%9D",
       "status": "observed",
-      "count": 3
+      "count": 8
     },
     {
-      "seed": "자동차세 계산",
+      "seed": "자동차세 계산기",
       "category": "생활경제",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8+%EA%B3%84%EC%82%B0%EA%B8%B0",
       "status": "observed",
-      "count": 10
+      "count": 6
     },
     {
-      "seed": "건강검진 예약",
+      "seed": "수면습관 영어로",
       "category": "건강",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84+%EC%98%88%EC%95%BD",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%88%98%EB%A9%B4%EC%8A%B5%EA%B4%80+%EC%98%81%EC%96%B4%EB%A1%9C",
       "status": "observed",
-      "count": 10
+      "count": 1
     }
   ],
   "note": "seed expansion suggestions; not search volume or ranking",
-  "count": 76
+  "count": 72
 }
