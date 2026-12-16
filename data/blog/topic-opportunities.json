@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "1.2.1",
-  "generated_at": "2026-12-16T00:42:33.489744+09:00",
+  "generated_at": "2026-12-16T10:33:09.415974+09:00",
   "status": "observed",
   "analysis_engine": "kiwi_plus_char_ngram",
   "kiwi_version": "0.24.0",
@@ -9,54 +9,54 @@
   "source_status": {
     "latest.json": {
       "status": "observed",
-      "generated_at": "2026-12-16T00:28:14.350410+09:00",
-      "sha256": "eb314d0380a11c849c75ecce3a3c04d7b54d888748ce0bd5197fb334ab163454",
+      "generated_at": "2026-12-16T10:13:44.620996+09:00",
+      "sha256": "58f26d3b085b05b82b46246a5074411eb0110904cabc99bb4bc466474cd6f5b8",
       "count": 370
     },
     "blog/expanded-keywords.json": {
       "status": "observed",
-      "generated_at": "2026-12-16T00:40:56.194808+09:00",
-      "sha256": "fb2afc0f310471e2467067b209f8cec23df28974429ee068e9250510007fbb74",
-      "count": 81
+      "generated_at": "2026-12-16T10:31:30.471191+09:00",
+      "sha256": "07e826f16aa59935a1e750f0d00f39f310c29d795060d1c59ce06fb6cb4b0008",
+      "count": 65
     },
     "blog/posts.json": {
       "status": "observed",
-      "generated_at": "2026-12-16T00:40:56.194808+09:00",
-      "sha256": "7c3b7de3d62d814f878006c26552441983dbe74d204706ba1269ac77301f21d2",
-      "count": 177
+      "generated_at": "2026-12-16T10:31:30.471191+09:00",
+      "sha256": "a5defd1e87b3af6e97e3ec6df402f4ebb4b767866bad55a9d374795cf5b63203",
+      "count": 178
     },
     "blog/official.json": {
       "status": "observed",
-      "generated_at": "2026-12-16T00:40:56.194808+09:00",
-      "sha256": "4090c2df09bae2c908f809fcda51b56972bd1c4e2ff2d548e591899e1ff78a07",
+      "generated_at": "2026-12-16T10:31:30.471191+09:00",
+      "sha256": "94b778d4e7daa3b3aad76a780d73c5498b1da3d668d9ca2e8055c5b7726eed32",
       "count": 215
     },
     "blog/calendar.json": {
       "status": "observed",
-      "generated_at": "2026-12-16T00:40:56.194808+09:00",
-      "sha256": "d85b426e5d2a648cdfe9105359f90051712a5152f70fea16fda1607c1d5ab3bc",
+      "generated_at": "2026-12-16T10:31:30.471191+09:00",
+      "sha256": "e165467e553cf0d144db4740a99999882727c3dbc33e047ac0a52cc0a864d064",
       "count": 8
     },
     "blog/news-groups.json": {
       "status": "observed",
-      "generated_at": "2026-12-16T00:40:56.194808+09:00",
-      "sha256": "2b1120c0a5acec70cdd23c92637a7898ed322d76a66f4c81fcef2e9935a84e69",
-      "count": 287
+      "generated_at": "2026-12-16T10:31:30.471191+09:00",
+      "sha256": "60bf431033bcad6ca2d9b0614625279b2bd059dd6dc72c3d72bc6aef0fa24861",
+      "count": 298
     }
   },
-  "input_evidence_count": 358,
+  "input_evidence_count": 341,
   "filtered_counts": {
-    "irrelevant_or_noise": 29,
+    "irrelevant_or_noise": 30,
     "health_separate": 49,
     "seed_mismatch": 5,
     "trend_relevance_unconfirmed": 10
   },
-  "groups_count": 316,
-  "eligible_count": 302,
+  "groups_count": 305,
+  "eligible_count": 290,
   "shortlist_count": 20,
   "post_coverage": {
-    "known_urls": 177,
-    "actual_titles": 177,
+    "known_urls": 178,
+    "actual_titles": 178,
     "url_slug_only": 0,
     "coverage_fraction": 1.0,
     "verified_title_fraction": 1.0,
@@ -93,7 +93,7 @@
           "seed": "커버드콜",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
           "days": 14
         },
         {
@@ -102,7 +102,7 @@
           "seed": "커버드콜",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
           "days": 14
         }
       ],
@@ -151,6 +151,91 @@
       "rank": 1
     },
     {
+      "candidate_id": "bfebe7a948d06ff1",
+      "primary_keyword": "주택담보대출 계산기",
+      "related_keywords": [
+        "주택담보대출 계산기"
+      ],
+      "category": "부동산",
+      "intent": "calculate",
+      "preliminary_score": 72,
+      "components": {
+        "observed_query_signal": 13,
+        "intent_specificity": 15,
+        "site_content_gap": 25,
+        "recent_context": 4,
+        "evidence_quality": 5,
+        "reader_utility": 10
+      },
+      "duplicate_risk": "no_close_match_in_available_data",
+      "existing_post_matches": [],
+      "official_matches": [],
+      "news_matches": [
+        {
+          "text": "주택담보대출 금리 어디까지 오르나 - 위클리코리아",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNc0lxbHlfaG5BbzRiMUdCLTVCcXBxTDk5ZHJOQmNrallXN2xSTnk5cEIwdDRzc1pUSkNOZFV0VjE1dGhvZ2VlMGxCbkJFNDdJaDQ4UTY1MV9LXzhWMldsSVlhbG9mckp4SjB5YmhqZkIxYWpGTDhVNjZ5bFRkVnBVaWk2VFlqek43STRHbEhyb09McXNHX3pPMmJlSUhEX1dsZllQTzUzeGl6SHBJZ3BkWmtFNnNNSVZETmo2dlRtWnZhUHlRb013WGtGbjEzS0VtdkJ3NGQtYjlocTJ1U2gwVTFCcGJ1WjY0SGF3MDRqVjQxUFR6ckhiTXZFYUNHbHJTa0lj?oc=5",
+          "article_count": 1,
+          "similarity": 0.309
+        }
+      ],
+      "calendar_matches": [],
+      "observed_evidence": [
+        {
+          "keyword": "주택담보대출 계산기",
+          "category": "부동산",
+          "seed": "주택담보대출",
+          "source": "google_autocomplete",
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
+          "days": 14
+        }
+      ],
+      "observed_days": 14,
+      "title_drafts": [
+        {
+          "title": "주택담보대출 계산기, 계산 기준과 예시",
+          "type": "descriptive",
+          "rule_score": 77,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "explicit reader benefit",
+            "possible redundant wording"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "주택담보대출 계산기, 무엇을 확인해야 할까?",
+          "type": "question",
+          "rule_score": 77,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "question format"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "주택담보대출 계산기",
+          "type": "keyword_exact",
+          "rule_score": 70,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        }
+      ],
+      "competition": "unverified_live_serp_required",
+      "search_volume": null,
+      "cpc": null,
+      "selection_utility": 72.0,
+      "rank": 2
+    },
+    {
       "candidate_id": "61e9950787cd2934",
       "primary_keyword": "배당금 높은 주식 2026",
       "related_keywords": [
@@ -181,7 +266,7 @@
           "seed": "배당금",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
           "days": 14
         },
         {
@@ -190,7 +275,7 @@
           "seed": "배당금",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
           "days": 14
         },
         {
@@ -199,7 +284,7 @@
           "seed": "배당금",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
           "days": 14
         }
       ],
@@ -245,162 +330,7 @@
       "search_volume": null,
       "cpc": null,
       "selection_utility": 71.0,
-      "rank": 2
-    },
-    {
-      "candidate_id": "2b1f38caed7b228f",
-      "primary_keyword": "환율계산기",
-      "related_keywords": [
-        "환율계산기"
-      ],
-      "category": "경제",
-      "intent": "calculate",
-      "preliminary_score": 68,
-      "components": {
-        "observed_query_signal": 13,
-        "intent_specificity": 15,
-        "site_content_gap": 25,
-        "recent_context": 0,
-        "evidence_quality": 5,
-        "reader_utility": 10
-      },
-      "duplicate_risk": "no_close_match_in_available_data",
-      "existing_post_matches": [],
-      "official_matches": [],
-      "news_matches": [],
-      "calendar_matches": [],
-      "observed_evidence": [
-        {
-          "keyword": "환율계산기",
-          "category": "경제",
-          "seed": "환율",
-          "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
-          "days": 14
-        }
-      ],
-      "observed_days": 14,
-      "title_drafts": [
-        {
-          "title": "환율계산기, 계산 기준과 예시",
-          "type": "descriptive",
-          "rule_score": 77,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "explicit reader benefit",
-            "possible redundant wording"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "환율계산기, 무엇을 확인해야 할까?",
-          "type": "question",
-          "rule_score": 77,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "question format"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "환율계산기",
-          "type": "keyword_exact",
-          "rule_score": 70,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        }
-      ],
-      "competition": "unverified_live_serp_required",
-      "search_volume": null,
-      "cpc": null,
-      "selection_utility": 68.0,
       "rank": 3
-    },
-    {
-      "candidate_id": "0ac9e31c9323c612",
-      "primary_keyword": "자동차세 환급 신청",
-      "related_keywords": [
-        "자동차세 환급 신청"
-      ],
-      "category": "생활경제",
-      "intent": "method",
-      "preliminary_score": 68,
-      "components": {
-        "observed_query_signal": 13,
-        "intent_specificity": 15,
-        "site_content_gap": 25,
-        "recent_context": 0,
-        "evidence_quality": 5,
-        "reader_utility": 10
-      },
-      "duplicate_risk": "no_close_match_in_available_data",
-      "existing_post_matches": [],
-      "official_matches": [],
-      "news_matches": [],
-      "calendar_matches": [],
-      "observed_evidence": [
-        {
-          "keyword": "자동차세 환급 신청",
-          "category": "생활경제",
-          "seed": "자동차세",
-          "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
-          "days": 11
-        }
-      ],
-      "observed_days": 11,
-      "title_drafts": [
-        {
-          "title": "자동차세 환급 신청, 이용 절차와 확인 사항",
-          "type": "descriptive",
-          "rule_score": 82,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "explicit reader benefit"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "자동차세 환급 신청, 무엇을 확인해야 할까?",
-          "type": "question",
-          "rule_score": 77,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "question format"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "자동차세 환급 신청",
-          "type": "keyword_exact",
-          "rule_score": 70,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        }
-      ],
-      "competition": "unverified_live_serp_required",
-      "search_volume": null,
-      "cpc": null,
-      "selection_utility": 68.0,
-      "rank": 4
     },
     {
       "candidate_id": "1c28715dcf58f014",
@@ -431,7 +361,7 @@
           "seed": "은 투자",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9D%80+%ED%88%AC%EC%9E%90",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
           "days": 14
         }
       ],
@@ -477,7 +407,7 @@
       "search_volume": null,
       "cpc": null,
       "selection_utility": 68.0,
-      "rank": 5
+      "rank": 4
     },
     {
       "candidate_id": "5684525be96dfacf",
@@ -508,7 +438,7 @@
           "seed": "연말정산",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
           "days": 13
         }
       ],
@@ -554,19 +484,19 @@
       "search_volume": null,
       "cpc": null,
       "selection_utility": 68.0,
-      "rank": 6
+      "rank": 5
     },
     {
-      "candidate_id": "22ba8346b5c7156d",
-      "primary_keyword": "로봇이 아닙니다 테스트 하는 방법",
+      "candidate_id": "44eae5e36e72989e",
+      "primary_keyword": "연금저축계좌 출금",
       "related_keywords": [
-        "로봇이 아닙니다 테스트 하는 방법"
+        "연금저축계좌 출금"
       ],
-      "category": "산업",
+      "category": "재테크",
       "intent": "method",
-      "preliminary_score": 65,
+      "preliminary_score": 68,
       "components": {
-        "observed_query_signal": 10,
+        "observed_query_signal": 13,
         "intent_specificity": 15,
         "site_content_gap": 25,
         "recent_context": 0,
@@ -580,19 +510,19 @@
       "calendar_matches": [],
       "observed_evidence": [
         {
-          "keyword": "로봇이 아닙니다 테스트 하는 방법",
-          "category": "산업",
-          "seed": "로봇이 아닙니다",
+          "keyword": "연금저축계좌 출금",
+          "category": "재테크",
+          "seed": "연금저축",
           "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%A1%9C%EB%B4%87%EC%9D%B4+%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4",
-          "observed_at": "2026-12-16T00:40:56.194808+09:00",
-          "days": 1
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EA%B8%88%EC%A0%80%EC%B6%95",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
+          "days": 7
         }
       ],
-      "observed_days": 1,
+      "observed_days": 7,
       "title_drafts": [
         {
-          "title": "로봇이 아닙니다 테스트 하는 방법, 이용 절차와 확인 사항",
+          "title": "연금저축계좌 출금, 이용 절차와 확인 사항",
           "type": "descriptive",
           "rule_score": 82,
           "reasons": [
@@ -604,7 +534,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "로봇이 아닙니다 테스트 하는 방법, 무엇을 확인해야 할까?",
+          "title": "연금저축계좌 출금, 무엇을 확인해야 할까?",
           "type": "question",
           "rule_score": 77,
           "reasons": [
@@ -616,7 +546,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "로봇이 아닙니다 테스트 하는 방법",
+          "title": "연금저축계좌 출금",
           "type": "keyword_exact",
           "rule_score": 70,
           "reasons": [
@@ -630,66 +560,65 @@
       "competition": "unverified_live_serp_required",
       "search_volume": null,
       "cpc": null,
-      "selection_utility": 64.48,
-      "rank": 7
+      "selection_utility": 68.0,
+      "rank": 6
     },
     {
-      "candidate_id": "0f7d4eea10467a85",
-      "primary_keyword": "예금 이자 비교",
+      "candidate_id": "306d212336486559",
+      "primary_keyword": "물가상승률",
       "related_keywords": [
-        "예금 이자 비교"
+        "물가상승률"
       ],
-      "category": "재테크",
-      "intent": "compare",
-      "preliminary_score": 64.2,
+      "category": "경제",
+      "intent": "outlook",
+      "preliminary_score": 68,
       "components": {
         "observed_query_signal": 13,
         "intent_specificity": 15,
-        "site_content_gap": 17.2,
+        "site_content_gap": 25,
         "recent_context": 4,
         "evidence_quality": 5,
-        "reader_utility": 10
+        "reader_utility": 6
       },
       "duplicate_risk": "no_close_match_in_available_data",
-      "existing_post_matches": [
-        {
-          "text": "예금 적금 이자 계산, 적금 5%보다 예금 3%가 이자를 더 주는 이유",
-          "kind": "actual_title",
-          "url": "https://gossinesan.tistory.com/entry/%EC%98%88%EA%B8%88-%EC%A0%81%EA%B8%88-%EC%9D%B4%EC%9E%90-%EA%B3%84%EC%82%B0-%EC%A0%81%EA%B8%88-5%EB%B3%B4%EB%8B%A4-%EC%98%88%EA%B8%88-3%EA%B0%80-%EC%9D%B4%EC%9E%90%EB%A5%BC-%EB%8D%94-%EC%A3%BC%EB%8A%94-%EC%9D%B4%EC%9C%A0",
-          "similarity": 0.31
-        },
-        {
-          "text": "예금 금리 비교, 최고 4%보다 기본 3.4%가 나을 때",
-          "kind": "actual_title",
-          "url": "https://gossinesan.tistory.com/entry/%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88-%EA%B8%88%EB%A6%AC%EB%B9%84%EA%B5%90-%EC%B5%9C%EA%B3%A0%EA%B8%88%EB%A6%AC-%EA%B8%B0%EB%B3%B8%EA%B8%88%EB%A6%AC",
-          "similarity": 0.299
-        }
-      ],
+      "existing_post_matches": [],
       "official_matches": [],
       "news_matches": [
         {
-          "text": "정기예금 1억원 맡기면 이자는 얼마...은행별 금리와 세후 이자 비교 - 강릉뉴스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vWnRhczlnb3E1QkVwTnZSZjU3bzZFREp5bThMREdhZXhtb2dHTTJMbXpvb1ZDdW12WUlrbEU3U2hhUlh2aUtpSUIwSHFnX2tnRDdzTE5rQThMRmpNSDFrdXliQkREOURWS2F5dmNYbw?oc=5",
+          "text": "한국은행, 내년 상반기 물가 상승률 2.8% 전망...추가 금리 인상 가능성 - 뉴스21 통신",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04SGZza0kzREdPTXNpeWtUQUZqLVRRMUMxTXlBZUl0R181TzVQajVYMjV0NTNnRERZalpMNG9xckVMV0xsSl9DZS1EMGNSb3g0MTBhSFNB?oc=5",
           "article_count": 1,
-          "similarity": 0.365
+          "similarity": 0.8
         }
       ],
       "calendar_matches": [],
       "observed_evidence": [
         {
-          "keyword": "예금 이자 비교",
-          "category": "재테크",
-          "seed": "예금 이자",
+          "keyword": "물가상승률",
+          "category": "경제",
+          "seed": "물가",
           "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%98%88%EA%B8%88+%EC%9D%B4%EC%9E%90",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%AC%BC%EA%B0%80",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
           "days": 14
         }
       ],
       "observed_days": 14,
       "title_drafts": [
         {
-          "title": "예금 이자 비교, 무엇을 확인해야 할까?",
+          "title": "물가상승률, 변동 요인과 확인 지표",
+          "type": "descriptive",
+          "rule_score": 82,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "explicit reader benefit"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "물가상승률, 무엇을 확인해야 할까?",
           "type": "question",
           "rule_score": 77,
           "reasons": [
@@ -701,7 +630,72 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "예금 이자 비교, 비교 기준과 차이",
+          "title": "물가상승률",
+          "type": "keyword_exact",
+          "rule_score": 70,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        }
+      ],
+      "competition": "unverified_live_serp_required",
+      "search_volume": null,
+      "cpc": null,
+      "selection_utility": 68.0,
+      "rank": 7
+    },
+    {
+      "candidate_id": "2ce44310f935ec59",
+      "primary_keyword": "건강보험료 산정 기준표",
+      "related_keywords": [
+        "건강보험료 산정 기준표"
+      ],
+      "category": "생활경제",
+      "intent": "eligibility",
+      "preliminary_score": 68,
+      "components": {
+        "observed_query_signal": 13,
+        "intent_specificity": 15,
+        "site_content_gap": 25,
+        "recent_context": 0,
+        "evidence_quality": 5,
+        "reader_utility": 10
+      },
+      "duplicate_risk": "no_close_match_in_available_data",
+      "existing_post_matches": [],
+      "official_matches": [],
+      "news_matches": [],
+      "calendar_matches": [],
+      "observed_evidence": [
+        {
+          "keyword": "건강보험료 산정 기준표",
+          "category": "생활경제",
+          "seed": "건강보험료",
+          "source": "google_autocomplete",
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
+          "days": 14
+        }
+      ],
+      "observed_days": 14,
+      "title_drafts": [
+        {
+          "title": "건강보험료 산정 기준표, 무엇을 확인해야 할까?",
+          "type": "question",
+          "rule_score": 77,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "question format"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "건강보험료 산정 기준표, 적용 조건과 기준",
           "type": "descriptive",
           "rule_score": 77,
           "reasons": [
@@ -714,30 +708,30 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "예금 이자 비교",
+          "title": "건강보험료 산정 기준표",
           "type": "keyword_exact",
           "rule_score": 70,
           "reasons": [
             "observed keyword preserved",
             "no unsupported result or date"
           ],
-          "nearest_post_similarity": 0.31,
+          "nearest_post_similarity": 0,
           "status": "draft_requires_editorial_and_serp_review"
         }
       ],
       "competition": "unverified_live_serp_required",
       "search_volume": null,
       "cpc": null,
-      "selection_utility": 64.2,
+      "selection_utility": 68.0,
       "rank": 8
     },
     {
-      "candidate_id": "4386b443c59c6024",
-      "primary_keyword": "청약 뜻",
+      "candidate_id": "8489db5cffaea2b7",
+      "primary_keyword": "조선업 뜻",
       "related_keywords": [
-        "청약 뜻"
+        "조선업 뜻"
       ],
-      "category": "부동산",
+      "category": "산업",
       "intent": "definition",
       "preliminary_score": 64,
       "components": {
@@ -755,19 +749,19 @@
       "calendar_matches": [],
       "observed_evidence": [
         {
-          "keyword": "청약 뜻",
-          "category": "부동산",
-          "seed": "청약",
+          "keyword": "조선업 뜻",
+          "category": "산업",
+          "seed": "조선업",
           "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%B2%AD%EC%95%BD",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
-          "days": 13
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
+          "days": 14
         }
       ],
-      "observed_days": 13,
+      "observed_days": 14,
       "title_drafts": [
         {
-          "title": "청약 뜻, 개념과 사례",
+          "title": "조선업 뜻, 개념과 사례",
           "type": "descriptive",
           "rule_score": 82,
           "reasons": [
@@ -779,7 +773,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "청약 뜻, 무엇을 확인해야 할까?",
+          "title": "조선업 뜻, 무엇을 확인해야 할까?",
           "type": "question",
           "rule_score": 77,
           "reasons": [
@@ -791,7 +785,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "청약 뜻",
+          "title": "조선업 뜻",
           "type": "keyword_exact",
           "rule_score": 70,
           "reasons": [
@@ -837,7 +831,7 @@
           "seed": "유상증자",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
           "days": 14
         }
       ],
@@ -915,7 +909,7 @@
           "seed": "소득공제",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%86%8C%EB%93%9D%EA%B3%B5%EC%A0%9C",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
           "days": 14
         }
       ],
@@ -964,13 +958,13 @@
       "rank": 11
     },
     {
-      "candidate_id": "2ce44310f935ec59",
-      "primary_keyword": "건강보험료 산정 기준표",
+      "candidate_id": "c33c2c231d49cc7c",
+      "primary_keyword": "환율계산",
       "related_keywords": [
-        "건강보험료 산정 기준표"
+        "환율계산"
       ],
-      "category": "생활경제",
-      "intent": "eligibility",
+      "category": "경제",
+      "intent": "calculate",
       "preliminary_score": 68,
       "components": {
         "observed_query_signal": 13,
@@ -987,31 +981,19 @@
       "calendar_matches": [],
       "observed_evidence": [
         {
-          "keyword": "건강보험료 산정 기준표",
-          "category": "생활경제",
-          "seed": "건강보험료",
+          "keyword": "환율계산",
+          "category": "경제",
+          "seed": "환율",
           "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
           "days": 14
         }
       ],
       "observed_days": 14,
       "title_drafts": [
         {
-          "title": "건강보험료 산정 기준표, 무엇을 확인해야 할까?",
-          "type": "question",
-          "rule_score": 77,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "question format"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "건강보험료 산정 기준표, 적용 조건과 기준",
+          "title": "환율계산, 계산 기준과 예시",
           "type": "descriptive",
           "rule_score": 77,
           "reasons": [
@@ -1024,87 +1006,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "건강보험료 산정 기준표",
-          "type": "keyword_exact",
-          "rule_score": 70,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        }
-      ],
-      "competition": "unverified_live_serp_required",
-      "search_volume": null,
-      "cpc": null,
-      "selection_utility": 63.0,
-      "rank": 12
-    },
-    {
-      "candidate_id": "fb8bb100f3096204",
-      "primary_keyword": "물가지수",
-      "related_keywords": [
-        "물가지수"
-      ],
-      "category": "경제",
-      "intent": "overview",
-      "preliminary_score": 65,
-      "components": {
-        "observed_query_signal": 13,
-        "intent_specificity": 5,
-        "site_content_gap": 25,
-        "recent_context": 6,
-        "evidence_quality": 10,
-        "reader_utility": 6
-      },
-      "duplicate_risk": "no_close_match_in_available_data",
-      "existing_post_matches": [],
-      "official_matches": [
-        {
-          "text": "2026년 10월 생산자물가지수(잠정)",
-          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11066826&menuNo=200690",
-          "source": "bok_press",
-          "published_at": "Fri, 20 Nov 2026 06:00:00 +0900",
-          "similarity": 0.8
-        },
-        {
-          "text": "2026년 11월 수출입물가지수 및 무역지수(잠정)",
-          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067771&menuNo=200690",
-          "source": "bok_press",
-          "published_at": "Tue, 15 Dec 2026 06:00:00 +0900",
-          "similarity": 0.8
-        }
-      ],
-      "news_matches": [],
-      "calendar_matches": [],
-      "observed_evidence": [
-        {
-          "keyword": "물가지수",
-          "category": "경제",
-          "seed": "물가",
-          "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%AC%BC%EA%B0%80",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
-          "days": 14
-        }
-      ],
-      "observed_days": 14,
-      "title_drafts": [
-        {
-          "title": "물가지수, 핵심 개념과 확인 사항",
-          "type": "descriptive",
-          "rule_score": 82,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "explicit reader benefit"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "물가지수, 무엇을 확인해야 할까?",
+          "title": "환율계산, 무엇을 확인해야 할까?",
           "type": "question",
           "rule_score": 77,
           "reasons": [
@@ -1116,7 +1018,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "물가지수",
+          "title": "환율계산",
           "type": "keyword_exact",
           "rule_score": 70,
           "reasons": [
@@ -1130,14 +1032,199 @@
       "competition": "unverified_live_serp_required",
       "search_volume": null,
       "cpc": null,
-      "selection_utility": 60.0,
+      "selection_utility": 62.54,
+      "rank": 12
+    },
+    {
+      "candidate_id": "f148abeb216906f8",
+      "primary_keyword": "etf 세금 정리",
+      "related_keywords": [
+        "etf 세금 정리",
+        "etf 세금"
+      ],
+      "category": "ETF",
+      "intent": "tax",
+      "preliminary_score": 72,
+      "components": {
+        "observed_query_signal": 17,
+        "intent_specificity": 15,
+        "site_content_gap": 25,
+        "recent_context": 0,
+        "evidence_quality": 5,
+        "reader_utility": 10
+      },
+      "duplicate_risk": "no_close_match_in_available_data",
+      "existing_post_matches": [],
+      "official_matches": [],
+      "news_matches": [],
+      "calendar_matches": [],
+      "observed_evidence": [
+        {
+          "keyword": "etf 세금 정리",
+          "category": "ETF",
+          "seed": "etf 세금",
+          "source": "google_autocomplete",
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=ETF+%EC%84%B8%EA%B8%88",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
+          "days": 14
+        },
+        {
+          "keyword": "etf 세금",
+          "category": "ETF",
+          "seed": "etf 세금",
+          "source": "google_autocomplete",
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=ETF+%EC%84%B8%EA%B8%88",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
+          "days": 14
+        }
+      ],
+      "observed_days": 14,
+      "title_drafts": [
+        {
+          "title": "ETF 세금 정리, 과세 및 신고 기준",
+          "type": "descriptive",
+          "rule_score": 82,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "explicit reader benefit"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "ETF 세금 정리, 무엇을 확인해야 할까?",
+          "type": "question",
+          "rule_score": 77,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "question format"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "ETF 세금 정리",
+          "type": "keyword_exact",
+          "rule_score": 70,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        }
+      ],
+      "competition": "unverified_live_serp_required",
+      "search_volume": null,
+      "cpc": null,
+      "selection_utility": 59.95,
       "rank": 13
     },
     {
-      "candidate_id": "082ffb2a107f91da",
-      "primary_keyword": "주택담보대출이란",
+      "candidate_id": "0f7d4eea10467a85",
+      "primary_keyword": "예금 이자 비교",
       "related_keywords": [
-        "주택담보대출이란"
+        "예금 이자 비교"
+      ],
+      "category": "재테크",
+      "intent": "compare",
+      "preliminary_score": 64.4,
+      "components": {
+        "observed_query_signal": 13,
+        "intent_specificity": 15,
+        "site_content_gap": 17.4,
+        "recent_context": 4,
+        "evidence_quality": 5,
+        "reader_utility": 10
+      },
+      "duplicate_risk": "no_close_match_in_available_data",
+      "existing_post_matches": [
+        {
+          "text": "예금 적금 이자 계산, 적금 5%보다 예금 3%가 이자를 더 주는 이유",
+          "kind": "actual_title",
+          "url": "https://gossinesan.tistory.com/entry/%EC%98%88%EA%B8%88-%EC%A0%81%EA%B8%88-%EC%9D%B4%EC%9E%90-%EA%B3%84%EC%82%B0-%EC%A0%81%EA%B8%88-5%EB%B3%B4%EB%8B%A4-%EC%98%88%EA%B8%88-3%EA%B0%80-%EC%9D%B4%EC%9E%90%EB%A5%BC-%EB%8D%94-%EC%A3%BC%EB%8A%94-%EC%9D%B4%EC%9C%A0",
+          "similarity": 0.303
+        },
+        {
+          "text": "예금 금리 비교, 최고 4%보다 기본 3.4%가 나을 때",
+          "kind": "actual_title",
+          "url": "https://gossinesan.tistory.com/entry/%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88-%EA%B8%88%EB%A6%AC%EB%B9%84%EA%B5%90-%EC%B5%9C%EA%B3%A0%EA%B8%88%EB%A6%AC-%EA%B8%B0%EB%B3%B8%EA%B8%88%EB%A6%AC",
+          "similarity": 0.295
+        }
+      ],
+      "official_matches": [],
+      "news_matches": [
+        {
+          "text": "정기예금 1억원 맡기면 이자는 얼마...은행별 금리와 세후 이자 비교 - 강릉뉴스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vWnRhczlnb3E1QkVwTnZSZjU3bzZFREp5bThMREdhZXhtb2dHTTJMbXpvb1ZDdW12WUlrbEU3U2hhUlh2aUtpSUIwSHFnX2tnRDdzTE5rQThMRmpNSDFrdXliQkREOURWS2F5dmNYbw?oc=5",
+          "article_count": 1,
+          "similarity": 0.36
+        }
+      ],
+      "calendar_matches": [],
+      "observed_evidence": [
+        {
+          "keyword": "예금 이자 비교",
+          "category": "재테크",
+          "seed": "예금 이자",
+          "source": "google_autocomplete",
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%98%88%EA%B8%88+%EC%9D%B4%EC%9E%90",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
+          "days": 14
+        }
+      ],
+      "observed_days": 14,
+      "title_drafts": [
+        {
+          "title": "예금 이자 비교, 무엇을 확인해야 할까?",
+          "type": "question",
+          "rule_score": 77,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "question format"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "예금 이자 비교, 비교 기준과 차이",
+          "type": "descriptive",
+          "rule_score": 77,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "explicit reader benefit",
+            "possible redundant wording"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "예금 이자 비교",
+          "type": "keyword_exact",
+          "rule_score": 70,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date"
+          ],
+          "nearest_post_similarity": 0.303,
+          "status": "draft_requires_editorial_and_serp_review"
+        }
+      ],
+      "competition": "unverified_live_serp_required",
+      "search_volume": null,
+      "cpc": null,
+      "selection_utility": 59.4,
+      "rank": 14
+    },
+    {
+      "candidate_id": "4386b443c59c6024",
+      "primary_keyword": "청약 뜻",
+      "related_keywords": [
+        "청약 뜻"
       ],
       "category": "부동산",
       "intent": "definition",
@@ -1157,19 +1244,19 @@
       "calendar_matches": [],
       "observed_evidence": [
         {
-          "keyword": "주택담보대출이란",
+          "keyword": "청약 뜻",
           "category": "부동산",
-          "seed": "주택담보대출",
+          "seed": "청약",
           "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
-          "days": 14
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%B2%AD%EC%95%BD",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
+          "days": 13
         }
       ],
-      "observed_days": 14,
+      "observed_days": 13,
       "title_drafts": [
         {
-          "title": "주택담보대출이란, 개념과 사례",
+          "title": "청약 뜻, 개념과 사례",
           "type": "descriptive",
           "rule_score": 82,
           "reasons": [
@@ -1181,7 +1268,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "주택담보대출이란, 무엇을 확인해야 할까?",
+          "title": "청약 뜻, 무엇을 확인해야 할까?",
           "type": "question",
           "rule_score": 77,
           "reasons": [
@@ -1193,7 +1280,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "주택담보대출이란",
+          "title": "청약 뜻",
           "type": "keyword_exact",
           "rule_score": 70,
           "reasons": [
@@ -1208,13 +1295,13 @@
       "search_volume": null,
       "cpc": null,
       "selection_utility": 59.0,
-      "rank": 14
+      "rank": 15
     },
     {
-      "candidate_id": "8489db5cffaea2b7",
-      "primary_keyword": "조선업 뜻",
+      "candidate_id": "422311fb1342f904",
+      "primary_keyword": "전력기기란",
       "related_keywords": [
-        "조선업 뜻"
+        "전력기기란"
       ],
       "category": "산업",
       "intent": "definition",
@@ -1234,19 +1321,19 @@
       "calendar_matches": [],
       "observed_evidence": [
         {
-          "keyword": "조선업 뜻",
+          "keyword": "전력기기란",
           "category": "산업",
-          "seed": "조선업",
+          "seed": "전력기기",
           "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
-          "days": 14
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
+          "days": 6
         }
       ],
-      "observed_days": 14,
+      "observed_days": 6,
       "title_drafts": [
         {
-          "title": "조선업 뜻, 개념과 사례",
+          "title": "전력기기란, 개념과 사례",
           "type": "descriptive",
           "rule_score": 82,
           "reasons": [
@@ -1258,7 +1345,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "조선업 뜻, 무엇을 확인해야 할까?",
+          "title": "전력기기란, 무엇을 확인해야 할까?",
           "type": "question",
           "rule_score": 77,
           "reasons": [
@@ -1270,7 +1357,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "조선업 뜻",
+          "title": "전력기기란",
           "type": "keyword_exact",
           "rule_score": 70,
           "reasons": [
@@ -1285,7 +1372,7 @@
       "search_volume": null,
       "cpc": null,
       "selection_utility": 59.0,
-      "rank": 15
+      "rank": 16
     },
     {
       "candidate_id": "9462c8a6472f47ed",
@@ -1316,7 +1403,7 @@
           "seed": "원유",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%90%EC%9C%A0",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
           "days": 14
         }
       ],
@@ -1362,92 +1449,15 @@
       "search_volume": null,
       "cpc": null,
       "selection_utility": 59.0,
-      "rank": 16
-    },
-    {
-      "candidate_id": "de9a4b79f09c36fe",
-      "primary_keyword": "etf 세금 2000 만원",
-      "related_keywords": [
-        "etf 세금 2000 만원"
-      ],
-      "category": "ETF",
-      "intent": "tax",
-      "preliminary_score": 68,
-      "components": {
-        "observed_query_signal": 13,
-        "intent_specificity": 15,
-        "site_content_gap": 25,
-        "recent_context": 0,
-        "evidence_quality": 5,
-        "reader_utility": 10
-      },
-      "duplicate_risk": "no_close_match_in_available_data",
-      "existing_post_matches": [],
-      "official_matches": [],
-      "news_matches": [],
-      "calendar_matches": [],
-      "observed_evidence": [
-        {
-          "keyword": "etf 세금 2000 만원",
-          "category": "ETF",
-          "seed": "etf 세금",
-          "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=ETF+%EC%84%B8%EA%B8%88",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
-          "days": 14
-        }
-      ],
-      "observed_days": 14,
-      "title_drafts": [
-        {
-          "title": "ETF 세금 2000 만원, 과세 및 신고 기준",
-          "type": "descriptive",
-          "rule_score": 82,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "explicit reader benefit"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "ETF 세금 2000 만원, 무엇을 확인해야 할까?",
-          "type": "question",
-          "rule_score": 77,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "question format"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "ETF 세금 2000 만원",
-          "type": "keyword_exact",
-          "rule_score": 70,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        }
-      ],
-      "competition": "unverified_live_serp_required",
-      "search_volume": null,
-      "cpc": null,
-      "selection_utility": 58.3,
       "rank": 17
     },
     {
-      "candidate_id": "d52111d96ba883e9",
-      "primary_keyword": "적금계산기",
+      "candidate_id": "ade993977c4fd536",
+      "primary_keyword": "건강보험료 계산기",
       "related_keywords": [
-        "적금계산기"
+        "건강보험료 계산기"
       ],
-      "category": "재테크",
+      "category": "생활경제",
       "intent": "calculate",
       "preliminary_score": 68,
       "components": {
@@ -1465,19 +1475,19 @@
       "calendar_matches": [],
       "observed_evidence": [
         {
-          "keyword": "적금계산기",
-          "category": "재테크",
-          "seed": "적금",
+          "keyword": "건강보험료 계산기",
+          "category": "생활경제",
+          "seed": "건강보험료",
           "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%81%EA%B8%88",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
-          "days": 14
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
+          "days": 13
         }
       ],
-      "observed_days": 14,
+      "observed_days": 13,
       "title_drafts": [
         {
-          "title": "적금계산기, 계산 기준과 예시",
+          "title": "건강보험료 계산기, 계산 기준과 예시",
           "type": "descriptive",
           "rule_score": 77,
           "reasons": [
@@ -1490,7 +1500,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "적금계산기, 무엇을 확인해야 할까?",
+          "title": "건강보험료 계산기, 무엇을 확인해야 할까?",
           "type": "question",
           "rule_score": 77,
           "reasons": [
@@ -1502,7 +1512,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "적금계산기",
+          "title": "건강보험료 계산기",
           "type": "keyword_exact",
           "rule_score": 70,
           "reasons": [
@@ -1516,95 +1526,8 @@
       "competition": "unverified_live_serp_required",
       "search_volume": null,
       "cpc": null,
-      "selection_utility": 57.33,
+      "selection_utility": 56.25,
       "rank": 18
-    },
-    {
-      "candidate_id": "5000c39c4046c07d",
-      "primary_keyword": "전세계 인구 밀도 도시 순위",
-      "related_keywords": [
-        "전세계 인구 밀도 도시 순위",
-        "전세계 인구 밀도 순위"
-      ],
-      "category": "부동산",
-      "intent": "compare",
-      "preliminary_score": 64,
-      "components": {
-        "observed_query_signal": 14,
-        "intent_specificity": 15,
-        "site_content_gap": 25,
-        "recent_context": 0,
-        "evidence_quality": 5,
-        "reader_utility": 5
-      },
-      "duplicate_risk": "no_close_match_in_available_data",
-      "existing_post_matches": [],
-      "official_matches": [],
-      "news_matches": [],
-      "calendar_matches": [],
-      "observed_evidence": [
-        {
-          "keyword": "전세계 인구 밀도 도시 순위",
-          "category": "부동산",
-          "seed": "전세계 인구",
-          "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-          "observed_at": "2026-12-16T00:40:56.194808+09:00",
-          "days": 1
-        },
-        {
-          "keyword": "전세계 인구 밀도 순위",
-          "category": "부동산",
-          "seed": "전세계 인구",
-          "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-          "observed_at": "2026-12-16T00:40:56.194808+09:00",
-          "days": 1
-        }
-      ],
-      "observed_days": 1,
-      "title_drafts": [
-        {
-          "title": "전세계 인구 밀도 도시 순위, 비교 기준과 차이",
-          "type": "descriptive",
-          "rule_score": 82,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "explicit reader benefit"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "전세계 인구 밀도 도시 순위, 무엇을 확인해야 할까?",
-          "type": "question",
-          "rule_score": 77,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "question format"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "전세계 인구 밀도 도시 순위",
-          "type": "keyword_exact",
-          "rule_score": 70,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        }
-      ],
-      "competition": "unverified_live_serp_required",
-      "search_volume": null,
-      "cpc": null,
-      "selection_utility": 54.0,
-      "rank": 19
     },
     {
       "candidate_id": "b1c54f20608c4e3b",
@@ -1635,7 +1558,7 @@
           "seed": "자사주",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EC%82%AC%EC%A3%BC",
-          "observed_at": "2026-12-16T00:28:14.350410+09:00",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
           "days": 14
         }
       ],
@@ -1667,6 +1590,83 @@
         },
         {
           "title": "자사주 뜻",
+          "type": "keyword_exact",
+          "rule_score": 70,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        }
+      ],
+      "competition": "unverified_live_serp_required",
+      "search_volume": null,
+      "cpc": null,
+      "selection_utility": 54.0,
+      "rank": 19
+    },
+    {
+      "candidate_id": "28686c50dcd75db5",
+      "primary_keyword": "반도체 뜻",
+      "related_keywords": [
+        "반도체 뜻"
+      ],
+      "category": "산업",
+      "intent": "definition",
+      "preliminary_score": 64,
+      "components": {
+        "observed_query_signal": 13,
+        "intent_specificity": 15,
+        "site_content_gap": 25,
+        "recent_context": 0,
+        "evidence_quality": 5,
+        "reader_utility": 6
+      },
+      "duplicate_risk": "no_close_match_in_available_data",
+      "existing_post_matches": [],
+      "official_matches": [],
+      "news_matches": [],
+      "calendar_matches": [],
+      "observed_evidence": [
+        {
+          "keyword": "반도체 뜻",
+          "category": "산업",
+          "seed": "반도체",
+          "source": "google_autocomplete",
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%98%EB%8F%84%EC%B2%B4",
+          "observed_at": "2026-12-16T10:13:44.620996+09:00",
+          "days": 14
+        }
+      ],
+      "observed_days": 14,
+      "title_drafts": [
+        {
+          "title": "반도체 뜻, 개념과 사례",
+          "type": "descriptive",
+          "rule_score": 82,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "explicit reader benefit"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "반도체 뜻, 무엇을 확인해야 할까?",
+          "type": "question",
+          "rule_score": 77,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "question format"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "반도체 뜻",
           "type": "keyword_exact",
           "rule_score": 70,
           "reasons": [
@@ -1747,6 +1747,30 @@
           "text": "2026 한국 기준금리 전망, 물가와 부동산에 미칠 실질 영향 정리",
           "kind": "actual_title",
           "url": "https://gossinesan.tistory.com/entry/2026-%ED%95%9C%EA%B5%AD-%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC-%EC%A0%84%EB%A7%9D-%EB%AC%BC%EA%B0%80%EC%99%80-%EB%B6%80%EB%8F%99%EC%82%B0%EC%97%90-%EB%AF%B8%EC%B9%A0-%EC%8B%A4%EC%A7%88-%EC%98%81%ED%96%A5-%EC%A0%95%EB%A6%AC",
+          "similarity": 0.8
+        }
+      ]
+    },
+    {
+      "keyword": "환율",
+      "reason": "likely duplicate; editorial review/update rather than new post",
+      "matches": [
+        {
+          "text": "엔화 환율 전망, 100엔 820원 안팎에서 환차익과 환전 비용 계산",
+          "kind": "actual_title",
+          "url": "https://gossinesan.tistory.com/entry/%EC%97%94%ED%99%94-%ED%99%98%EC%9C%A8-%EC%A0%84%EB%A7%9D-100%EC%97%94-820%EC%9B%90-%EC%95%88%ED%8C%8E%EC%97%90%EC%84%9C-%ED%99%98%EC%B0%A8%EC%9D%B5%EA%B3%BC-%ED%99%98%EC%A0%84-%EB%B9%84%EC%9A%A9-%EA%B3%84%EC%82%B0",
+          "similarity": 0.8
+        },
+        {
+          "text": "환율 변동성이 기업 수익성과 수출 경쟁력에 미치는 영향 분석",
+          "kind": "actual_title",
+          "url": "https://gossinesan.tistory.com/entry/%ED%99%98%EC%9C%A8-%EB%B3%80%EB%8F%99%EC%84%B1%EC%9D%B4-%EA%B8%B0%EC%97%85-%EC%88%98%EC%9D%B5%EC%84%B1%EA%B3%BC-%EC%88%98%EC%B6%9C-%EA%B2%BD%EC%9F%81%EB%A0%A5%EC%97%90-%EB%AF%B8%EC%B9%98%EB%8A%94-%EC%98%81%ED%96%A5-%EB%B6%84%EC%84%9D",
+          "similarity": 0.8
+        },
+        {
+          "text": "2025년 원 달러 환율 전망 미국 금리 수출입 영향까지 정리",
+          "kind": "actual_title",
+          "url": "https://gossinesan.tistory.com/entry/2025%EB%85%84-%EC%9B%90-%EB%8B%AC%EB%9F%AC-%ED%99%98%EC%9C%A8-%EC%A0%84%EB%A7%9D-%EB%AF%B8%EA%B5%AD-%EA%B8%88%EB%A6%AC-%EC%88%98%EC%B6%9C%EC%9E%85-%EC%98%81%ED%96%A5%EA%B9%8C%EC%A7%80-%EC%A0%95%EB%A6%AC",
           "similarity": 0.8
         }
       ]
@@ -1903,7 +1927,7 @@
           "text": "예금 적금 이자 계산, 적금 5%보다 예금 3%가 이자를 더 주는 이유",
           "kind": "actual_title",
           "url": "https://gossinesan.tistory.com/entry/%EC%98%88%EA%B8%88-%EC%A0%81%EA%B8%88-%EC%9D%B4%EC%9E%90-%EA%B3%84%EC%82%B0-%EC%A0%81%EA%B8%88-5%EB%B3%B4%EB%8B%A4-%EC%98%88%EA%B8%88-3%EA%B0%80-%EC%9D%B4%EC%9E%90%EB%A5%BC-%EB%8D%94-%EC%A3%BC%EB%8A%94-%EC%9D%B4%EC%9C%A0",
-          "similarity": 0.44
+          "similarity": 0.431
         }
       ]
     }
