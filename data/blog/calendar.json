@@ -1,23 +1,9 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T20:36:17.604960+09:00",
+  "generated_at": "2026-12-19T09:52:29.659533+09:00",
   "status": "observed",
-  "count": 8,
+  "count": 6,
   "rows": [
-    {
-      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-      "date": "2026-12-18T22:30:00+09:00",
-      "precision": "KST",
-      "source": "bea",
-      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
-    },
-    {
-      "title": "Experimental Quarterly Consumer Spending by State",
-      "date": "2026-12-19T00:00:00+09:00",
-      "precision": "KST",
-      "source": "bea",
-      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
-    },
     {
       "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
       "date": "2026-12-23T22:30:00+09:00",
@@ -72,7 +58,7 @@
       "source": "bea",
       "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
       "status": "observed",
-      "count": 8
+      "count": 6
     }
   ]
 }
