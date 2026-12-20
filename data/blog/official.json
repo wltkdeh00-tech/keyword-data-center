@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T19:58:54.729138+09:00",
+  "generated_at": "2026-12-20T08:58:56.390959+09:00",
   "status": "observed",
   "count": 215,
   "rows": [
@@ -413,14 +413,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2026년 8월 통화 및 유동성",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065575&menuNo=200690",
+      "title": "2026년 9월 금융시장 동향",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065586&menuNo=200690",
       "published_at": "Thu, 15 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "2026년 9월 금융시장 동향",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065586&menuNo=200690",
+      "title": "2026년 8월 통화 및 유동성",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065575&menuNo=200690",
       "published_at": "Thu, 15 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },

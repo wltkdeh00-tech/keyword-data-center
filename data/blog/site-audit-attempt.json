@@ -1,39 +1,78 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T19:58:54.729138+09:00",
+  "generated_at": "2026-12-20T08:58:56.390959+09:00",
   "status": "observed",
   "count": 12,
-  "observed_checks": 7,
+  "observed_checks": 11,
   "sites": [
     {
       "site": "https://gossinesan.tistory.com",
-      "generated_at": "2026-12-19T19:58:54.729138+09:00",
+      "generated_at": "2026-12-20T08:58:56.390959+09:00",
       "checks": [
         {
           "url": "https://gossinesan.tistory.com/robots.txt",
-          "status": "unavailable",
-          "reason": "<urlopen error timed out>"
+          "final_url": "https://gossinesan.tistory.com/robots.txt",
+          "http": 200,
+          "status": "observed",
+          "bytes": 771,
+          "robots_rules_present": true
         },
         {
           "url": "https://gossinesan.tistory.com/sitemap.xml",
-          "status": "unavailable",
-          "reason": "<urlopen error timed out>"
+          "final_url": "https://gossinesan.tistory.com/sitemap.xml",
+          "http": 200,
+          "status": "observed",
+          "bytes": 61817,
+          "sitemap_type": "urlset",
+          "entries": 206
         },
         {
           "url": "https://gossinesan.tistory.com/ads.txt",
-          "status": "unavailable",
-          "reason": "<urlopen error timed out>"
+          "final_url": "https://gossinesan.tistory.com/ads.txt",
+          "http": 404,
+          "status": "observed",
+          "bytes": 0
         },
         {
           "url": "https://gossinesan.tistory.com/",
-          "status": "unavailable",
-          "reason": "<urlopen error timed out>"
+          "final_url": "https://gossinesan.tistory.com/",
+          "http": 200,
+          "status": "observed",
+          "bytes": 96649,
+          "title": "부자의 로드맵",
+          "description_present": true,
+          "canonical": "https://gossinesan.tistory.com",
+          "robots": null,
+          "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ftistory1.daumcdn.net%2Ftistory%2F6433045%2Fattach%2Fdb8b519296ce4fb482a1787e99485b13",
+          "internal_links": 37,
+          "sample_internal_links": [
+            {
+              "url": "https://gossinesan.tistory.com/category",
+              "http": 200
+            },
+            {
+              "url": "https://gossinesan.tistory.com/category/%EA%B1%B4%EA%B0%95%EC%9D%98%20%EB%AA%A8%EB%93%A0%EA%B2%83",
+              "http": 200
+            },
+            {
+              "url": "https://gossinesan.tistory.com/category/%EA%B2%BD%EC%A0%9C%EC%9D%98%20%EB%AA%A8%EB%93%A0%EA%B2%83",
+              "http": 200
+            },
+            {
+              "url": "https://gossinesan.tistory.com/category/%EA%B2%BD%EC%A0%9C%EC%9D%98%20%EB%AA%A8%EB%93%A0%EA%B2%83/%EA%B2%BD%EC%A0%9C%20%EC%9D%B4%EC%8A%88%20%EB%B8%8C%EB%A6%AC%ED%95%91",
+              "http": 200
+            },
+            {
+              "url": "https://gossinesan.tistory.com/category/%EA%B2%BD%EC%A0%9C%EC%9D%98%20%EB%AA%A8%EB%93%A0%EA%B2%83/%EB%B6%80%EB%8F%99%EC%82%B0%20%EB%B0%8F%20%EC%9B%90%EC%9E%90%EC%9E%AC",
+              "http": 200
+            }
+          ]
         }
       ]
     },
     {
       "site": "https://numberlife.pages.dev",
-      "generated_at": "2026-12-19T19:58:54.729138+09:00",
+      "generated_at": "2026-12-20T08:58:56.390959+09:00",
       "checks": [
         {
           "url": "https://numberlife.pages.dev/robots.txt",
@@ -69,7 +108,7 @@
     },
     {
       "site": "https://filelife.pages.dev",
-      "generated_at": "2026-12-19T19:58:54.729138+09:00",
+      "generated_at": "2026-12-20T08:58:56.390959+09:00",
       "checks": [
         {
           "url": "https://filelife.pages.dev/robots.txt",

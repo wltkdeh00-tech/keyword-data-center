@@ -1,657 +1,737 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T19:58:54.729138+09:00",
+  "generated_at": "2026-12-20T08:58:56.390959+09:00",
   "status": "observed",
   "rows": [
     {
-      "keyword": "6월 공모주 상장 일정",
-      "seed": "공모주 상장 일정",
+      "keyword": "공모주 일정 캘린더",
+      "seed": "공모주 일정",
       "category": "주식",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%83%81%EC%9E%A5+%EC%9D%BC%EC%A0%95",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%9D%BC%EC%A0%95",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "12 월 공모주 상장 일정",
-      "seed": "공모주 상장 일정",
+      "keyword": "공모주 일정 사이트",
+      "seed": "공모주 일정",
       "category": "주식",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%83%81%EC%9E%A5+%EC%9D%BC%EC%A0%95",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%9D%BC%EC%A0%95",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "11 월 공모주 상장 일정",
-      "seed": "공모주 상장 일정",
+      "keyword": "공모주 일정 api",
+      "seed": "공모주 일정",
       "category": "주식",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%83%81%EC%9E%A5+%EC%9D%BC%EC%A0%95",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%9D%BC%EC%A0%95",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "10 월 공모주 상장 일정",
-      "seed": "공모주 상장 일정",
+      "keyword": "공모주 일정 앱",
+      "seed": "공모주 일정",
       "category": "주식",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%83%81%EC%9E%A5+%EC%9D%BC%EC%A0%95",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%9D%BC%EC%A0%95",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "3 월 공모주 상장 일정",
-      "seed": "공모주 상장 일정",
+      "keyword": "공모주 일정표",
+      "seed": "공모주 일정",
       "category": "주식",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%83%81%EC%9E%A5+%EC%9D%BC%EC%A0%95",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%9D%BC%EC%A0%95",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "5 월 공모주 상장 일정",
-      "seed": "공모주 상장 일정",
+      "keyword": "공모주 일정 확인",
+      "seed": "공모주 일정",
       "category": "주식",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%83%81%EC%9E%A5+%EC%9D%BC%EC%A0%95",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%9D%BC%EC%A0%95",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "커버드콜 단점 디시",
-      "seed": "커버드콜 단점",
+      "keyword": "공모주 일정 디시",
+      "seed": "공모주 일정",
+      "category": "주식",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%9D%BC%EC%A0%95",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "공모주 일정 11 월",
+      "seed": "공모주 일정",
+      "category": "주식",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%9D%BC%EC%A0%95",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "공모주 일정 38",
+      "seed": "공모주 일정",
+      "category": "주식",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%9D%BC%EC%A0%95",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "커버드콜 뜻 디시",
+      "seed": "커버드콜 뜻",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%8B%A8%EC%A0%90",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%9C%BB",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "커버드콜 etf 단점",
-      "seed": "커버드콜 단점",
+      "keyword": "커버드콜 otm 뜻",
+      "seed": "커버드콜 뜻",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%8B%A8%EC%A0%90",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%9C%BB",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "커버드콜 etf 단점 디시",
-      "seed": "커버드콜 단점",
+      "keyword": "위클리 커버드콜 뜻",
+      "seed": "커버드콜 뜻",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%8B%A8%EC%A0%90",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%9C%BB",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "tiger 미국나스닥100 커버드콜 단점",
-      "seed": "커버드콜 단점",
+      "keyword": "etf 커버드콜 뜻",
+      "seed": "커버드콜 뜻",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%8B%A8%EC%A0%90",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%9C%BB",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "위클리 커버드콜 단점",
-      "seed": "커버드콜 단점",
+      "keyword": "데일리 커버드콜 뜻",
+      "seed": "커버드콜 뜻",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%8B%A8%EC%A0%90",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%9C%BB",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "채권 커버드콜 단점",
-      "seed": "커버드콜 단점",
+      "keyword": "주식 커버드콜 뜻",
+      "seed": "커버드콜 뜻",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%8B%A8%EC%A0%90",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%9C%BB",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "월배당 커버드콜 단점",
-      "seed": "커버드콜 단점",
+      "keyword": "타겟 커버드콜 뜻",
+      "seed": "커버드콜 뜻",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%8B%A8%EC%A0%90",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%9C%BB",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "고배당 커버드콜 단점",
-      "seed": "커버드콜 단점",
+      "keyword": "액티브 커버드콜 뜻",
+      "seed": "커버드콜 뜻",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%8B%A8%EC%A0%90",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%9C%BB",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "3세대 커버드콜 단점",
-      "seed": "커버드콜 단점",
+      "keyword": "배당 커버드콜 뜻",
+      "seed": "커버드콜 뜻",
       "category": "ETF",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%8B%A8%EC%A0%90",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%9C%BB",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "아크릴 물감 영어로",
-      "seed": "물감 영어로",
+      "keyword": "환율 달러 원",
+      "seed": "환율 달러",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%AC%BC%EA%B0%90+%EC%98%81%EC%96%B4%EB%A1%9C",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "유화물감 영어로",
-      "seed": "물감 영어로",
+      "keyword": "환율 달러 원 전망",
+      "seed": "환율 달러",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%AC%BC%EA%B0%90+%EC%98%81%EC%96%B4%EB%A1%9C",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "수채화 물감 영어로",
-      "seed": "물감 영어로",
+      "keyword": "환율 달러 원화",
+      "seed": "환율 달러",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%AC%BC%EA%B0%90+%EC%98%81%EC%96%B4%EB%A1%9C",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "동양화 물감 영어로",
-      "seed": "물감 영어로",
+      "keyword": "환율 달러 엔",
+      "seed": "환율 달러",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%AC%BC%EA%B0%90+%EC%98%81%EC%96%B4%EB%A1%9C",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "포스터물감 영어로",
-      "seed": "물감 영어로",
+      "keyword": "환율 달러 계산기",
+      "seed": "환율 달러",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%AC%BC%EA%B0%90+%EC%98%81%EC%96%B4%EB%A1%9C",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "그림 물감 영어로",
-      "seed": "물감 영어로",
+      "keyword": "환율 달러 엔화",
+      "seed": "환율 달러",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%AC%BC%EA%B0%90+%EC%98%81%EC%96%B4%EB%A1%9C",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "과슈 물감 영어로",
-      "seed": "물감 영어로",
+      "keyword": "환율 달러 인덱스",
+      "seed": "환율 달러",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%AC%BC%EA%B0%90+%EC%98%81%EC%96%B4%EB%A1%9C",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "한국화 물감 영어로",
-      "seed": "물감 영어로",
+      "keyword": "환율 달러 살때",
+      "seed": "환율 달러",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%AC%BC%EA%B0%90+%EC%98%81%EC%96%B4%EB%A1%9C",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "안채 물감 영어로",
-      "seed": "물감 영어로",
+      "keyword": "환율 달러 전망",
+      "seed": "환율 달러",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%AC%BC%EA%B0%90+%EC%98%81%EC%96%B4%EB%A1%9C",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "isa 계좌 개설 은행",
-      "seed": "isa 계좌 개설",
+      "keyword": "isa 계좌 단점 디시",
+      "seed": "isa 계좌 단점",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EA%B0%9C%EC%84%A4",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EB%8B%A8%EC%A0%90",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "isa 계좌 개설 이벤트",
-      "seed": "isa 계좌 개설",
+      "keyword": "isa 계좌 단점 더쿠",
+      "seed": "isa 계좌 단점",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EA%B0%9C%EC%84%A4",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EB%8B%A8%EC%A0%90",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "isa 계좌 개설 방법",
-      "seed": "isa 계좌 개설",
+      "keyword": "isa 계좌 장점 단점",
+      "seed": "isa 계좌 단점",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EA%B0%9C%EC%84%A4",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EB%8B%A8%EC%A0%90",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "isa 계좌 개설 조건",
-      "seed": "isa 계좌 개설",
+      "keyword": "isa 계좌 장 단점",
+      "seed": "isa 계좌 단점",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EA%B0%9C%EC%84%A4",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EB%8B%A8%EC%A0%90",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "isa 계좌 개설 이벤트 디시",
-      "seed": "isa 계좌 개설",
+      "keyword": "isa 계좌 개설 단점",
+      "seed": "isa 계좌 단점",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EA%B0%9C%EC%84%A4",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EB%8B%A8%EC%A0%90",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "isa 계좌 개설 추천",
-      "seed": "isa 계좌 개설",
+      "keyword": "isa 계좌 이전 단점",
+      "seed": "isa 계좌 단점",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EA%B0%9C%EC%84%A4",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EB%8B%A8%EC%A0%90",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "isa 계좌 개설 증권사 추천",
-      "seed": "isa 계좌 개설",
+      "keyword": "중계형 isa 계좌 단점",
+      "seed": "isa 계좌 단점",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EA%B0%9C%EC%84%A4",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EB%8B%A8%EC%A0%90",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "isa 계좌 개설 혜택",
-      "seed": "isa 계좌 개설",
+      "keyword": "중개 형 isa 계좌 단점",
+      "seed": "isa 계좌 단점",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EA%B0%9C%EC%84%A4",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EB%8B%A8%EC%A0%90",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "isa 계좌 개설 자격",
-      "seed": "isa 계좌 개설",
+      "keyword": "토스 isa 계좌 단점",
+      "seed": "isa 계좌 단점",
       "category": "재테크",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EA%B0%9C%EC%84%A4",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EB%8B%A8%EC%A0%90",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "청약홈 홈페이지 바로가기",
-      "seed": "청약홈 홈페이지",
+      "keyword": "전세계 인구 실시간",
+      "seed": "전세계 인구",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%B2%AD%EC%95%BD%ED%99%88+%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "청약홈 홈페이지(www.applyhome.co.kr)",
-      "seed": "청약홈 홈페이지",
+      "keyword": "전세계 인구 순위",
+      "seed": "전세계 인구",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%B2%AD%EC%95%BD%ED%99%88+%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "청약홈 홈페이지 접속",
-      "seed": "청약홈 홈페이지",
+      "keyword": "전세계 인구수 2026",
+      "seed": "전세계 인구",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%B2%AD%EC%95%BD%ED%99%88+%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "청약홈 공식 홈페이지",
-      "seed": "청약홈 홈페이지",
+      "keyword": "전세계 인구 밀도 순위",
+      "seed": "전세계 인구",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%B2%AD%EC%95%BD%ED%99%88+%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "한국부동산원 청약홈 홈페이지",
-      "seed": "청약홈 홈페이지",
+      "keyword": "전세계 인구수 그래프",
+      "seed": "전세계 인구",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%B2%AD%EC%95%BD%ED%99%88+%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "한국부동산 청약홈 홈페이지",
-      "seed": "청약홈 홈페이지",
+      "keyword": "전세계 인구 추이",
+      "seed": "전세계 인구",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%B2%AD%EC%95%BD%ED%99%88+%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "연말정산 모의계산 2026",
-      "seed": "연말정산 모의계산",
+      "keyword": "전세계 인구 증가율",
+      "seed": "전세계 인구",
+      "category": "부동산",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "전세계 인구 밀도 도시 순위",
+      "seed": "전세계 인구",
+      "category": "부동산",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "전세계 인구 남녀 비율",
+      "seed": "전세계 인구",
+      "category": "부동산",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "연말정산 미리보기 2026",
+      "seed": "연말정산 미리보기",
       "category": "세금",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AA%A8%EC%9D%98%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "연말정산 모의계산 2026 엑셀",
-      "seed": "연말정산 모의계산",
+      "keyword": "연말정산 미리보기 기간",
+      "seed": "연말정산 미리보기",
       "category": "세금",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AA%A8%EC%9D%98%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "연말정산 모의계산기",
-      "seed": "연말정산 모의계산",
+      "keyword": "연말정산 미리보기 보는 법",
+      "seed": "연말정산 미리보기",
       "category": "세금",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AA%A8%EC%9D%98%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "연말정산 모의계산 2027",
-      "seed": "연말정산 모의계산",
+      "keyword": "연말정산 미리보기 서비스",
+      "seed": "연말정산 미리보기",
       "category": "세금",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AA%A8%EC%9D%98%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "연말정산 모의계산 2025",
-      "seed": "연말정산 모의계산",
+      "keyword": "연말정산 미리보기 언제 부터",
+      "seed": "연말정산 미리보기",
       "category": "세금",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AA%A8%EC%9D%98%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "연말정산 모의계산 2025 엑셀",
-      "seed": "연말정산 모의계산",
+      "keyword": "연말정산 미리보기 2027",
+      "seed": "연말정산 미리보기",
       "category": "세금",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AA%A8%EC%9D%98%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "연말정산 모의계산 하는법",
-      "seed": "연말정산 모의계산",
+      "keyword": "연말정산 미리보기 방법",
+      "seed": "연말정산 미리보기",
       "category": "세금",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AA%A8%EC%9D%98%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "연말정산 모의계산 홈택스",
-      "seed": "연말정산 모의계산",
+      "keyword": "연말정산 미리보기 서비스 종료",
+      "seed": "연말정산 미리보기",
       "category": "세금",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AA%A8%EC%9D%98%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "연말정산 모의계산 홈텍스",
-      "seed": "연말정산 모의계산",
+      "keyword": "연말정산 미리보기 모바일",
+      "seed": "연말정산 미리보기",
       "category": "세금",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AA%A8%EC%9D%98%EA%B3%84%EC%82%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "전력기기 관련주 etf",
-      "seed": "전력기기 관련주",
+      "keyword": "반도체 소부장 대장주",
+      "seed": "반도체 소부장",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%EA%B4%80%EB%A0%A8%EC%A3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%86%8C%EB%B6%80%EC%9E%A5",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "전력기기 관련주 전망",
-      "seed": "전력기기 관련주",
+      "keyword": "반도체 소부장 etf",
+      "seed": "반도체 소부장",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%EA%B4%80%EB%A0%A8%EC%A3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%86%8C%EB%B6%80%EC%9E%A5",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "전력기기 관련주 미국",
-      "seed": "전력기기 관련주",
+      "keyword": "반도체 소부장 관련주",
+      "seed": "반도체 소부장",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%EA%B4%80%EB%A0%A8%EC%A3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%86%8C%EB%B6%80%EC%9E%A5",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "전력기기 부품 관련주",
-      "seed": "전력기기 관련주",
+      "keyword": "반도체 소부장 뜻",
+      "seed": "반도체 소부장",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%EA%B4%80%EB%A0%A8%EC%A3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%86%8C%EB%B6%80%EC%9E%A5",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "전력기기 변압기 관련주",
-      "seed": "전력기기 관련주",
+      "keyword": "반도체 소부장 기업",
+      "seed": "반도체 소부장",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%EA%B4%80%EB%A0%A8%EC%A3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%86%8C%EB%B6%80%EC%9E%A5",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "ai 전력기기 관련주",
-      "seed": "전력기기 관련주",
+      "keyword": "반도체 소부장주",
+      "seed": "반도체 소부장",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%EA%B4%80%EB%A0%A8%EC%A3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%86%8C%EB%B6%80%EC%9E%A5",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "건강보험료 계산기준",
-      "seed": "건강보험료 계산기",
+      "keyword": "반도체 소부장 주식",
+      "seed": "반도체 소부장",
+      "category": "산업",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%86%8C%EB%B6%80%EC%9E%A5",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "반도체 소부장 종목",
+      "seed": "반도체 소부장",
+      "category": "산업",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%86%8C%EB%B6%80%EC%9E%A5",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "반도체 소부장 etf 추천",
+      "seed": "반도체 소부장",
+      "category": "산업",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%86%8C%EB%B6%80%EC%9E%A5",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "구리 영어로 발음",
+      "seed": "구리 영어로",
+      "category": "원자재",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B5%AC%EB%A6%AC+%EC%98%81%EC%96%B4%EB%A1%9C",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "마크 구리 영어로",
+      "seed": "구리 영어로",
+      "category": "원자재",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B5%AC%EB%A6%AC+%EC%98%81%EC%96%B4%EB%A1%9C",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "경기도 구리 영어로",
+      "seed": "구리 영어로",
+      "category": "원자재",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B5%AC%EB%A6%AC+%EC%98%81%EC%96%B4%EB%A1%9C",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "산화구리 영어로",
+      "seed": "구리 영어로",
+      "category": "원자재",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B5%AC%EB%A6%AC+%EC%98%81%EC%96%B4%EB%A1%9C",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "산화된 구리 영어로",
+      "seed": "구리 영어로",
+      "category": "원자재",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B5%AC%EB%A6%AC+%EC%98%81%EC%96%B4%EB%A1%9C",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "동 구리 영어로",
+      "seed": "구리 영어로",
+      "category": "원자재",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B5%AC%EB%A6%AC+%EC%98%81%EC%96%B4%EB%A1%9C",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "원시 구리 영어로",
+      "seed": "구리 영어로",
+      "category": "원자재",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B5%AC%EB%A6%AC+%EC%98%81%EC%96%B4%EB%A1%9C",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "황산 구리 영어로",
+      "seed": "구리 영어로",
+      "category": "원자재",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B5%AC%EB%A6%AC+%EC%98%81%EC%96%B4%EB%A1%9C",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "금속 구리 영어로",
+      "seed": "구리 영어로",
+      "category": "원자재",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B5%AC%EB%A6%AC+%EC%98%81%EC%96%B4%EB%A1%9C",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
+    },
+    {
+      "keyword": "건강보험료 납부확인서",
+      "seed": "건강보험료 납부",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EB%82%A9%EB%B6%80",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "지역가입자 건강보험료 계산기",
-      "seed": "건강보험료 계산기",
+      "keyword": "건강보험료 납부 조회",
+      "seed": "건강보험료 납부",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EB%82%A9%EB%B6%80",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "지역 건강보험료 계산기",
-      "seed": "건강보험료 계산기",
+      "keyword": "건강보험료 납부확인서 발급방법",
+      "seed": "건강보험료 납부",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EB%82%A9%EB%B6%80",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "금융소득 건강보험료 계산기",
-      "seed": "건강보험료 계산기",
+      "keyword": "건강보험료 납부 나이",
+      "seed": "건강보험료 납부",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EB%82%A9%EB%B6%80",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "프리랜서 건강보험료 계산기",
-      "seed": "건강보험료 계산기",
+      "keyword": "건강보험료 납부 하기",
+      "seed": "건강보험료 납부",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EB%82%A9%EB%B6%80",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "직장가입자 건강보험료 계산기",
-      "seed": "건강보험료 계산기",
+      "keyword": "건강보험료 납부내역",
+      "seed": "건강보험료 납부",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EB%82%A9%EB%B6%80",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "직장 건강보험료 계산기",
-      "seed": "건강보험료 계산기",
+      "keyword": "건강보험료 납부 방법",
+      "seed": "건강보험료 납부",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EB%82%A9%EB%B6%80",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "개인사업자 건강보험료 계산기",
-      "seed": "건강보험료 계산기",
+      "keyword": "건강보험료 납부확인서 인터넷 발급",
+      "seed": "건강보험료 납부",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EB%82%A9%EB%B6%80",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "2025년 건강보험료 계산기",
-      "seed": "건강보험료 계산기",
+      "keyword": "건강보험료 납부내역서",
+      "seed": "건강보험료 납부",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EB%82%A9%EB%B6%80",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     },
     {
-      "keyword": "걷기 운동 효과 없다",
-      "seed": "걷기 운동 효과",
+      "keyword": "1 시간 걷기 운동 효과",
+      "seed": "걷기 운동 효과 시간",
       "category": "건강",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B7%EA%B8%B0+%EC%9A%B4%EB%8F%99+%ED%9A%A8%EA%B3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
-    },
-    {
-      "keyword": "걷기 운동 효과 없다 디시",
-      "seed": "걷기 운동 효과",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B7%EA%B8%B0+%EC%9A%B4%EB%8F%99+%ED%9A%A8%EA%B3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
-    },
-    {
-      "keyword": "걷기 운동 효과 없음",
-      "seed": "걷기 운동 효과",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B7%EA%B8%B0+%EC%9A%B4%EB%8F%99+%ED%9A%A8%EA%B3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
-    },
-    {
-      "keyword": "걷기 운동 효과 시간",
-      "seed": "걷기 운동 효과",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B7%EA%B8%B0+%EC%9A%B4%EB%8F%99+%ED%9A%A8%EA%B3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
-    },
-    {
-      "keyword": "걷기 운동 효과 디시",
-      "seed": "걷기 운동 효과",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B7%EA%B8%B0+%EC%9A%B4%EB%8F%99+%ED%9A%A8%EA%B3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
-    },
-    {
-      "keyword": "걷기 운동 효과 높이는 방법",
-      "seed": "걷기 운동 효과",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B7%EA%B8%B0+%EC%9A%B4%EB%8F%99+%ED%9A%A8%EA%B3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
-    },
-    {
-      "keyword": "걷기 운동 효과 없음 디시",
-      "seed": "걷기 운동 효과",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B7%EA%B8%B0+%EC%9A%B4%EB%8F%99+%ED%9A%A8%EA%B3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
-    },
-    {
-      "keyword": "걷기 운동 효과 더쿠",
-      "seed": "걷기 운동 효과",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B7%EA%B8%B0+%EC%9A%B4%EB%8F%99+%ED%9A%A8%EA%B3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
-    },
-    {
-      "keyword": "걷기 운동 효과 있나요",
-      "seed": "걷기 운동 효과",
-      "category": "건강",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B7%EA%B8%B0+%EC%9A%B4%EB%8F%99+%ED%9A%A8%EA%B3%BC",
-      "observed_at": "2026-12-19T19:58:54.729138+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B7%EA%B8%B0+%EC%9A%B4%EB%8F%99+%ED%9A%A8%EA%B3%BC+%EC%8B%9C%EA%B0%84",
+      "observed_at": "2026-12-20T08:58:56.390959+09:00"
     }
   ],
   "sources": [
     {
-      "seed": "공모주 상장 일정",
+      "seed": "공모주 일정",
       "category": "주식",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%83%81%EC%9E%A5+%EC%9D%BC%EC%A0%95",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC+%EC%9D%BC%EC%A0%95",
       "status": "observed",
-      "count": 7
+      "count": 10
     },
     {
-      "seed": "커버드콜 단점",
+      "seed": "커버드콜 뜻",
       "category": "ETF",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%8B%A8%EC%A0%90",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EB%9C%BB",
       "status": "observed",
       "count": 10
     },
     {
-      "seed": "물감 영어로",
+      "seed": "환율 달러",
       "category": "경제",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%AC%BC%EA%B0%90+%EC%98%81%EC%96%B4%EB%A1%9C",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
       "status": "observed",
       "count": 10
     },
     {
-      "seed": "isa 계좌 개설",
+      "seed": "isa 계좌 단점",
       "category": "재테크",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EA%B0%9C%EC%84%A4",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C+%EB%8B%A8%EC%A0%90",
       "status": "observed",
       "count": 10
     },
     {
-      "seed": "청약홈 홈페이지",
+      "seed": "전세계 인구",
       "category": "부동산",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%B2%AD%EC%95%BD%ED%99%88+%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
       "status": "observed",
-      "count": 7
+      "count": 10
     },
     {
-      "seed": "연말정산 모의계산",
+      "seed": "연말정산 미리보기",
       "category": "세금",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AA%A8%EC%9D%98%EA%B3%84%EC%82%B0",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0",
       "status": "observed",
       "count": 10
     },
     {
-      "seed": "전력기기 관련주",
+      "seed": "반도체 소부장",
       "category": "산업",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%EA%B4%80%EB%A0%A8%EC%A3%BC",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%86%8C%EB%B6%80%EC%9E%A5",
       "status": "observed",
-      "count": 7
+      "count": 10
     },
     {
-      "seed": "원유경 목사 남편",
+      "seed": "구리 영어로",
       "category": "원자재",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%90%EC%9C%A0%EA%B2%BD+%EB%AA%A9%EC%82%AC+%EB%82%A8%ED%8E%B8",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B5%AC%EB%A6%AC+%EC%98%81%EC%96%B4%EB%A1%9C",
       "status": "observed",
-      "count": 1
+      "count": 10
     },
     {
-      "seed": "건강보험료 계산기",
+      "seed": "건강보험료 납부",
       "category": "생활경제",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EA%B3%84%EC%82%B0%EA%B8%B0",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EB%82%A9%EB%B6%80",
       "status": "observed",
       "count": 10
     },
     {
-      "seed": "걷기 운동 효과",
+      "seed": "걷기 운동 효과 시간",
       "category": "건강",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B7%EA%B8%B0+%EC%9A%B4%EB%8F%99+%ED%9A%A8%EA%B3%BC",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B7%EA%B8%B0+%EC%9A%B4%EB%8F%99+%ED%9A%A8%EA%B3%BC+%EC%8B%9C%EA%B0%84",
       "status": "observed",
-      "count": 10
+      "count": 2
     }
   ],
   "note": "seed expansion suggestions; not search volume or ranking",
-  "count": 72
+  "count": 82
 }
