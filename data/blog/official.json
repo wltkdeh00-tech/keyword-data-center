@@ -1,9 +1,15 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T20:07:19.749435+09:00",
+  "generated_at": "2026-12-21T09:41:42.930833+09:00",
   "status": "observed",
   "count": 215,
   "rows": [
+    {
+      "title": "[보도자료] 한국은행, 2026년 총재 대외포상 실시",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067968&menuNo=200690",
+      "published_at": "Mon, 21 Dec 2026 09:00:00 +0900",
+      "source": "bok_press"
+    },
     {
       "title": "[보도참고자료] ECOS 지역통계 서비스 확대 개편 및 메인화면 개선",
       "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067967&menuNo=200690",
@@ -569,14 +575,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2026년 상반기 지식서비스 무역통계(잠정)",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064821&menuNo=200690",
+      "title": "2026년 8월 이후 국제금융&middot;외환시장 동향",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064829&menuNo=200690",
       "published_at": "Thu, 17 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "2026년 8월 이후 국제금융&middot;외환시장 동향",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064829&menuNo=200690",
+      "title": "2026년 상반기 지식서비스 무역통계(잠정)",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064821&menuNo=200690",
       "published_at": "Thu, 17 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -596,12 +602,6 @@
       "title": "[보도자료] 2026년 BOK 지역경제 심포지엄 개최",
       "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064689&menuNo=200690",
       "published_at": "Tue, 15 Sep 2026 14:00:00 +0900",
-      "source": "bok_press"
-    },
-    {
-      "title": "「2027년 한국은행 신진작가 공모」실시",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064761&menuNo=200690",
-      "published_at": "Tue, 15 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
