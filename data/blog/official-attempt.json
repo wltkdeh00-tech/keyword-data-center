@@ -1,9 +1,15 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T09:41:42.930833+09:00",
+  "generated_at": "2026-12-21T22:29:49.193702+09:00",
   "status": "observed",
   "count": 215,
   "rows": [
+    {
+      "title": "[보도자료] 2026년 하반기 위조화폐 유통방지 유공자 포상",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067981&menuNo=200690",
+      "published_at": "Mon, 21 Dec 2026 12:00:00 +0900",
+      "source": "bok_press"
+    },
     {
       "title": "[보도자료] 한국은행, 2026년 총재 대외포상 실시",
       "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067968&menuNo=200690",
@@ -461,14 +467,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2026년 2/4분기중 자금순환(잠정)",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065338&menuNo=200690",
+      "title": "한국은행 부총재보 인사",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065380&menuNo=200690",
       "published_at": "Wed, 07 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "한국은행 부총재보 인사",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065380&menuNo=200690",
+      "title": "2026년 2/4분기중 자금순환(잠정)",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065338&menuNo=200690",
       "published_at": "Wed, 07 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -557,14 +563,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2025년 공공부문계정(잠정)",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064862&menuNo=200690",
+      "title": "[보도자료] 2026년 상반기중 전자지급서비스 이용현황",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064870&menuNo=200690",
       "published_at": "Fri, 18 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "[보도자료] 2026년 상반기중 전자지급서비스 이용현황",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064870&menuNo=200690",
+      "title": "2025년 공공부문계정(잠정)",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064862&menuNo=200690",
       "published_at": "Fri, 18 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -575,14 +581,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2026년 8월 이후 국제금융&middot;외환시장 동향",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064829&menuNo=200690",
+      "title": "2026년 상반기 지식서비스 무역통계(잠정)",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064821&menuNo=200690",
       "published_at": "Thu, 17 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "2026년 상반기 지식서비스 무역통계(잠정)",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064821&menuNo=200690",
+      "title": "2026년 8월 이후 국제금융&middot;외환시장 동향",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064829&menuNo=200690",
       "published_at": "Thu, 17 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -596,12 +602,6 @@
       "title": "금융통화위원회 의사록(2026년 제16차)(2026.8.27)",
       "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11064779&menuNo=200690",
       "published_at": "Tue, 15 Sep 2026 16:00:00 +0900",
-      "source": "bok_press"
-    },
-    {
-      "title": "[보도자료] 2026년 BOK 지역경제 심포지엄 개최",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064689&menuNo=200690",
-      "published_at": "Tue, 15 Sep 2026 14:00:00 +0900",
       "source": "bok_press"
     },
     {
