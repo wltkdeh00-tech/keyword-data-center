@@ -1,9 +1,15 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T22:29:49.193702+09:00",
+  "generated_at": "2026-12-22T11:51:31.905851+09:00",
   "status": "observed",
   "count": 215,
   "rows": [
+    {
+      "title": "2026년 11월 생산자물가지수(잠정)",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068050&menuNo=200690",
+      "published_at": "Tue, 22 Dec 2026 06:00:00 +0900",
+      "source": "bok_press"
+    },
     {
       "title": "[보도자료] 2026년 하반기 위조화폐 유통방지 유공자 포상",
       "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067981&menuNo=200690",
@@ -425,14 +431,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2026년 9월 금융시장 동향",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065586&menuNo=200690",
+      "title": "2026년 8월 통화 및 유동성",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065575&menuNo=200690",
       "published_at": "Thu, 15 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "2026년 8월 통화 및 유동성",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065575&menuNo=200690",
+      "title": "2026년 9월 금융시장 동향",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065586&menuNo=200690",
       "published_at": "Thu, 15 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -596,12 +602,6 @@
       "title": "[보도자료] 한국은행, 국내 운용사 대상 외화자산 위탁운용 포트폴리오 재편",
       "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064797&menuNo=200690",
       "published_at": "Wed, 16 Sep 2026 12:00:00 +0900",
-      "source": "bok_press"
-    },
-    {
-      "title": "금융통화위원회 의사록(2026년 제16차)(2026.8.27)",
-      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11064779&menuNo=200690",
-      "published_at": "Tue, 15 Sep 2026 16:00:00 +0900",
       "source": "bok_press"
     },
     {
