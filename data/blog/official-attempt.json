@@ -1,9 +1,15 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T10:42:39.657568+09:00",
+  "generated_at": "2026-12-23T21:40:03.893041+09:00",
   "status": "observed",
   "count": 215,
   "rows": [
+    {
+      "title": "「금융안정보고서」(2026년 12월)",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068125&menuNo=200690",
+      "published_at": "Wed, 23 Dec 2026 11:00:00 +0900",
+      "source": "bok_press"
+    },
     {
       "title": "2026년 11월 생산자물가지수(잠정)",
       "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068050&menuNo=200690",
@@ -596,12 +602,6 @@
       "title": "2026년 상반기 지식서비스 무역통계(잠정)",
       "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064821&menuNo=200690",
       "published_at": "Thu, 17 Sep 2026 12:00:00 +0900",
-      "source": "bok_press"
-    },
-    {
-      "title": "[보도자료] 한국은행, 국내 운용사 대상 외화자산 위탁운용 포트폴리오 재편",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064797&menuNo=200690",
-      "published_at": "Wed, 16 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
