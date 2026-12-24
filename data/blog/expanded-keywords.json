@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T10:49:56.771685+09:00",
+  "generated_at": "2026-12-24T21:46:33.940900+09:00",
   "status": "observed",
   "rows": [
     {
@@ -9,7 +9,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "jepq 배당금 계산기",
@@ -17,7 +17,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "jepi 배당금 계산기",
@@ -25,7 +25,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "shcd 배당금 계산기",
@@ -33,7 +33,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "schd 배당금 계산기",
@@ -41,7 +41,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "슈트 배당금 계산기",
@@ -49,7 +49,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "슈드 배당금 계산기",
@@ -57,7 +57,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "jpeq 배당금 계산기",
@@ -65,7 +65,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "etf 배당금 계산기",
@@ -73,7 +73,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "커버드콜 장단점 디시",
@@ -81,7 +81,7 @@
       "category": "ETF",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EC%9E%A5%EB%8B%A8%EC%A0%90",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "커버드콜 etf 장단점",
@@ -89,7 +89,7 @@
       "category": "ETF",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C+%EC%9E%A5%EB%8B%A8%EC%A0%90",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "환율 달러 원화",
@@ -97,7 +97,7 @@
       "category": "경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "환율 달러 원",
@@ -105,7 +105,7 @@
       "category": "경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "환율 달러 원 전망",
@@ -113,7 +113,7 @@
       "category": "경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "환율 달러 계산기",
@@ -121,7 +121,7 @@
       "category": "경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "환율 달러 엔",
@@ -129,7 +129,7 @@
       "category": "경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "환율 달러 인덱스",
@@ -137,7 +137,7 @@
       "category": "경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "환율 달러 엔화",
@@ -145,7 +145,7 @@
       "category": "경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "환율 달러 살때",
@@ -153,7 +153,7 @@
       "category": "경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "환율 달러 원 살때 팔때",
@@ -161,7 +161,7 @@
       "category": "경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8+%EB%8B%AC%EB%9F%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "isa 계좌란 무엇인가",
@@ -169,7 +169,7 @@
       "category": "재테크",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C%EB%9E%80",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "isa 계좌란 디시",
@@ -177,7 +177,7 @@
       "category": "재테크",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C%EB%9E%80",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "중개형 isa 계좌란",
@@ -185,7 +185,7 @@
       "category": "재테크",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C%EB%9E%80",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "청년 isa 계좌란",
@@ -193,79 +193,79 @@
       "category": "재테크",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C%EB%9E%80",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "전세계 인구 실시간",
-      "seed": "전세계 인구",
+      "keyword": "주택담보대출 금리 비교 사이트",
+      "seed": "주택담보대출 금리 비교",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B8%88%EB%A6%AC+%EB%B9%84%EA%B5%90",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "전세계 인구 순위",
-      "seed": "전세계 인구",
+      "keyword": "주택담보대출 금리 비교 디시",
+      "seed": "주택담보대출 금리 비교",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B8%88%EB%A6%AC+%EB%B9%84%EA%B5%90",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "전세계 인구 밀도 순위",
-      "seed": "전세계 인구",
+      "keyword": "1 금융권 주택담보대출 금리 비교",
+      "seed": "주택담보대출 금리 비교",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B8%88%EB%A6%AC+%EB%B9%84%EA%B5%90",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "전세계 인구수 2026",
-      "seed": "전세계 인구",
+      "keyword": "은행 주택담보대출 금리 비교",
+      "seed": "주택담보대출 금리 비교",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B8%88%EB%A6%AC+%EB%B9%84%EA%B5%90",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "전세계 인구수 그래프",
-      "seed": "전세계 인구",
+      "keyword": "은행별 주택담보대출 금리 비교",
+      "seed": "주택담보대출 금리 비교",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B8%88%EB%A6%AC+%EB%B9%84%EA%B5%90",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "전세계 인구 추이",
-      "seed": "전세계 인구",
+      "keyword": "농협 주택담보대출 금리 비교",
+      "seed": "주택담보대출 금리 비교",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B8%88%EB%A6%AC+%EB%B9%84%EA%B5%90",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "전세계 인구 증가율",
-      "seed": "전세계 인구",
+      "keyword": "국민은행 주택담보대출 금리 비교",
+      "seed": "주택담보대출 금리 비교",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B8%88%EB%A6%AC+%EB%B9%84%EA%B5%90",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "전세계 인구 밀도 도시 순위",
-      "seed": "전세계 인구",
+      "keyword": "생애최초 주택담보대출 금리 비교",
+      "seed": "주택담보대출 금리 비교",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B8%88%EB%A6%AC+%EB%B9%84%EA%B5%90",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "전세계 인구 변화",
-      "seed": "전세계 인구",
+      "keyword": "시중은행 주택담보대출 금리 비교",
+      "seed": "주택담보대출 금리 비교",
       "category": "부동산",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B8%88%EB%A6%AC+%EB%B9%84%EA%B5%90",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "연말정산 환급금 지급일 2026",
@@ -273,7 +273,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%ED%99%98%EA%B8%89%EA%B8%88+%EC%A7%80%EA%B8%89%EC%9D%BC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "연말정산 환급금 지급일 2025",
@@ -281,7 +281,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%ED%99%98%EA%B8%89%EA%B8%88+%EC%A7%80%EA%B8%89%EC%9D%BC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "연말정산 환급금 지급일 디시",
@@ -289,7 +289,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%ED%99%98%EA%B8%89%EA%B8%88+%EC%A7%80%EA%B8%89%EC%9D%BC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "연말정산 환급금 지급일 공무원",
@@ -297,7 +297,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%ED%99%98%EA%B8%89%EA%B8%88+%EC%A7%80%EA%B8%89%EC%9D%BC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "연말정산 환급금 지급일 퇴사",
@@ -305,7 +305,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%ED%99%98%EA%B8%89%EA%B8%88+%EC%A7%80%EA%B8%89%EC%9D%BC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "연말정산 환급금 지급일자",
@@ -313,7 +313,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%ED%99%98%EA%B8%89%EA%B8%88+%EC%A7%80%EA%B8%89%EC%9D%BC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "연말정산 환급금 지급일 4월",
@@ -321,7 +321,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%ED%99%98%EA%B8%89%EA%B8%88+%EC%A7%80%EA%B8%89%EC%9D%BC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "퇴사자 연말정산 환급금 지급일",
@@ -329,7 +329,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%ED%99%98%EA%B8%89%EA%B8%88+%EC%A7%80%EA%B8%89%EC%9D%BC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
       "keyword": "개인 연말정산 환급금 지급일",
@@ -337,111 +337,151 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0+%ED%99%98%EA%B8%89%EA%B8%88+%EC%A7%80%EA%B8%89%EC%9D%BC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "전력기기 회사 순위",
-      "seed": "전력기기 회사",
+      "keyword": "전력기기 etf 추천",
+      "seed": "전력기기 etf",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%ED%9A%8C%EC%82%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+etf",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "미국 전력기기 회사",
-      "seed": "전력기기 회사",
+      "keyword": "전력기기 etf 비교",
+      "seed": "전력기기 etf",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%ED%9A%8C%EC%82%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+etf",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "한국 전력기기 회사",
-      "seed": "전력기기 회사",
+      "keyword": "전력기기 etf 수익률",
+      "seed": "전력기기 etf",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%ED%9A%8C%EC%82%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+etf",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "일본 전력기기 회사",
-      "seed": "전력기기 회사",
+      "keyword": "전력기기 etf 레버리지",
+      "seed": "전력기기 etf",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%ED%9A%8C%EC%82%AC",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+etf",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "건강보험료 조회 방법",
-      "seed": "건강보험료 조회",
-      "category": "생활경제",
+      "keyword": "전력기기 etf 전망",
+      "seed": "전력기기 etf",
+      "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%A1%B0%ED%9A%8C",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+etf",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "건강보험료 조회 납부",
-      "seed": "건강보험료 조회",
-      "category": "생활경제",
+      "keyword": "ai 전력기기 etf",
+      "seed": "전력기기 etf",
+      "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%A1%B0%ED%9A%8C",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+etf",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "건강보험료 조회 디시",
-      "seed": "건강보험료 조회",
-      "category": "생활경제",
+      "keyword": "미국 전력기기 etf",
+      "seed": "전력기기 etf",
+      "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%A1%B0%ED%9A%8C",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+etf",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "건강보험료 조회 안됨",
-      "seed": "건강보험료 조회",
-      "category": "생활경제",
+      "keyword": "tiger 전력기기 etf",
+      "seed": "전력기기 etf",
+      "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%A1%B0%ED%9A%8C",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+etf",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "지역 건강보험료 조회",
-      "seed": "건강보험료 조회",
-      "category": "생활경제",
+      "keyword": "한국 전력기기 etf",
+      "seed": "전력기기 etf",
+      "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%A1%B0%ED%9A%8C",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+etf",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "지역 건강보험료 조회 방법",
-      "seed": "건강보험료 조회",
+      "keyword": "건강보험료 산정 기준표 2026",
+      "seed": "건강보험료 산정 기준표",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%A1%B0%ED%9A%8C",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%82%B0%EC%A0%95+%EA%B8%B0%EC%A4%80%ED%91%9C",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "지역가입자 건강보험료 조회",
-      "seed": "건강보험료 조회",
+      "keyword": "건강보험료 산정 기준표 2025",
+      "seed": "건강보험료 산정 기준표",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%A1%B0%ED%9A%8C",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%82%B0%EC%A0%95+%EA%B8%B0%EC%A4%80%ED%91%9C",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "국민 건강보험료 조회",
-      "seed": "건강보험료 조회",
+      "keyword": "건강보험료 산정 기준표 직장가입자",
+      "seed": "건강보험료 산정 기준표",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%A1%B0%ED%9A%8C",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%82%B0%EC%A0%95+%EA%B8%B0%EC%A4%80%ED%91%9C",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     },
     {
-      "keyword": "미납 건강보험료 조회",
-      "seed": "건강보험료 조회",
+      "keyword": "건강보험료 산정 기준표 지역가입자",
+      "seed": "건강보험료 산정 기준표",
       "category": "생활경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%A1%B0%ED%9A%8C",
-      "observed_at": "2026-12-24T10:49:56.771685+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%82%B0%EC%A0%95+%EA%B8%B0%EC%A4%80%ED%91%9C",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
+    },
+    {
+      "keyword": "지역 건강보험료 산정 기준표",
+      "seed": "건강보험료 산정 기준표",
+      "category": "생활경제",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%82%B0%EC%A0%95+%EA%B8%B0%EC%A4%80%ED%91%9C",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
+    },
+    {
+      "keyword": "지역 건강보험료 산정 기준표 2026",
+      "seed": "건강보험료 산정 기준표",
+      "category": "생활경제",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%82%B0%EC%A0%95+%EA%B8%B0%EC%A4%80%ED%91%9C",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
+    },
+    {
+      "keyword": "지역 건강보험료 산정 기준표 2025",
+      "seed": "건강보험료 산정 기준표",
+      "category": "생활경제",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%82%B0%EC%A0%95+%EA%B8%B0%EC%A4%80%ED%91%9C",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
+    },
+    {
+      "keyword": "직장 건강보험료 산정 기준표",
+      "seed": "건강보험료 산정 기준표",
+      "category": "생활경제",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%82%B0%EC%A0%95+%EA%B8%B0%EC%A4%80%ED%91%9C",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
+    },
+    {
+      "keyword": "2025년 건강보험료 산정 기준표",
+      "seed": "건강보험료 산정 기준표",
+      "category": "생활경제",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%82%B0%EC%A0%95+%EA%B8%B0%EC%A4%80%ED%91%9C",
+      "observed_at": "2026-12-24T21:46:33.940900+09:00"
     }
   ],
   "sources": [
@@ -474,9 +514,9 @@
       "count": 5
     },
     {
-      "seed": "전세계 인구",
+      "seed": "주택담보대출 금리 비교",
       "category": "부동산",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EC%84%B8%EA%B3%84+%EC%9D%B8%EA%B5%AC",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B8%88%EB%A6%AC+%EB%B9%84%EA%B5%90",
       "status": "observed",
       "count": 10
     },
@@ -488,11 +528,11 @@
       "count": 10
     },
     {
-      "seed": "전력기기 회사",
+      "seed": "전력기기 etf",
       "category": "산업",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+%ED%9A%8C%EC%82%AC",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0+etf",
       "status": "observed",
-      "count": 5
+      "count": 10
     },
     {
       "seed": "금 투자 방법 비교",
@@ -502,9 +542,9 @@
       "count": 1
     },
     {
-      "seed": "건강보험료 조회",
+      "seed": "건강보험료 산정 기준표",
       "category": "생활경제",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%A1%B0%ED%9A%8C",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C+%EC%82%B0%EC%A0%95+%EA%B8%B0%EC%A4%80%ED%91%9C",
       "status": "observed",
       "count": 10
     },
@@ -517,5 +557,5 @@
     }
   ],
   "note": "seed expansion suggestions; not search volume or ranking",
-  "count": 55
+  "count": 60
 }
