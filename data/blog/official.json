@@ -1,9 +1,15 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T21:40:03.893041+09:00",
+  "generated_at": "2026-12-24T10:49:56.771685+09:00",
   "status": "observed",
   "count": 215,
   "rows": [
+    {
+      "title": "2026년 12월 소비자동향조사 결과",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068078&menuNo=200690",
+      "published_at": "Thu, 24 Dec 2026 06:00:00 +0900",
+      "source": "bok_press"
+    },
     {
       "title": "「금융안정보고서」(2026년 12월)",
       "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068125&menuNo=200690",
@@ -107,14 +113,14 @@
       "source": "bok_press"
     },
     {
-      "title": "[보도참고자료] 단기 기후변화 스트레스 테스트 결과",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067462&menuNo=200690",
+      "title": "[보도자료] 한은-금감원-기상청 공동 기후금융 컨퍼런스 개최",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067461&menuNo=200690",
       "published_at": "Fri, 04 Dec 2026 14:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "[보도자료] 한은-금감원-기상청 공동 기후금융 컨퍼런스 개최",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067461&menuNo=200690",
+      "title": "[보도참고자료] 단기 기후변화 스트레스 테스트 결과",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067462&menuNo=200690",
       "published_at": "Fri, 04 Dec 2026 14:00:00 +0900",
       "source": "bok_press"
     },
@@ -437,14 +443,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2026년 9월 금융시장 동향",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065586&menuNo=200690",
+      "title": "2026년 8월 통화 및 유동성",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065575&menuNo=200690",
       "published_at": "Thu, 15 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "2026년 8월 통화 및 유동성",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065575&menuNo=200690",
+      "title": "2026년 9월 금융시장 동향",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065586&menuNo=200690",
       "published_at": "Thu, 15 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -575,14 +581,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2025년 공공부문계정(잠정)",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064862&menuNo=200690",
+      "title": "[보도자료] 2026년 상반기중 전자지급서비스 이용현황",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064870&menuNo=200690",
       "published_at": "Fri, 18 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "[보도자료] 2026년 상반기중 전자지급서비스 이용현황",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064870&menuNo=200690",
+      "title": "2025년 공공부문계정(잠정)",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064862&menuNo=200690",
       "published_at": "Fri, 18 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -590,12 +596,6 @@
       "title": "2026년 8월 생산자물가지수(잠정)",
       "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064859&menuNo=200690",
       "published_at": "Fri, 18 Sep 2026 06:00:00 +0900",
-      "source": "bok_press"
-    },
-    {
-      "title": "2026년 8월 이후 국제금융&middot;외환시장 동향",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064829&menuNo=200690",
-      "published_at": "Thu, 17 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
