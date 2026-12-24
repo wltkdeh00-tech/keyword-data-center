@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "1.2.1",
-  "generated_at": "2026-12-23T21:41:44.683064+09:00",
+  "generated_at": "2026-12-24T10:51:37.990041+09:00",
   "status": "observed",
   "analysis_engine": "kiwi_plus_char_ngram",
   "kiwi_version": "0.24.0",
@@ -9,54 +9,54 @@
   "source_status": {
     "latest.json": {
       "status": "observed",
-      "generated_at": "2026-12-23T21:20:20.553835+09:00",
-      "sha256": "6dd7ec434d3605657cf47606b9016e3e99c466848185c4496d9c04593e31c3c5",
+      "generated_at": "2026-12-24T10:31:51.692016+09:00",
+      "sha256": "8ec94f2ecb7314599fe6dfc3cf58a0f9231c8037f234f23839947d1c290dafd7",
       "count": 370
     },
     "blog/expanded-keywords.json": {
       "status": "observed",
-      "generated_at": "2026-12-23T21:40:03.893041+09:00",
-      "sha256": "cb95e1ac48b06f543d1f55f8ff1f7154d7a666171897f81e08a19ec98d987597",
-      "count": 62
+      "generated_at": "2026-12-24T10:49:56.771685+09:00",
+      "sha256": "5f02faf1c3ee6fbe7ef5a38d759b27db97ea29ac71768acd56393bdaf3ea0fad",
+      "count": 55
     },
     "blog/posts.json": {
       "status": "observed",
-      "generated_at": "2026-12-23T21:40:03.893041+09:00",
-      "sha256": "f34470704fdfe24680a7e4ae3db04baddbd48a7b2d19e25aefdb103c87bd064b",
-      "count": 208
+      "generated_at": "2026-12-24T10:49:56.771685+09:00",
+      "sha256": "8e5bc935c49d4c884ce45edb5d821fafc4340e530d160ba45f4e1389294d822d",
+      "count": 209
     },
     "blog/official.json": {
       "status": "observed",
-      "generated_at": "2026-12-23T21:40:03.893041+09:00",
-      "sha256": "4d402b6cfb78facc661bb9a6b2ecea70b4ab30bba12576b345b1114bcb9e5557",
+      "generated_at": "2026-12-24T10:49:56.771685+09:00",
+      "sha256": "0dbf63ffd7bd1ccd676b594bca3edea7c014708a0db79ce4d68d1e5a1a71a3f8",
       "count": 215
     },
     "blog/calendar.json": {
       "status": "observed",
-      "generated_at": "2026-12-23T21:40:03.893041+09:00",
-      "sha256": "7c786c7e818f8cdd2fc0db0d99e48213089fa2f9f0525435e7e743e8836535cf",
-      "count": 6
+      "generated_at": "2026-12-24T10:49:56.771685+09:00",
+      "sha256": "9d4c4cae11bed94c7f64c4723528d7416fe18b755ff80f7fef346bd7b9d2176d",
+      "count": 4
     },
     "blog/news-groups.json": {
       "status": "observed",
-      "generated_at": "2026-12-23T21:40:03.893041+09:00",
-      "sha256": "85c809268acc3d6603fd9792606251a773ac2d5e7f09243e0bd9202777d1eafd",
-      "count": 251
+      "generated_at": "2026-12-24T10:49:56.771685+09:00",
+      "sha256": "616805904fc1b39036ee35ead6103c5a65beb263bb43e5b71bac047f3da75125",
+      "count": 304
     }
   },
-  "input_evidence_count": 348,
+  "input_evidence_count": 343,
   "filtered_counts": {
     "irrelevant_or_noise": 28,
     "health_separate": 40,
-    "seed_mismatch": 6,
-    "trend_relevance_unconfirmed": 10
+    "seed_mismatch": 5,
+    "trend_relevance_unconfirmed": 9
   },
-  "groups_count": 308,
-  "eligible_count": 283,
+  "groups_count": 304,
+  "eligible_count": 280,
   "shortlist_count": 20,
   "post_coverage": {
-    "known_urls": 208,
-    "actual_titles": 208,
+    "known_urls": 209,
+    "actual_titles": 209,
     "url_slug_only": 0,
     "coverage_fraction": 1.0,
     "verified_title_fraction": 1.0,
@@ -89,13 +89,13 @@
           "text": "월배당 ETF, 분배금 하루 더 빨리 받는다 - 스마트투데이",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ickJ4TVJJMXdXSDFaZWdyS3EzeDZRbVFZa0ZiMTIzN1QwaEc4NElTdzEtSUNZWEkyMmpnTGtFdmk1ejVBUkZsR3g2LUZqQkd3cUlkNzFYazlLU0xjREtF?oc=5",
           "article_count": 1,
-          "similarity": 0.424
+          "similarity": 0.421
         },
         {
           "text": "75조 월배당 ETF 시장...분배금 지급 속도도 경쟁력 - PRESS9",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0M0VtRU1BN2h6Wk5Na2lnSmdsNlhjR0VfVk9qN2lKNkg2eEhWRExsTGZQbDZCekFkLVpkcW1NZlZrSlFLYl8xbThTLVdWc2Jac3Q4SHptM0hhSUs5akM4WFlsR2llUQ?oc=5",
           "article_count": 1,
-          "similarity": 0.307
+          "similarity": 0.313
         }
       ],
       "calendar_matches": [],
@@ -106,8 +106,8 @@
           "seed": "월배당 etf",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%94%EB%B0%B0%EB%8B%B9+ETF",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
         },
         {
           "keyword": "월배당 etf 순위",
@@ -115,11 +115,11 @@
           "seed": "월배당 etf",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%94%EB%B0%B0%EB%8B%B9+ETF",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
         }
       ],
-      "observed_days": 21,
+      "observed_days": 22,
       "title_drafts": [
         {
           "title": "월배당 ETF 분배금 순위, 비교 기준과 차이",
@@ -164,6 +164,103 @@
       "rank": 1
     },
     {
+      "candidate_id": "61e9950787cd2934",
+      "primary_keyword": "배당금 높은 주식 2026",
+      "related_keywords": [
+        "배당금 높은 주식 2026",
+        "배당금 높은 주식 순위",
+        "배당금 높은 주식"
+      ],
+      "category": "주식",
+      "intent": "compare",
+      "preliminary_score": 71,
+      "components": {
+        "observed_query_signal": 21,
+        "intent_specificity": 15,
+        "site_content_gap": 25,
+        "recent_context": 0,
+        "evidence_quality": 5,
+        "reader_utility": 5
+      },
+      "duplicate_risk": "no_close_match_in_available_data",
+      "existing_post_matches": [],
+      "official_matches": [],
+      "news_matches": [],
+      "calendar_matches": [],
+      "observed_evidence": [
+        {
+          "keyword": "배당금 높은 주식 2026",
+          "category": "주식",
+          "seed": "배당금",
+          "source": "google_autocomplete",
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88",
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
+        },
+        {
+          "keyword": "배당금 높은 주식 순위",
+          "category": "주식",
+          "seed": "배당금",
+          "source": "google_autocomplete",
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88",
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
+        },
+        {
+          "keyword": "배당금 높은 주식",
+          "category": "주식",
+          "seed": "배당금",
+          "source": "google_autocomplete",
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88",
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
+        }
+      ],
+      "observed_days": 22,
+      "title_drafts": [
+        {
+          "title": "배당금 높은 주식 2026, 비교 기준과 차이",
+          "type": "descriptive",
+          "rule_score": 82,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "explicit reader benefit"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "배당금 높은 주식 2026, 무엇을 확인해야 할까?",
+          "type": "question",
+          "rule_score": 77,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "question format"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "배당금 높은 주식 2026",
+          "type": "keyword_exact",
+          "rule_score": 70,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        }
+      ],
+      "competition": "unverified_live_serp_required",
+      "search_volume": null,
+      "cpc": null,
+      "selection_utility": 70.79,
+      "rank": 2
+    },
+    {
       "candidate_id": "2c85e4f56a6995d3",
       "primary_keyword": "환율계산기 네이버",
       "related_keywords": [
@@ -192,11 +289,11 @@
           "seed": "환율",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 14
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 15
         }
       ],
-      "observed_days": 14,
+      "observed_days": 15,
       "title_drafts": [
         {
           "title": "환율계산기 네이버, 계산 기준과 예시",
@@ -239,7 +336,7 @@
       "search_volume": null,
       "cpc": null,
       "selection_utility": 68.0,
-      "rank": 2
+      "rank": 3
     },
     {
       "candidate_id": "5963351302a2cb63",
@@ -270,11 +367,11 @@
           "seed": "자동차세",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 11
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 12
         }
       ],
-      "observed_days": 11,
+      "observed_days": 12,
       "title_drafts": [
         {
           "title": "자동차세금, 과세 및 신고 기준",
@@ -316,7 +413,7 @@
       "search_volume": null,
       "cpc": null,
       "selection_utility": 68.0,
-      "rank": 3
+      "rank": 4
     },
     {
       "candidate_id": "106f923b9245d913",
@@ -347,11 +444,11 @@
           "seed": "은 투자",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9D%80+%ED%88%AC%EC%9E%90",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
         }
       ],
-      "observed_days": 21,
+      "observed_days": 22,
       "title_drafts": [
         {
           "title": "은 투자 단점, 주의할 점과 위험",
@@ -379,84 +476,6 @@
         },
         {
           "title": "은 투자 단점",
-          "type": "keyword_exact",
-          "rule_score": 70,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        }
-      ],
-      "competition": "unverified_live_serp_required",
-      "search_volume": null,
-      "cpc": null,
-      "selection_utility": 68.0,
-      "rank": 4
-    },
-    {
-      "candidate_id": "975dfd9b18fd79af",
-      "primary_keyword": "유상증자 무상증자 차이",
-      "related_keywords": [
-        "유상증자 무상증자 차이"
-      ],
-      "category": "주식",
-      "intent": "compare",
-      "preliminary_score": 68,
-      "components": {
-        "observed_query_signal": 13,
-        "intent_specificity": 15,
-        "site_content_gap": 25,
-        "recent_context": 0,
-        "evidence_quality": 5,
-        "reader_utility": 10
-      },
-      "duplicate_risk": "no_close_match_in_available_data",
-      "existing_post_matches": [],
-      "official_matches": [],
-      "news_matches": [],
-      "calendar_matches": [],
-      "observed_evidence": [
-        {
-          "keyword": "유상증자 무상증자 차이",
-          "category": "주식",
-          "seed": "유상증자",
-          "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
-        }
-      ],
-      "observed_days": 21,
-      "title_drafts": [
-        {
-          "title": "유상증자 무상증자 차이, 무엇을 확인해야 할까?",
-          "type": "question",
-          "rule_score": 77,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "question format"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "유상증자 무상증자 차이, 비교 기준과 차이",
-          "type": "descriptive",
-          "rule_score": 77,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "explicit reader benefit",
-            "possible redundant wording"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "유상증자 무상증자 차이",
           "type": "keyword_exact",
           "rule_score": 70,
           "reasons": [
@@ -502,11 +521,11 @@
           "seed": "연말정산",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 20
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 21
         }
       ],
-      "observed_days": 20,
+      "observed_days": 21,
       "title_drafts": [
         {
           "title": "연말정산 하는 법, 이용 절차와 확인 사항",
@@ -579,11 +598,11 @@
           "seed": "적금",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A0%81%EA%B8%88",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
         }
       ],
-      "observed_days": 21,
+      "observed_days": 22,
       "title_drafts": [
         {
           "title": "적금계산기, 계산 기준과 예시",
@@ -625,7 +644,7 @@
       "competition": "unverified_live_serp_required",
       "search_volume": null,
       "cpc": null,
-      "selection_utility": 64.42,
+      "selection_utility": 64.89,
       "rank": 7
     },
     {
@@ -657,11 +676,11 @@
           "seed": "주택담보대출",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
         }
       ],
-      "observed_days": 21,
+      "observed_days": 22,
       "title_drafts": [
         {
           "title": "주택담보대출이란, 개념과 사례",
@@ -734,11 +753,11 @@
           "seed": "반도체",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%98%EB%8F%84%EC%B2%B4",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
         }
       ],
-      "observed_days": 21,
+      "observed_days": 22,
       "title_drafts": [
         {
           "title": "반도체 뜻, 개념과 사례",
@@ -811,11 +830,11 @@
           "seed": "커버드콜",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
         }
       ],
-      "observed_days": 21,
+      "observed_days": 22,
       "title_drafts": [
         {
           "title": "커버드콜 위험성, 무엇을 확인해야 할까?",
@@ -861,13 +880,13 @@
       "rank": 10
     },
     {
-      "candidate_id": "a882995f7894f646",
-      "primary_keyword": "소득공제 항목",
+      "candidate_id": "975dfd9b18fd79af",
+      "primary_keyword": "유상증자 무상증자 차이",
       "related_keywords": [
-        "소득공제 항목"
+        "유상증자 무상증자 차이"
       ],
-      "category": "세금",
-      "intent": "tax",
+      "category": "주식",
+      "intent": "compare",
       "preliminary_score": 68,
       "components": {
         "observed_query_signal": 13,
@@ -884,31 +903,19 @@
       "calendar_matches": [],
       "observed_evidence": [
         {
-          "keyword": "소득공제 항목",
-          "category": "세금",
-          "seed": "소득공제",
+          "keyword": "유상증자 무상증자 차이",
+          "category": "주식",
+          "seed": "유상증자",
           "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%86%8C%EB%93%9D%EA%B3%B5%EC%A0%9C",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90",
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
         }
       ],
-      "observed_days": 21,
+      "observed_days": 22,
       "title_drafts": [
         {
-          "title": "소득공제 항목, 과세 및 신고 기준",
-          "type": "descriptive",
-          "rule_score": 82,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "explicit reader benefit"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "소득공제 항목, 무엇을 확인해야 할까?",
+          "title": "유상증자 무상증자 차이, 무엇을 확인해야 할까?",
           "type": "question",
           "rule_score": 77,
           "reasons": [
@@ -920,7 +927,20 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "소득공제 항목",
+          "title": "유상증자 무상증자 차이, 비교 기준과 차이",
+          "type": "descriptive",
+          "rule_score": 77,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "explicit reader benefit",
+            "possible redundant wording"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "유상증자 무상증자 차이",
           "type": "keyword_exact",
           "rule_score": 70,
           "reasons": [
@@ -938,13 +958,13 @@
       "rank": 11
     },
     {
-      "candidate_id": "fa4e5745e0773ed5",
-      "primary_keyword": "공모주 청약 방법",
+      "candidate_id": "8a73135d708667f0",
+      "primary_keyword": "소득공제 한도",
       "related_keywords": [
-        "공모주 청약 방법"
+        "소득공제 한도"
       ],
-      "category": "주식",
-      "intent": "method",
+      "category": "세금",
+      "intent": "eligibility",
       "preliminary_score": 68,
       "components": {
         "observed_query_signal": 13,
@@ -961,19 +981,19 @@
       "calendar_matches": [],
       "observed_evidence": [
         {
-          "keyword": "공모주 청약 방법",
-          "category": "주식",
-          "seed": "공모주",
+          "keyword": "소득공제 한도",
+          "category": "세금",
+          "seed": "소득공제",
           "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%86%8C%EB%93%9D%EA%B3%B5%EC%A0%9C",
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
         }
       ],
-      "observed_days": 21,
+      "observed_days": 22,
       "title_drafts": [
         {
-          "title": "공모주 청약 방법, 이용 절차와 확인 사항",
+          "title": "소득공제 한도, 적용 조건과 기준",
           "type": "descriptive",
           "rule_score": 82,
           "reasons": [
@@ -985,7 +1005,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "공모주 청약 방법, 무엇을 확인해야 할까?",
+          "title": "소득공제 한도, 무엇을 확인해야 할까?",
           "type": "question",
           "rule_score": 77,
           "reasons": [
@@ -997,7 +1017,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "공모주 청약 방법",
+          "title": "소득공제 한도",
           "type": "keyword_exact",
           "rule_score": 70,
           "reasons": [
@@ -1043,11 +1063,11 @@
           "seed": "건강보험료",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
         }
       ],
-      "observed_days": 21,
+      "observed_days": 22,
       "title_drafts": [
         {
           "title": "건강보험료 계산, 계산 기준과 예시",
@@ -1089,61 +1109,56 @@
       "competition": "unverified_live_serp_required",
       "search_volume": null,
       "cpc": null,
-      "selection_utility": 62.52,
+      "selection_utility": 62.53,
       "rank": 13
     },
     {
-      "candidate_id": "fb8bb100f3096204",
-      "primary_keyword": "물가지수",
+      "candidate_id": "45faa7f96806bff5",
+      "primary_keyword": "물가상승률 2026",
       "related_keywords": [
-        "물가지수"
+        "물가상승률 2026",
+        "물가상승률"
       ],
       "category": "경제",
-      "intent": "overview",
-      "preliminary_score": 65,
+      "intent": "outlook",
+      "preliminary_score": 68,
       "components": {
-        "observed_query_signal": 13,
-        "intent_specificity": 5,
+        "observed_query_signal": 17,
+        "intent_specificity": 15,
         "site_content_gap": 25,
-        "recent_context": 6,
-        "evidence_quality": 10,
+        "recent_context": 0,
+        "evidence_quality": 5,
         "reader_utility": 6
       },
       "duplicate_risk": "no_close_match_in_available_data",
       "existing_post_matches": [],
-      "official_matches": [
-        {
-          "text": "2026년 11월 수출입물가지수 및 무역지수(잠정)",
-          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067771&menuNo=200690",
-          "source": "bok_press",
-          "published_at": "Tue, 15 Dec 2026 06:00:00 +0900",
-          "similarity": 0.8
-        },
-        {
-          "text": "2026년 11월 생산자물가지수(잠정)",
-          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068050&menuNo=200690",
-          "source": "bok_press",
-          "published_at": "Tue, 22 Dec 2026 06:00:00 +0900",
-          "similarity": 0.8
-        }
-      ],
+      "official_matches": [],
       "news_matches": [],
       "calendar_matches": [],
       "observed_evidence": [
         {
-          "keyword": "물가지수",
+          "keyword": "물가상승률 2026",
           "category": "경제",
           "seed": "물가",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%AC%BC%EA%B0%80",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 10
+        },
+        {
+          "keyword": "물가상승률",
+          "category": "경제",
+          "seed": "물가",
+          "source": "google_autocomplete",
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%AC%BC%EA%B0%80",
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
         }
       ],
-      "observed_days": 21,
+      "observed_days": 22,
       "title_drafts": [
         {
-          "title": "물가지수, 핵심 개념과 확인 사항",
+          "title": "물가상승률 2026, 변동 요인과 확인 지표",
           "type": "descriptive",
           "rule_score": 82,
           "reasons": [
@@ -1155,7 +1170,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "물가지수, 무엇을 확인해야 할까?",
+          "title": "물가상승률 2026, 무엇을 확인해야 할까?",
           "type": "question",
           "rule_score": 77,
           "reasons": [
@@ -1167,7 +1182,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "물가지수",
+          "title": "물가상승률 2026",
           "type": "keyword_exact",
           "rule_score": 70,
           "reasons": [
@@ -1181,7 +1196,7 @@
       "competition": "unverified_live_serp_required",
       "search_volume": null,
       "cpc": null,
-      "selection_utility": 60.0,
+      "selection_utility": 61.84,
       "rank": 14
     },
     {
@@ -1213,20 +1228,11 @@
           "seed": "금 투자",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88+%ED%88%AC%EC%9E%90",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 20
-        },
-        {
-          "keyword": "금 투자 방법 비교",
-          "category": "원자재",
-          "seed": "금 투자 방법",
-          "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88+%ED%88%AC%EC%9E%90+%EB%B0%A9%EB%B2%95",
-          "observed_at": "2026-12-23T21:40:03.893041+09:00",
-          "days": 1
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 21
         }
       ],
-      "observed_days": 20,
+      "observed_days": 21,
       "title_drafts": [
         {
           "title": "금 투자 방법 비교, 이용 절차와 확인 사항",
@@ -1267,7 +1273,7 @@
       "competition": "unverified_live_serp_required",
       "search_volume": null,
       "cpc": null,
-      "selection_utility": 59.88,
+      "selection_utility": 59.81,
       "rank": 15
     },
     {
@@ -1299,11 +1305,11 @@
           "seed": "조선업",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
         }
       ],
-      "observed_days": 21,
+      "observed_days": 22,
       "title_drafts": [
         {
           "title": "조선업 전망, 변동 요인과 확인 지표",
@@ -1348,22 +1354,21 @@
       "rank": 16
     },
     {
-      "candidate_id": "61e9950787cd2934",
-      "primary_keyword": "배당금 높은 주식 2026",
+      "candidate_id": "635f7a39a4337fdf",
+      "primary_keyword": "하나은행",
       "related_keywords": [
-        "배당금 높은 주식 2026",
-        "배당금 높은 주식"
+        "하나은행"
       ],
-      "category": "주식",
-      "intent": "compare",
-      "preliminary_score": 67,
+      "category": "경제이슈",
+      "intent": "overview",
+      "preliminary_score": 58,
       "components": {
-        "observed_query_signal": 17,
-        "intent_specificity": 15,
+        "observed_query_signal": 14,
+        "intent_specificity": 5,
         "site_content_gap": 25,
-        "recent_context": 0,
+        "recent_context": 3,
         "evidence_quality": 5,
-        "reader_utility": 5
+        "reader_utility": 6
       },
       "duplicate_risk": "no_close_match_in_available_data",
       "existing_post_matches": [],
@@ -1372,28 +1377,19 @@
       "calendar_matches": [],
       "observed_evidence": [
         {
-          "keyword": "배당금 높은 주식 2026",
-          "category": "주식",
-          "seed": "배당금",
-          "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
-        },
-        {
-          "keyword": "배당금 높은 주식",
-          "category": "주식",
-          "seed": "배당금",
-          "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EB%B0%B0%EB%8B%B9%EA%B8%88",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
+          "keyword": "하나은행",
+          "category": "경제이슈",
+          "seed": "하나은행",
+          "source": "google_trends_rss",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 1
         }
       ],
-      "observed_days": 21,
+      "observed_days": 1,
       "title_drafts": [
         {
-          "title": "배당금 높은 주식 2026, 비교 기준과 차이",
+          "title": "하나은행, 핵심 개념과 확인 사항",
           "type": "descriptive",
           "rule_score": 82,
           "reasons": [
@@ -1405,7 +1401,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "배당금 높은 주식 2026, 무엇을 확인해야 할까?",
+          "title": "하나은행, 무엇을 확인해야 할까?",
           "type": "question",
           "rule_score": 77,
           "reasons": [
@@ -1417,7 +1413,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "배당금 높은 주식 2026",
+          "title": "하나은행",
           "type": "keyword_exact",
           "rule_score": 70,
           "reasons": [
@@ -1431,53 +1427,46 @@
       "competition": "unverified_live_serp_required",
       "search_volume": null,
       "cpc": null,
-      "selection_utility": 56.78,
+      "selection_utility": 58.0,
       "rank": 17
     },
     {
-      "candidate_id": "0d474ec305f21f98",
-      "primary_keyword": "isa 계좌 장단점",
+      "candidate_id": "fa4e5745e0773ed5",
+      "primary_keyword": "공모주 청약 방법",
       "related_keywords": [
-        "isa 계좌 장단점"
+        "공모주 청약 방법"
       ],
-      "category": "재테크",
-      "intent": "risk",
-      "preliminary_score": 61.6,
+      "category": "주식",
+      "intent": "method",
+      "preliminary_score": 68,
       "components": {
         "observed_query_signal": 13,
         "intent_specificity": 15,
-        "site_content_gap": 18.6,
+        "site_content_gap": 25,
         "recent_context": 0,
         "evidence_quality": 5,
         "reader_utility": 10
       },
       "duplicate_risk": "no_close_match_in_available_data",
-      "existing_post_matches": [
-        {
-          "text": "ISA 계좌 개설 12월에 하면 내년 납입한도는 얼마나 늘어날까?",
-          "kind": "actual_title",
-          "url": "https://gossinesan.tistory.com/entry/ISA-%EA%B3%84%EC%A2%8C-%EA%B0%9C%EC%84%A4-12%EC%9B%94%EC%97%90-%ED%95%98%EB%A9%B4-%EB%82%B4%EB%85%84-%EB%82%A9%EC%9E%85%ED%95%9C%EB%8F%84%EB%8A%94-%EC%96%BC%EB%A7%88%EB%82%98-%EB%8A%98%EC%96%B4%EB%82%A0%EA%B9%8C",
-          "similarity": 0.255
-        }
-      ],
+      "existing_post_matches": [],
       "official_matches": [],
       "news_matches": [],
       "calendar_matches": [],
       "observed_evidence": [
         {
-          "keyword": "isa 계좌 장단점",
-          "category": "재테크",
-          "seed": "isa",
+          "keyword": "공모주 청약 방법",
+          "category": "주식",
+          "seed": "공모주",
           "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=ISA",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 12
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B3%B5%EB%AA%A8%EC%A3%BC",
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 22
         }
       ],
-      "observed_days": 12,
+      "observed_days": 22,
       "title_drafts": [
         {
-          "title": "ISA 계좌 장단점, 주의할 점과 위험",
+          "title": "공모주 청약 방법, 이용 절차와 확인 사항",
           "type": "descriptive",
           "rule_score": 82,
           "reasons": [
@@ -1489,7 +1478,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "ISA 계좌 장단점, 무엇을 확인해야 할까?",
+          "title": "공모주 청약 방법, 무엇을 확인해야 할까?",
           "type": "question",
           "rule_score": 77,
           "reasons": [
@@ -1501,7 +1490,7 @@
           "status": "draft_requires_editorial_and_serp_review"
         },
         {
-          "title": "ISA 계좌 장단점",
+          "title": "공모주 청약 방법",
           "type": "keyword_exact",
           "rule_score": 70,
           "reasons": [
@@ -1515,8 +1504,85 @@
       "competition": "unverified_live_serp_required",
       "search_volume": null,
       "cpc": null,
-      "selection_utility": 56.06,
+      "selection_utility": 57.63,
       "rank": 18
+    },
+    {
+      "candidate_id": "a2afbd9bd01928d0",
+      "primary_keyword": "중개형 isa 계좌란",
+      "related_keywords": [
+        "중개형 isa 계좌란"
+      ],
+      "category": "재테크",
+      "intent": "definition",
+      "preliminary_score": 61,
+      "components": {
+        "observed_query_signal": 10,
+        "intent_specificity": 15,
+        "site_content_gap": 25,
+        "recent_context": 0,
+        "evidence_quality": 5,
+        "reader_utility": 6
+      },
+      "duplicate_risk": "no_close_match_in_available_data",
+      "existing_post_matches": [],
+      "official_matches": [],
+      "news_matches": [],
+      "calendar_matches": [],
+      "observed_evidence": [
+        {
+          "keyword": "중개형 isa 계좌란",
+          "category": "재테크",
+          "seed": "isa 계좌란",
+          "source": "google_autocomplete",
+          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=isa+%EA%B3%84%EC%A2%8C%EB%9E%80",
+          "observed_at": "2026-12-24T10:49:56.771685+09:00",
+          "days": 1
+        }
+      ],
+      "observed_days": 1,
+      "title_drafts": [
+        {
+          "title": "중개형 ISA 계좌란, 개념과 사례",
+          "type": "descriptive",
+          "rule_score": 82,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "explicit reader benefit"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "중개형 ISA 계좌란, 무엇을 확인해야 할까?",
+          "type": "question",
+          "rule_score": 77,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date",
+            "question format"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        },
+        {
+          "title": "중개형 ISA 계좌란",
+          "type": "keyword_exact",
+          "rule_score": 70,
+          "reasons": [
+            "observed keyword preserved",
+            "no unsupported result or date"
+          ],
+          "nearest_post_similarity": 0,
+          "status": "draft_requires_editorial_and_serp_review"
+        }
+      ],
+      "competition": "unverified_live_serp_required",
+      "search_volume": null,
+      "cpc": null,
+      "selection_utility": 56.0,
+      "rank": 19
     },
     {
       "candidate_id": "0ac9e31c9323c612",
@@ -1547,11 +1613,11 @@
           "seed": "자동차세",
           "source": "google_autocomplete",
           "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 18
+          "observed_at": "2026-12-24T10:31:51.692016+09:00",
+          "days": 19
         }
       ],
-      "observed_days": 18,
+      "observed_days": 19,
       "title_drafts": [
         {
           "title": "자동차세 환급 신청, 이용 절차와 확인 사항",
@@ -1592,84 +1658,7 @@
       "competition": "unverified_live_serp_required",
       "search_volume": null,
       "cpc": null,
-      "selection_utility": 55.54,
-      "rank": 19
-    },
-    {
-      "candidate_id": "de9a4b79f09c36fe",
-      "primary_keyword": "etf 세금 2000 만원",
-      "related_keywords": [
-        "etf 세금 2000 만원"
-      ],
-      "category": "ETF",
-      "intent": "tax",
-      "preliminary_score": 68,
-      "components": {
-        "observed_query_signal": 13,
-        "intent_specificity": 15,
-        "site_content_gap": 25,
-        "recent_context": 0,
-        "evidence_quality": 5,
-        "reader_utility": 10
-      },
-      "duplicate_risk": "no_close_match_in_available_data",
-      "existing_post_matches": [],
-      "official_matches": [],
-      "news_matches": [],
-      "calendar_matches": [],
-      "observed_evidence": [
-        {
-          "keyword": "etf 세금 2000 만원",
-          "category": "ETF",
-          "seed": "etf 세금",
-          "source": "google_autocomplete",
-          "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=ETF+%EC%84%B8%EA%B8%88",
-          "observed_at": "2026-12-23T21:20:20.553835+09:00",
-          "days": 21
-        }
-      ],
-      "observed_days": 21,
-      "title_drafts": [
-        {
-          "title": "ETF 세금 2000 만원, 과세 및 신고 기준",
-          "type": "descriptive",
-          "rule_score": 82,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "explicit reader benefit"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "ETF 세금 2000 만원, 무엇을 확인해야 할까?",
-          "type": "question",
-          "rule_score": 77,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date",
-            "question format"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        },
-        {
-          "title": "ETF 세금 2000 만원",
-          "type": "keyword_exact",
-          "rule_score": 70,
-          "reasons": [
-            "observed keyword preserved",
-            "no unsupported result or date"
-          ],
-          "nearest_post_similarity": 0,
-          "status": "draft_requires_editorial_and_serp_review"
-        }
-      ],
-      "competition": "unverified_live_serp_required",
-      "search_volume": null,
-      "cpc": null,
-      "selection_utility": 55.5,
+      "selection_utility": 55.97,
       "rank": 20
     }
   ],
@@ -1688,30 +1677,6 @@
           "text": "2025년 원 달러 환율 전망 미국 금리 수출입 영향까지 정리",
           "kind": "actual_title",
           "url": "https://gossinesan.tistory.com/entry/2025%EB%85%84-%EC%9B%90-%EB%8B%AC%EB%9F%AC-%ED%99%98%EC%9C%A8-%EC%A0%84%EB%A7%9D-%EB%AF%B8%EA%B5%AD-%EA%B8%88%EB%A6%AC-%EC%88%98%EC%B6%9C%EC%9E%85-%EC%98%81%ED%96%A5%EA%B9%8C%EC%A7%80-%EC%A0%95%EB%A6%AC",
-          "similarity": 0.8
-        }
-      ]
-    },
-    {
-      "keyword": "금리",
-      "reason": "likely duplicate; editorial review/update rather than new post",
-      "matches": [
-        {
-          "text": "국채금리 상승 의미, 채권 가격은 왜 떨어지고 대출이자는 오를까?",
-          "kind": "actual_title",
-          "url": "https://gossinesan.tistory.com/entry/%EA%B5%AD%EC%B1%84%EA%B8%88%EB%A6%AC-%EC%83%81%EC%8A%B9-%EC%9D%98%EB%AF%B8-%EC%B1%84%EA%B6%8C-%EA%B0%80%EA%B2%A9%EC%9D%80-%EC%99%9C-%EB%96%A8%EC%96%B4%EC%A7%80%EA%B3%A0-%EB%8C%80%EC%B6%9C%EC%9D%B4%EC%9E%90%EB%8A%94-%EC%98%A4%EB%A5%BC%EA%B9%8C",
-          "similarity": 0.8
-        },
-        {
-          "text": "기준금리 뜻과 미국 금리 차이, 대출금리 영향까지 총정리",
-          "kind": "actual_title",
-          "url": "https://gossinesan.tistory.com/entry/%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC-%EB%9C%BB%EA%B3%BC-%EB%AF%B8%EA%B5%AD-%EA%B8%88%EB%A6%AC-%EC%B0%A8%EC%9D%B4-%EB%8C%80%EC%B6%9C%EA%B8%88%EB%A6%AC-%EC%98%81%ED%96%A5%EA%B9%8C%EC%A7%80-%EC%B4%9D%EC%A0%95%EB%A6%AC",
-          "similarity": 0.8
-        },
-        {
-          "text": "미국 금리 변동이 글로벌 주식과 부동산 시장에 미치는 영향",
-          "kind": "actual_title",
-          "url": "https://gossinesan.tistory.com/entry/%EB%AF%B8%EA%B5%AD-%EA%B8%88%EB%A6%AC-%EB%B3%80%EB%8F%99%EC%9D%B4-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%A3%BC%EC%8B%9D%EA%B3%BC-%EB%B6%80%EB%8F%99%EC%82%B0-%EC%8B%9C%EC%9E%A5%EC%97%90-%EB%AF%B8%EC%B9%98%EB%8A%94-%EC%98%81%ED%96%A5",
           "similarity": 0.8
         }
       ]
@@ -1778,7 +1743,7 @@
           "text": "주택담보대출 3억 원, 20년과 30년 상환기간에 따른 월 납입액과 총이자 차이",
           "kind": "actual_title",
           "url": "https://gossinesan.tistory.com/entry/%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C-3%EC%96%B5-%EC%9B%90-20%EB%85%84%EA%B3%BC-30%EB%85%84-%EC%83%81%ED%99%98%EA%B8%B0%EA%B0%84%EC%97%90-%EB%94%B0%EB%A5%B8-%EC%9B%94-%EB%82%A9%EC%9E%85%EC%95%A1%EA%B3%BC-%EC%B4%9D%EC%9D%B4%EC%9E%90-%EC%B0%A8%EC%9D%B4",
-          "similarity": 0.243
+          "similarity": 0.242
         }
       ]
     },
@@ -1940,7 +1905,7 @@
           "text": "신용점수 올리는법 총정리, 신용카드 꿀팁과 조회 방법까지",
           "kind": "actual_title",
           "url": "https://gossinesan.tistory.com/entry/%EC%8B%A0%EC%9A%A9%EC%A0%90%EC%88%98-%EC%98%AC%EB%A6%AC%EB%8A%94%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C-%EA%BF%80%ED%8C%81%EA%B3%BC-%EC%A1%B0%ED%9A%8C-%EB%B0%A9%EB%B2%95%EA%B9%8C%EC%A7%80",
-          "similarity": 0.276
+          "similarity": 0.287
         }
       ]
     },
@@ -1993,31 +1958,37 @@
       ]
     },
     {
-      "keyword": "양도소득세 신고",
+      "keyword": "소득공제 항목",
       "reason": "likely duplicate; editorial review/update rather than new post",
       "matches": [
         {
-          "text": "비상장 주식 양도소득세 신고법과 절세 팁 한눈에 보기",
+          "text": "소득공제 항목, 100만원 공제받아도 세액공제 100만원과 환급액이 다른 이유",
           "kind": "actual_title",
-          "url": "https://gossinesan.tistory.com/entry/%EB%B9%84%EC%83%81%EC%9E%A5-%EC%A3%BC%EC%8B%9D-%EC%96%91%EB%8F%84%EC%86%8C%EB%93%9D%EC%84%B8-%EC%8B%A0%EA%B3%A0%EB%B2%95%EA%B3%BC-%EC%A0%88%EC%84%B8-%ED%8C%81-%ED%95%9C%EB%88%88%EC%97%90-%EB%B3%B4%EA%B8%B0",
+          "url": "https://gossinesan.tistory.com/entry/%EC%86%8C%EB%93%9D%EA%B3%B5%EC%A0%9C-%ED%95%AD%EB%AA%A9-100%EB%A7%8C%EC%9B%90-%EA%B3%B5%EC%A0%9C%EB%B0%9B%EC%95%84%EB%8F%84-%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C-100%EB%A7%8C%EC%9B%90%EA%B3%BC-%ED%99%98%EA%B8%89%EC%95%A1%EC%9D%B4-%EB%8B%A4%EB%A5%B8-%EC%9D%B4%EC%9C%A0",
           "similarity": 0.8
-        },
-        {
-          "text": "프리랜서 종합소득세 신고 절세법 단순경비율로 세금 줄이기",
-          "kind": "actual_title",
-          "url": "https://gossinesan.tistory.com/entry/%ED%94%84%EB%A6%AC%EB%9E%9C%EC%84%9C-%EC%A2%85%ED%95%A9%EC%86%8C%EB%93%9D%EC%84%B8-%EC%8B%A0%EA%B3%A0-%EC%A0%88%EC%84%B8%EB%B2%95-%EB%8B%A8%EC%88%9C%EA%B2%BD%EB%B9%84%EC%9C%A8%EB%A1%9C-%EC%84%B8%EA%B8%88-%EC%A4%84%EC%9D%B4%EA%B8%B0",
-          "similarity": 0.283
         }
       ]
     },
     {
-      "keyword": "원유 뜻",
+      "keyword": "소득공제",
       "reason": "likely duplicate; editorial review/update rather than new post",
       "matches": [
         {
-          "text": "원유 뜻과 기름값, 국제유가와 주유소 가격은 왜 다를까?",
+          "text": "소득공제 식별번호 뜻과 현금영수증 휴대폰 번호 등록 방법",
           "kind": "actual_title",
-          "url": "https://gossinesan.tistory.com/entry/%EC%9B%90%EC%9C%A0-%EB%9C%BB%EA%B3%BC-%EA%B8%B0%EB%A6%84%EA%B0%92-%EA%B5%AD%EC%A0%9C%EC%9C%A0%EA%B0%80%EC%99%80-%EC%A3%BC%EC%9C%A0%EC%86%8C-%EA%B0%80%EA%B2%A9%EC%9D%80-%EC%99%9C-%EB%8B%A4%EB%A5%BC%EA%B9%8C",
+          "url": "https://gossinesan.tistory.com/entry/%EC%86%8C%EB%93%9D%EA%B3%B5%EC%A0%9C-%EC%8B%9D%EB%B3%84%EB%B2%88%ED%98%B8-%EB%9C%BB%EA%B3%BC-%ED%98%84%EA%B8%88%EC%98%81%EC%88%98%EC%A6%9D-%ED%9C%B4%EB%8C%80%ED%8F%B0-%EB%B2%88%ED%98%B8-%EB%93%B1%EB%A1%9D-%EB%B0%A9%EB%B2%95",
+          "similarity": 0.8
+        },
+        {
+          "text": "소득공제 항목, 100만원 공제받아도 세액공제 100만원과 환급액이 다른 이유",
+          "kind": "actual_title",
+          "url": "https://gossinesan.tistory.com/entry/%EC%86%8C%EB%93%9D%EA%B3%B5%EC%A0%9C-%ED%95%AD%EB%AA%A9-100%EB%A7%8C%EC%9B%90-%EA%B3%B5%EC%A0%9C%EB%B0%9B%EC%95%84%EB%8F%84-%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C-100%EB%A7%8C%EC%9B%90%EA%B3%BC-%ED%99%98%EA%B8%89%EC%95%A1%EC%9D%B4-%EB%8B%A4%EB%A5%B8-%EC%9D%B4%EC%9C%A0",
+          "similarity": 0.8
+        },
+        {
+          "text": "연말정산 카드 소득공제 25% 계산법, 총급여 4,800만원이면 얼마부터?",
+          "kind": "actual_title",
+          "url": "https://gossinesan.tistory.com/entry/%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0-%EC%B9%B4%EB%93%9C-%EC%86%8C%EB%93%9D%EA%B3%B5%EC%A0%9C-25%ED%8D%BC%EC%84%BC%ED%8A%B8-%EA%B3%84%EC%82%B0",
           "similarity": 0.8
         }
       ]
@@ -2060,7 +2031,7 @@
           "text": "예금 적금 이자 계산, 적금 5%보다 예금 3%가 이자를 더 주는 이유",
           "kind": "actual_title",
           "url": "https://gossinesan.tistory.com/entry/%EC%98%88%EA%B8%88-%EC%A0%81%EA%B8%88-%EC%9D%B4%EC%9E%90-%EA%B3%84%EC%82%B0-%EC%A0%81%EA%B8%88-5%EB%B3%B4%EB%8B%A4-%EC%98%88%EA%B8%88-3%EA%B0%80-%EC%9D%B4%EC%9E%90%EB%A5%BC-%EB%8D%94-%EC%A3%BC%EB%8A%94-%EC%9D%B4%EC%9C%A0",
-          "similarity": 0.447
+          "similarity": 0.445
         }
       ]
     },
@@ -2084,6 +2055,16 @@
     }
   ],
   "official_calendar_leads": [
+    {
+      "topic": "2026년 12월 소비자동향조사 결과",
+      "source": "bok_press",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068078&menuNo=200690",
+      "published_at": "Thu, 24 Dec 2026 06:00:00 +0900",
+      "date": null,
+      "related_existing_posts": [],
+      "keyword_status": "needs_search_validation",
+      "competition": "unverified_live_serp_required"
+    },
     {
       "topic": "「금융안정보고서」(2026년 12월)",
       "source": "bok_press",
@@ -2150,36 +2131,6 @@
       "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067855&menuNo=200690",
       "published_at": "Wed, 16 Dec 2026 12:00:00 +0900",
       "date": null,
-      "related_existing_posts": [],
-      "keyword_status": "needs_search_validation",
-      "competition": "unverified_live_serp_required"
-    },
-    {
-      "topic": "금융통화위원회 의사록(2026년 제23차)(2026.11.26)",
-      "source": "bok_press",
-      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11067843&menuNo=200690",
-      "published_at": "Tue, 15 Dec 2026 16:00:00 +0900",
-      "date": null,
-      "related_existing_posts": [],
-      "keyword_status": "needs_search_validation",
-      "competition": "unverified_live_serp_required"
-    },
-    {
-      "topic": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
-      "source": "bea",
-      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-      "published_at": null,
-      "date": "2026-12-23T22:30:00+09:00",
-      "related_existing_posts": [],
-      "keyword_status": "needs_search_validation",
-      "competition": "unverified_live_serp_required"
-    },
-    {
-      "topic": "Personal Income and Outlays, November 2026",
-      "source": "bea",
-      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
-      "published_at": null,
-      "date": "2026-12-23T22:30:00+09:00",
       "related_existing_posts": [],
       "keyword_status": "needs_search_validation",
       "competition": "unverified_live_serp_required"
