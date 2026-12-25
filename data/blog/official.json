@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T21:46:33.940900+09:00",
+  "generated_at": "2026-12-25T10:44:03.161519+09:00",
   "status": "observed",
   "count": 215,
   "rows": [
@@ -449,14 +449,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2026년 9월 금융시장 동향",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065586&menuNo=200690",
+      "title": "2026년 8월 통화 및 유동성",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065575&menuNo=200690",
       "published_at": "Thu, 15 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "2026년 8월 통화 및 유동성",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065575&menuNo=200690",
+      "title": "2026년 9월 금융시장 동향",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065586&menuNo=200690",
       "published_at": "Thu, 15 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -603,6 +603,12 @@
       "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064859&menuNo=200690",
       "published_at": "Fri, 18 Sep 2026 06:00:00 +0900",
       "source": "bok_press"
+    },
+    {
+      "title": "주간보도계획(26.12.28~27.1.4)",
+      "url": "https://www.bok.or.kr/portal/bbs/P0001726/view.do?nttId=11068206&menuNo=200039",
+      "published_at": "Fri, 25 Dec 2026 10:00:00 +0900",
+      "source": "bok_weekly"
     },
     {
       "title": "주간보도계획(26.12.21~26.12.28)",
@@ -1196,12 +1202,6 @@
       "title": "주간보도계획(2025.1.6~2025.1.13)",
       "url": "https://www.bok.or.kr/portal/bbs/P0001726/view.do?nttId=10089053&menuNo=200039",
       "published_at": "Fri, 03 Jan 2025 10:00:00 +0900",
-      "source": "bok_weekly"
-    },
-    {
-      "title": "주간보도계획(2024.12.30~2025.1.6)",
-      "url": "https://www.bok.or.kr/portal/bbs/P0001726/view.do?nttId=10088897&menuNo=200039",
-      "published_at": "Fri, 27 Dec 2024 10:00:00 +0900",
       "source": "bok_weekly"
     },
     {
