@@ -1,9 +1,21 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T23:48:25.383020+09:00",
+  "generated_at": "2026-12-29T12:58:04.194593+09:00",
   "status": "observed",
   "count": 215,
   "rows": [
+    {
+      "title": "2026년 11월 금융기관 가중평균금리",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068264&menuNo=200690",
+      "published_at": "Tue, 29 Dec 2026 12:00:00 +0900",
+      "source": "bok_press"
+    },
+    {
+      "title": "2026년 12월 기업경기조사 결과 및 경제심리지수(ESI)",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068254&menuNo=200690",
+      "published_at": "Tue, 29 Dec 2026 06:00:00 +0900",
+      "source": "bok_press"
+    },
     {
       "title": "[보도참고자료] 외환당국, 국민연금과 650억달러 한도의 외환스왑 거래를 2027년말까지 연장하기로 합의",
       "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11068208&menuNo=200690",
@@ -137,14 +149,14 @@
       "source": "bok_press"
     },
     {
-      "title": "[보도참고자료] 단기 기후변화 스트레스 테스트 결과",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067462&menuNo=200690",
+      "title": "[보도자료] 한은-금감원-기상청 공동 기후금융 컨퍼런스 개최",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067461&menuNo=200690",
       "published_at": "Fri, 04 Dec 2026 14:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "[보도자료] 한은-금감원-기상청 공동 기후금융 컨퍼런스 개최",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067461&menuNo=200690",
+      "title": "[보도참고자료] 단기 기후변화 스트레스 테스트 결과",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067462&menuNo=200690",
       "published_at": "Fri, 04 Dec 2026 14:00:00 +0900",
       "source": "bok_press"
     },
@@ -467,14 +479,14 @@
       "source": "bok_press"
     },
     {
-      "title": "2026년 8월 통화 및 유동성",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065575&menuNo=200690",
+      "title": "2026년 9월 금융시장 동향",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065586&menuNo=200690",
       "published_at": "Thu, 15 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "2026년 9월 금융시장 동향",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11065586&menuNo=200690",
+      "title": "2026년 8월 통화 및 유동성",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065575&menuNo=200690",
       "published_at": "Thu, 15 Oct 2026 12:00:00 +0900",
       "source": "bok_press"
     },
@@ -590,18 +602,6 @@
       "title": "「금융안정 상황」(2026년 9월)",
       "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11064952&menuNo=200690",
       "published_at": "Tue, 22 Sep 2026 11:00:00 +0900",
-      "source": "bok_press"
-    },
-    {
-      "title": "「한국은행원화국제결제망」 시범운영 개시",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064930&menuNo=200690",
-      "published_at": "Mon, 21 Sep 2026 14:00:00 +0900",
-      "source": "bok_press"
-    },
-    {
-      "title": "2024년 산업연관표(연장표) 작성 결과",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11064895&menuNo=200690",
-      "published_at": "Mon, 21 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
