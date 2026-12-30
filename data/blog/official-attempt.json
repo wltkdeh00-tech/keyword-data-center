@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T22:56:30.788980+09:00",
+  "generated_at": "2026-12-30T11:11:06.711071+09:00",
   "status": "observed",
   "count": 215,
   "rows": [
@@ -155,14 +155,14 @@
       "source": "bok_press"
     },
     {
-      "title": "[보도자료] 한은-금감원-기상청 공동 기후금융 컨퍼런스 개최",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067461&menuNo=200690",
+      "title": "[보도참고자료] 단기 기후변화 스트레스 테스트 결과",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067462&menuNo=200690",
       "published_at": "Fri, 04 Dec 2026 14:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "[보도참고자료] 단기 기후변화 스트레스 테스트 결과",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067462&menuNo=200690",
+      "title": "[보도자료] 한은-금감원-기상청 공동 기후금융 컨퍼런스 개최",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067461&menuNo=200690",
       "published_at": "Fri, 04 Dec 2026 14:00:00 +0900",
       "source": "bok_press"
     },
