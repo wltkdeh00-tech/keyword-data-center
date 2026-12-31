@@ -1,9 +1,15 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T22:08:11.977287+09:00",
+  "generated_at": "2026-12-31T10:54:21.707876+09:00",
   "status": "observed",
   "count": 215,
   "rows": [
+    {
+      "title": "[보도참고자료] 2026년 12월「물가상황점검회의」 개최",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11068403&menuNo=200690",
+      "published_at": "Thu, 31 Dec 2026 08:59:33 +0900",
+      "source": "bok_press"
+    },
     {
       "title": "[보도자료] 2027년도 원/위안 직거래시장 시장조성자 선정",
       "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11068360&menuNo=200690",
@@ -161,14 +167,14 @@
       "source": "bok_press"
     },
     {
-      "title": "[보도자료] 한은-금감원-기상청 공동 기후금융 컨퍼런스 개최",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067461&menuNo=200690",
+      "title": "[보도참고자료] 단기 기후변화 스트레스 테스트 결과",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067462&menuNo=200690",
       "published_at": "Fri, 04 Dec 2026 14:00:00 +0900",
       "source": "bok_press"
     },
     {
-      "title": "[보도참고자료] 단기 기후변화 스트레스 테스트 결과",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067462&menuNo=200690",
+      "title": "[보도자료] 한은-금감원-기상청 공동 기후금융 컨퍼런스 개최",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067461&menuNo=200690",
       "published_at": "Fri, 04 Dec 2026 14:00:00 +0900",
       "source": "bok_press"
     },
@@ -596,12 +602,6 @@
       "title": "[보도자료] 이형일 경제부총리-신현송 한국은행 총재 회동 결과",
       "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11065053&menuNo=200690",
       "published_at": "Mon, 28 Sep 2026 11:30:00 +0900",
-      "source": "bok_press"
-    },
-    {
-      "title": "[보도참고자료] 2026년 추석 전 화폐공급 실적",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11064987&menuNo=200690",
-      "published_at": "Wed, 23 Sep 2026 12:00:00 +0900",
       "source": "bok_press"
     },
     {
@@ -1205,6 +1205,12 @@
       "source": "bok_weekly"
     },
     {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "published_at": "Wed, 30 Dec 2026 19:00:00 GMT",
+      "source": "fed_monetary"
+    },
+    {
       "title": "Federal Reserve issues FOMC statement",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
@@ -1286,12 +1292,6 @@
       "title": "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260714a.htm",
       "published_at": "Tue, 14 Jul 2026 18:00:00 GMT",
-      "source": "fed_monetary"
-    },
-    {
-      "title": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
-      "published_at": "Thu, 9 Jul 2026 19:00:00 GMT",
       "source": "fed_monetary"
     }
   ],
