@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "version": "1.1.0",
-  "generated_at": "2027-01-01T11:05:25.975600+09:00",
+  "generated_at": "2027-01-01T22:56:02.524743+09:00",
   "modules": {
     "posts": {
       "status": "observed",
-      "count": 241,
+      "count": 244,
       "path": "data/blog/posts-attempt.json",
       "latest_path": "data/blog/posts.json"
     },
@@ -29,7 +29,7 @@
     },
     "news-groups": {
       "status": "observed",
-      "count": 320,
+      "count": 155,
       "path": "data/blog/news-groups-attempt.json",
       "latest_path": "data/blog/news-groups.json"
     },
