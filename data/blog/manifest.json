@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "version": "1.1.0",
-  "generated_at": "2027-01-02T11:10:55.371388+09:00",
+  "generated_at": "2027-01-02T21:36:59.088137+09:00",
   "modules": {
     "posts": {
       "status": "observed",
-      "count": 245,
+      "count": 247,
       "path": "data/blog/posts-attempt.json",
       "latest_path": "data/blog/posts.json"
     },
     "expanded-keywords": {
       "status": "observed",
-      "count": 68,
+      "count": 67,
       "path": "data/blog/expanded-keywords-attempt.json",
       "latest_path": "data/blog/expanded-keywords.json"
     },

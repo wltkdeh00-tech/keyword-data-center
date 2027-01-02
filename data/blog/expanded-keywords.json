@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-02T11:10:55.371388+09:00",
+  "generated_at": "2027-01-02T21:36:59.088137+09:00",
   "status": "observed",
   "rows": [
     {
@@ -9,7 +9,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90+%EB%9C%BB",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "유상증자 결정 뜻",
@@ -17,7 +17,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90+%EB%9C%BB",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "유상증자 공시 뜻",
@@ -25,7 +25,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90+%EB%9C%BB",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "유상증자 권리락 뜻",
@@ -33,7 +33,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90+%EB%9C%BB",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "주식 유상증자 뜻",
@@ -41,7 +41,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90+%EB%9C%BB",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "제3자 배정 유상증자 뜻",
@@ -49,7 +49,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90+%EB%9C%BB",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "무상증자 유상증자 뜻",
@@ -57,7 +57,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90+%EB%9C%BB",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "주주배정 유상증자 뜻",
@@ -65,7 +65,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90+%EB%9C%BB",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "한화솔루션 유상증자 뜻",
@@ -73,7 +73,7 @@
       "category": "주식",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90+%EB%9C%BB",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "국내 etf 세금 정리",
@@ -81,7 +81,7 @@
       "category": "ETF",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=etf+%EC%84%B8%EA%B8%88+%EC%A0%95%EB%A6%AC",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "국내상장 ETF 세금 정리",
@@ -89,7 +89,7 @@
       "category": "ETF",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=etf+%EC%84%B8%EA%B8%88+%EC%A0%95%EB%A6%AC",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "미국 etf 세금 정리",
@@ -97,7 +97,7 @@
       "category": "ETF",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=etf+%EC%84%B8%EA%B8%88+%EC%A0%95%EB%A6%AC",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "해외 etf 세금 정리",
@@ -105,15 +105,47 @@
       "category": "ETF",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=etf+%EC%84%B8%EA%B8%88+%EC%A0%95%EB%A6%AC",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
-      "keyword": "금리인하요구권 불이익 디시",
-      "seed": "금리인하요구권 불이익",
+      "keyword": "파운드 환율계산기 네이버",
+      "seed": "환율계산기 네이버",
       "category": "경제",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC%EC%9D%B8%ED%95%98%EC%9A%94%EA%B5%AC%EA%B6%8C+%EB%B6%88%EC%9D%B4%EC%9D%B5",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8%EA%B3%84%EC%82%B0%EA%B8%B0+%EB%84%A4%EC%9D%B4%EB%B2%84",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
+    },
+    {
+      "keyword": "실시간 환율계산기 네이버",
+      "seed": "환율계산기 네이버",
+      "category": "경제",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8%EA%B3%84%EC%82%B0%EA%B8%B0+%EB%84%A4%EC%9D%B4%EB%B2%84",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
+    },
+    {
+      "keyword": "유로 환율계산기 네이버",
+      "seed": "환율계산기 네이버",
+      "category": "경제",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8%EA%B3%84%EC%82%B0%EA%B8%B0+%EB%84%A4%EC%9D%B4%EB%B2%84",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
+    },
+    {
+      "keyword": "네이버 엔화 환율계산기",
+      "seed": "환율계산기 네이버",
+      "category": "경제",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8%EA%B3%84%EC%82%B0%EA%B8%B0+%EB%84%A4%EC%9D%B4%EB%B2%84",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
+    },
+    {
+      "keyword": "네이버 환율계산기 캐나다",
+      "seed": "환율계산기 네이버",
+      "category": "경제",
+      "source": "google_autocomplete",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8%EA%B3%84%EC%82%B0%EA%B8%B0+%EB%84%A4%EC%9D%B4%EB%B2%84",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "예금 이자 계산기 네이버",
@@ -121,7 +153,7 @@
       "category": "재테크",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%98%88%EA%B8%88+%EC%9D%B4%EC%9E%90+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "예금 이자 계산법",
@@ -129,7 +161,7 @@
       "category": "재테크",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%98%88%EA%B8%88+%EC%9D%B4%EC%9E%90+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "예금 이자 계산 공식",
@@ -137,7 +169,7 @@
       "category": "재테크",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%98%88%EA%B8%88+%EC%9D%B4%EC%9E%90+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "예금 이자 계산식",
@@ -145,7 +177,7 @@
       "category": "재테크",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%98%88%EA%B8%88+%EC%9D%B4%EC%9E%90+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "예금 이자 계산 엑셀",
@@ -153,7 +185,7 @@
       "category": "재테크",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%98%88%EA%B8%88+%EC%9D%B4%EC%9E%90+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "예금 이자 계산서",
@@ -161,7 +193,7 @@
       "category": "재테크",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%98%88%EA%B8%88+%EC%9D%B4%EC%9E%90+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "정기 예금 이자 계산",
@@ -169,7 +201,7 @@
       "category": "재테크",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%98%88%EA%B8%88+%EC%9D%B4%EC%9E%90+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "은행 예금 이자 계산기",
@@ -177,7 +209,7 @@
       "category": "재테크",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%98%88%EA%B8%88+%EC%9D%B4%EC%9E%90+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "농협 예금 이자 계산기",
@@ -185,7 +217,7 @@
       "category": "재테크",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%98%88%EA%B8%88+%EC%9D%B4%EC%9E%90+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "주택담보대출 계산기 엑셀",
@@ -193,7 +225,7 @@
       "category": "부동산",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "주택담보대출 계산기 dsr",
@@ -201,7 +233,7 @@
       "category": "부동산",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "주택담보대출 이자 계산기",
@@ -209,7 +241,7 @@
       "category": "부동산",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "주택담보대출 원리금 계산기",
@@ -217,7 +249,7 @@
       "category": "부동산",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "주택담보대출 중도상환수수료 계산기",
@@ -225,7 +257,7 @@
       "category": "부동산",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "생애최초 주택담보대출 계산기",
@@ -233,7 +265,7 @@
       "category": "부동산",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "네이버 주택담보대출 계산기",
@@ -241,7 +273,7 @@
       "category": "부동산",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "국민은행 주택담보대출 계산기",
@@ -249,7 +281,7 @@
       "category": "부동산",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "우리은행 주택담보대출 계산기",
@@ -257,7 +289,7 @@
       "category": "부동산",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C+%EA%B3%84%EC%82%B0%EA%B8%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "양도소득세 계산기",
@@ -265,7 +297,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%96%91%EB%8F%84%EC%86%8C%EB%93%9D%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "양도소득세 계산 방법",
@@ -273,7 +305,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%96%91%EB%8F%84%EC%86%8C%EB%93%9D%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "양도소득세 계산구조",
@@ -281,7 +313,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%96%91%EB%8F%84%EC%86%8C%EB%93%9D%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "양도소득세 계산기 국세청",
@@ -289,7 +321,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%96%91%EB%8F%84%EC%86%8C%EB%93%9D%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "양도소득세 계산해줘",
@@ -297,7 +329,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%96%91%EB%8F%84%EC%86%8C%EB%93%9D%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "양도소득세 계산 예시",
@@ -305,7 +337,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%96%91%EB%8F%84%EC%86%8C%EB%93%9D%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "양도소득세 계산 엑셀",
@@ -313,7 +345,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%96%91%EB%8F%84%EC%86%8C%EB%93%9D%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "양도소득세 계산시 필요경비",
@@ -321,7 +353,7 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%96%91%EB%8F%84%EC%86%8C%EB%93%9D%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "양도소득세 계산 방식",
@@ -329,151 +361,111 @@
       "category": "세금",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%96%91%EB%8F%84%EC%86%8C%EB%93%9D%EC%84%B8+%EA%B3%84%EC%82%B0",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
-      "keyword": "조선업 주식 추천",
-      "seed": "조선업 주식",
+      "keyword": "조선업 호황 언제까지",
+      "seed": "조선업 호황",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%EC%A3%BC%EC%8B%9D",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%ED%98%B8%ED%99%A9",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
-      "keyword": "조선업 주식 전망",
-      "seed": "조선업 주식",
+      "keyword": "조선업 호황 이유",
+      "seed": "조선업 호황",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%EC%A3%BC%EC%8B%9D",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%ED%98%B8%ED%99%A9",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
-      "keyword": "조선업 주식 디시",
-      "seed": "조선업 주식",
+      "keyword": "조선업 호황기",
+      "seed": "조선업 호황",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%EC%A3%BC%EC%8B%9D",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%ED%98%B8%ED%99%A9",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
-      "keyword": "조선업 관련 주식",
-      "seed": "조선업 주식",
+      "keyword": "조선업 호황 시기",
+      "seed": "조선업 호황",
       "category": "산업",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%EC%A3%BC%EC%8B%9D",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%ED%98%B8%ED%99%A9",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
-      "keyword": "한국 조선업 주식",
-      "seed": "조선업 주식",
-      "category": "산업",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%EC%A3%BC%EC%8B%9D",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
-    },
-    {
-      "keyword": "미국 조선업 주식",
-      "seed": "조선업 주식",
-      "category": "산업",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%EC%A3%BC%EC%8B%9D",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
-    },
-    {
-      "keyword": "일본 조선업 주식",
-      "seed": "조선업 주식",
-      "category": "산업",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%EC%A3%BC%EC%8B%9D",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
-    },
-    {
-      "keyword": "한화 조선업 주식",
-      "seed": "조선업 주식",
-      "category": "산업",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%EC%A3%BC%EC%8B%9D",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
-    },
-    {
-      "keyword": "중국 조선업 주식",
-      "seed": "조선업 주식",
-      "category": "산업",
-      "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%EC%A3%BC%EC%8B%9D",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
-    },
-    {
-      "keyword": "금 투자 etf 추천",
-      "seed": "금 투자 etf",
+      "keyword": "원유아이 9.0 구글바",
+      "seed": "원유아이 9.0",
       "category": "원자재",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88+%ED%88%AC%EC%9E%90+etf",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%90%EC%9C%A0%EC%95%84%EC%9D%B4+9.0",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
-      "keyword": "금 투자 etf 디시",
-      "seed": "금 투자 etf",
+      "keyword": "원유아이 9.0 업데이트",
+      "seed": "원유아이 9.0",
       "category": "원자재",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88+%ED%88%AC%EC%9E%90+etf",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%90%EC%9C%A0%EC%95%84%EC%9D%B4+9.0",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
-      "keyword": "금 투자 etf 세금",
-      "seed": "금 투자 etf",
+      "keyword": "원유아이 9.0 구글",
+      "seed": "원유아이 9.0",
       "category": "원자재",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88+%ED%88%AC%EC%9E%90+etf",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%90%EC%9C%A0%EC%95%84%EC%9D%B4+9.0",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
-      "keyword": "금 etf 투자 방법",
-      "seed": "금 투자 etf",
+      "keyword": "원유아이 9.0 디시",
+      "seed": "원유아이 9.0",
       "category": "원자재",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88+%ED%88%AC%EC%9E%90+etf",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%90%EC%9C%A0%EC%95%84%EC%9D%B4+9.0",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
-      "keyword": "금 에 투자 하는 etf",
-      "seed": "금 투자 etf",
+      "keyword": "원유아이 9.0 검색창 없애기",
+      "seed": "원유아이 9.0",
       "category": "원자재",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88+%ED%88%AC%EC%9E%90+etf",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%90%EC%9C%A0%EC%95%84%EC%9D%B4+9.0",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
-      "keyword": "금 etf 장기 투자",
-      "seed": "금 투자 etf",
+      "keyword": "원유아이 9.0 배터리",
+      "seed": "원유아이 9.0",
       "category": "원자재",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88+%ED%88%AC%EC%9E%90+etf",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%90%EC%9C%A0%EC%95%84%EC%9D%B4+9.0",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
-      "keyword": "미국 금 투자 etf",
-      "seed": "금 투자 etf",
+      "keyword": "원유아이 9.0 업데이트 일정",
+      "seed": "원유아이 9.0",
       "category": "원자재",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88+%ED%88%AC%EC%9E%90+etf",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%90%EC%9C%A0%EC%95%84%EC%9D%B4+9.0",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
-      "keyword": "국내 금투자 etf",
-      "seed": "금 투자 etf",
+      "keyword": "원유아이 9.0 구글락 삭제",
+      "seed": "원유아이 9.0",
       "category": "원자재",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88+%ED%88%AC%EC%9E%90+etf",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%90%EC%9C%A0%EC%95%84%EC%9D%B4+9.0",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
-      "keyword": "해외 금 투자ETF",
-      "seed": "금 투자 etf",
+      "keyword": "원유아이 9.0 발열",
+      "seed": "원유아이 9.0",
       "category": "원자재",
       "source": "google_autocomplete",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88+%ED%88%AC%EC%9E%90+etf",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%90%EC%9C%A0%EC%95%84%EC%9D%B4+9.0",
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "신용점수 900점 디시",
@@ -481,7 +473,7 @@
       "category": "생활경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%8B%A0%EC%9A%A9%EC%A0%90%EC%88%98+900%EC%A0%90",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "신용점수 900점대",
@@ -489,7 +481,7 @@
       "category": "생활경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%8B%A0%EC%9A%A9%EC%A0%90%EC%88%98+900%EC%A0%90",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "신용점수 900점 이상",
@@ -497,7 +489,7 @@
       "category": "생활경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%8B%A0%EC%9A%A9%EC%A0%90%EC%88%98+900%EC%A0%90",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "신용점수 900점 대출 디시",
@@ -505,7 +497,7 @@
       "category": "생활경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%8B%A0%EC%9A%A9%EC%A0%90%EC%88%98+900%EC%A0%90",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "신용점수 900점 대출한도",
@@ -513,7 +505,7 @@
       "category": "생활경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%8B%A0%EC%9A%A9%EC%A0%90%EC%88%98+900%EC%A0%90",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "신용점수 900점 대출",
@@ -521,7 +513,7 @@
       "category": "생활경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%8B%A0%EC%9A%A9%EC%A0%90%EC%88%98+900%EC%A0%90",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "신용점수 900점 등급",
@@ -529,7 +521,7 @@
       "category": "생활경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%8B%A0%EC%9A%A9%EC%A0%90%EC%88%98+900%EC%A0%90",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "신용점수 900점 만들기",
@@ -537,7 +529,7 @@
       "category": "생활경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%8B%A0%EC%9A%A9%EC%A0%90%EC%88%98+900%EC%A0%90",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     },
     {
       "keyword": "신용점수 900점이면",
@@ -545,7 +537,7 @@
       "category": "생활경제",
       "source": "google_autocomplete",
       "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%8B%A0%EC%9A%A9%EC%A0%90%EC%88%98+900%EC%A0%90",
-      "observed_at": "2027-01-02T11:10:55.371388+09:00"
+      "observed_at": "2027-01-02T21:36:59.088137+09:00"
     }
   ],
   "sources": [
@@ -564,11 +556,11 @@
       "count": 5
     },
     {
-      "seed": "금리인하요구권 불이익",
+      "seed": "환율계산기 네이버",
       "category": "경제",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88%EB%A6%AC%EC%9D%B8%ED%95%98%EC%9A%94%EA%B5%AC%EA%B6%8C+%EB%B6%88%EC%9D%B4%EC%9D%B5",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%ED%99%98%EC%9C%A8%EA%B3%84%EC%82%B0%EA%B8%B0+%EB%84%A4%EC%9D%B4%EB%B2%84",
       "status": "observed",
-      "count": 2
+      "count": 6
     },
     {
       "seed": "예금 이자 계산",
@@ -592,16 +584,16 @@
       "count": 10
     },
     {
-      "seed": "조선업 주식",
+      "seed": "조선업 호황",
       "category": "산업",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%EC%A3%BC%EC%8B%9D",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%A1%B0%EC%84%A0%EC%97%85+%ED%98%B8%ED%99%A9",
       "status": "observed",
-      "count": 10
+      "count": 5
     },
     {
-      "seed": "금 투자 etf",
+      "seed": "원유아이 9.0",
       "category": "원자재",
-      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EA%B8%88+%ED%88%AC%EC%9E%90+etf",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=KR&q=%EC%9B%90%EC%9C%A0%EC%95%84%EC%9D%B4+9.0",
       "status": "observed",
       "count": 10
     },
@@ -621,5 +613,5 @@
     }
   ],
   "note": "seed expansion suggestions; not search volume or ranking",
-  "count": 68
+  "count": 67
 }
